@@ -1,0 +1,128 @@
+# Publishes a release when a version tag such as v0.2.0 is pushed. The add-on checks this repository's
+# releases once a day and offers the newest to its users (updateCheck.py), so a release reaches them without
+# the Add-on Store.
+#
+# The add-on's own API ID and hash come from the repository's secrets TELEGRAM_API_ID and TELEGRAM_API_HASH
+# (Settings, Secrets and variables, Actions). They are never in the repository; build_addon.py puts them into
+# the package as builtInApi.py, and the build fails without them.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the tag is on main
+        # A release is only published from reviewed code: a tag pushed on another branch fails here.
+        shell: bash
+        run: |
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.13"
+
+      - name: Install the development tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Check the tag matches both versions
+        shell: python
+        run: |
+          import configparser, os, sys, tomllib
+          tag = os.environ["GITHUB_REF_NAME"].removeprefix("v")
+          project = tomllib.load(open("pyproject.toml", "rb"))["project"]["version"]
+          manifest = configparser.ConfigParser()
+          manifest.read_string("[m]\n" + open("addon/manifest.ini", encoding="utf-8").read())
+          addon = manifest["m"]["version"].strip('"')
+          if not tag == project == addon:
+              sys.exit(f"Tag {tag}, pyproject.toml {project} and addon/manifest.ini {addon} must match.")
+
+      # One command per step: in a multi-line PowerShell step only the last command's exit code counts.
+      - name: Lint
+        run: ruff check .
+
+      - name: Check the formatting
+        run: ruff format --check .
+
+      - name: Run the tests
+        run: pytest
+
+      - name: Build the add-on with its API ID
+        env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+        run: python build_addon.py --require-api
+
+      - name: Check the package has everything
+        # The built-in API ID, the call library for 64-bit NVDA, and libopus for voice messages. Only the
+        # names are printed, never what builtInApi.py holds.
+        shell: python
+        run: |
+          import glob, sys, zipfile
+          (path,) = glob.glob("dist/*.nvda-addon")
+          names = set(zipfile.ZipFile(path).namelist())
+          needed = [
+              "globalPlugins/telegramAccess/builtInApi.py",
+              "globalPlugins/telegramAccess/lib/calls/ntgcalls.cp313-win_amd64.pyd",
+              "globalPlugins/telegramAccess/lib/opus/opus-x64.dll",
+              "globalPlugins/telegramAccess/lib/opus/opus-x86.dll",
+              "globalPlugins/telegramAccess/lib/sonic/sonic-x64.dll",
+              "globalPlugins/telegramAccess/lib/sonic/sonic-x86.dll",
+          ]
+          missing = [name for name in needed if name not in names]
+          if missing:
+              sys.exit(f"Missing from {path}: {missing}")
+          print(f"{path}: {len(names)} files, all needed ones present")
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: addon
+          path: dist/*.nvda-addon
+
+  github-release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          sparse-checkout: CHANGELOG.md
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: addon
+          path: dist
+
+      - name: Create the GitHub release with the add-on
+        # GitHub records each file's SHA-256, which the add-on checks before installing an update.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          # The release notes are this version's section of CHANGELOG.md ("## 0.2.0"); users read them in
+          # the add-on's update window before installing.
+          awk -v v="$version" '$0 ~ "^## \\[?v?" v "\\]?( |$)" {found=1; next} found && /^## / {exit} found' \
+            CHANGELOG.md > notes.md
+          if [ ! -s notes.md ]; then
+            echo "CHANGELOG.md has no section for $version." >&2
+            exit 1
+          fi
+          gh release create "$GITHUB_REF_NAME" dist/*.nvda-addon \
+            --title "Telegram Access $version" --notes-file notes.md

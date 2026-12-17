@@ -1,0 +1,17 @@
+[project]
+name = "telegram-access"
+version = "0.1.0"
+description = "Development tools for the Telegram Access NVDA add-on."
+requires-python = ">=3.11"
+license = "GPL-2.0-or-later"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.16", "markdown>=3.5", "telethon==1.46.0", "ziglang==0.17.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+# Telethon and the packages it needs, copied into the add-on by tools/vendor.py.
+extend-exclude = ["addon/globalPlugins/telegramAccess/lib"]

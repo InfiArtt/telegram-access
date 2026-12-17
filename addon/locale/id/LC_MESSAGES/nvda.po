@@ -1,0 +1,2479 @@
+# Indonesian translation of the Telegram Access add-on.
+# This file is covered by the GNU General Public License.
+msgid ""
+msgstr ""
+"Project-Id-Version: telegramAccess 0.1.0\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Telegram Access"
+msgstr "Telegram Access"
+
+msgid "Connecting to Telegram…"
+msgstr "Menyambung ke Telegram…"
+
+msgid "Opens Telegram"
+msgstr "Membuka Telegram"
+
+msgid "Logged in to Telegram. Loading chats…"
+msgstr "Sudah masuk ke Telegram. Memuat chat…"
+
+msgid "Same as NVDA"
+msgstr "Sama seperti NVDA"
+
+msgid "&Language (after restarting NVDA):"
+msgstr "&Bahasa (setelah NVDA dimulai ulang):"
+
+msgid "All messages, except muted chats"
+msgstr "Semua pesan, kecuali chat yang dibisukan"
+
+msgid "Only personal chats"
+msgstr "Hanya chat pribadi"
+
+msgid "Only the open chat"
+msgstr "Hanya chat yang terbuka"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "&Read out new messages:"
+msgstr "&Bacakan pesan baru:"
+
+msgid "&New message sound volume:"
+msgstr "Volume suara pesan &baru:"
+
+msgid "&Other sounds volume:"
+msgstr "Volume suara &lainnya:"
+
+msgid "Your own API ID and API hash are optional. Leave them empty to use the add-on's."
+msgstr "API ID dan API hash milik Anda sendiri tidak wajib. Biarkan kosong untuk memakai milik add-on."
+
+msgid "This copy of the add-on has no API ID of its own. Enter yours from my.telegram.org."
+msgstr "Salinan add-on ini tidak punya API ID sendiri. Masukkan milik Anda dari my.telegram.org."
+
+msgid "Your own API &ID (from my.telegram.org):"
+msgstr "API &ID milik Anda (dari my.telegram.org):"
+
+msgid "Your own API &hash:"
+msgstr "API &hash milik Anda:"
+
+msgid "Logged out of Telegram"
+msgstr "Sudah keluar dari Telegram"
+
+msgid "Loading chats…"
+msgstr "Memuat chat…"
+
+msgid "The API ID is a number, and the API hash is 32 letters and digits. Check both, or leave both empty to use the add-on's."
+msgstr "API ID berupa angka, dan API hash terdiri dari 32 huruf dan angka. Periksa keduanya, atau kosongkan keduanya untuk memakai milik add-on."
+
+msgid "&Connect to Telegram when NVDA starts, to hear new messages"
+msgstr "&Sambungkan ke Telegram saat NVDA mulai, agar pesan baru terdengar"
+
+msgid "Play &sounds"
+msgstr "Putar &suara"
+
+msgid "Chats"
+msgstr "Chat"
+
+msgid "Archived"
+msgstr "Diarsipkan"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Comments"
+msgstr "Komentar"
+
+msgid "No unread chats"
+msgstr "Tidak ada chat yang belum dibaca"
+
+msgid "Open a topic to read and write in it."
+msgstr "Buka sebuah topik untuk membaca dan menulis di dalamnya."
+
+msgid "Loading older messages"
+msgstr "Memuat pesan lebih lama"
+
+msgid "Downloading…"
+msgstr "Mengunduh…"
+
+msgid "Forward to"
+msgstr "Teruskan ke"
+
+msgid "&Forward"
+msgstr "&Teruskan"
+
+msgid "Cancel reply"
+msgstr "Batalkan balasan"
+
+msgid "Editing your message"
+msgstr "Mengedit pesan Anda"
+
+msgid "Cancel edit"
+msgstr "Batalkan edit"
+
+msgid "Marked as read"
+msgstr "Ditandai sudah dibaca"
+
+msgid "Loading…"
+msgstr "Memuat…"
+
+msgid "Log out of Telegram on this computer? You will need a new login code to come back."
+msgstr "Keluar dari Telegram di komputer ini? Untuk masuk lagi, Anda perlu kode login baru."
+
+msgid "Log out"
+msgstr "Keluar"
+
+msgid "&New chat (Ctrl+N)"
+msgstr "Chat &baru (Ctrl+N)"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Your profile: name, bio and username"
+msgstr "Profil Anda: nama, bio, dan username"
+
+msgid "Privacy: last seen, phone number, calls, groups and more"
+msgstr "Privasi: terakhir dilihat, nomor telepon, panggilan, grup, dan lainnya"
+
+msgid "Devices: where you are logged in"
+msgstr "Perangkat: tempat akun Anda masuk"
+
+msgid "Blocked people and bots"
+msgstr "Orang dan bot yang diblokir"
+
+msgid "Add-on settings: notifications, sounds and volumes"
+msgstr "Pengaturan add-on: notifikasi, suara, dan volume"
+
+msgid "Keyboard shortcuts"
+msgstr "Pintasan keyboard"
+
+msgid "Log out of Telegram here"
+msgstr "Keluar dari Telegram di sini"
+
+msgid "More options"
+msgstr "Opsi lainnya"
+
+msgid "&Messages:"
+msgstr "&Pesan:"
+
+msgid "Typ&e a message:"
+msgstr "K&etik pesan:"
+
+msgid "&Attach"
+msgstr "L&ampirkan"
+
+msgid "&Send"
+msgstr "&Kirim"
+
+msgid "No archived chats"
+msgstr "Tidak ada chat yang diarsipkan"
+
+msgid "&Topics:"
+msgstr "&Topik:"
+
+msgid "No topics"
+msgstr "Tidak ada topik"
+
+msgid "No messages yet"
+msgstr "Belum ada pesan"
+
+msgid "You are not in this chat. Join it from More options."
+msgstr "Anda belum bergabung di chat ini. Bergabunglah lewat Opsi lainnya."
+
+msgid "This post has no comments"
+msgstr "Postingan ini tidak punya komentar"
+
+msgid "This kind of file is not opened, to keep your computer safe. Save it with Alt+D instead."
+msgstr "File jenis ini tidak dibuka, demi keamanan komputer Anda. Simpan saja dengan Alt+D."
+
+msgid "This message has no file"
+msgstr "Pesan ini tidak berisi file"
+
+msgid "This message has no buttons"
+msgstr "Pesan ini tidak punya tombol"
+
+msgid "Remove my reaction"
+msgstr "Hapus reaksi saya"
+
+msgid "Copied"
+msgstr "Disalin"
+
+msgid "No text"
+msgstr "Tidak ada teks"
+
+msgid "This message has no links"
+msgstr "Pesan ini tidak berisi tautan"
+
+msgid "Delete message"
+msgstr "Hapus pesan"
+
+msgid "Delete for &everyone"
+msgstr "Hapus untuk se&mua orang"
+
+msgid "Delete for &me"
+msgstr "Hapus untuk sa&ya"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Deleted"
+msgstr "Dihapus"
+
+msgid "React (Alt+Y)"
+msgstr "Beri reaksi (Alt+Y)"
+
+msgid "Forward (Alt+F)"
+msgstr "Teruskan (Alt+F)"
+
+msgid "Copy (Ctrl+C)"
+msgstr "Salin (Ctrl+C)"
+
+msgid "Delete (Delete)"
+msgstr "Hapus (Delete)"
+
+msgid "No message of yours to edit"
+msgstr "Tidak ada pesan Anda yang bisa diedit"
+
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "Choose files to send"
+msgstr "Pilih file yang akan dikirim"
+
+msgid "Sending…"
+msgstr "Mengirim…"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Marked as unread"
+msgstr "Ditandai belum dibaca"
+
+msgid "Block"
+msgstr "Blokir"
+
+msgid "Blocked"
+msgstr "Diblokir"
+
+msgid "Delete chat"
+msgstr "Hapus chat"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Joined"
+msgstr "Sudah bergabung"
+
+msgid "Join"
+msgstr "Gabung"
+
+msgid "Logged out"
+msgstr "Sudah dikeluarkan"
+
+msgid "Unblocked"
+msgstr "Blokir dibuka"
+
+msgid "Sections (Enter opens):"
+msgstr "Bagian (Enter membuka):"
+
+msgid "&Search chats:"
+msgstr "&Cari chat:"
+
+msgid "&Filter (Alt+Shift+1 to Alt+Shift+6):"
+msgstr "&Filter (Alt+Shift+1 sampai Alt+Shift+6):"
+
+msgid "&Chats:"
+msgstr "Daftar c&hat:"
+
+msgid "&Archived chats:"
+msgstr "Chat yang &diarsipkan:"
+
+msgid "Se&ttings:"
+msgstr "&Pengaturan:"
+
+msgid "No chats"
+msgstr "Tidak ada chat"
+
+msgid "&Comments:"
+msgstr "&Komentar:"
+
+msgid "Beginning of the chat"
+msgstr "Awal chat"
+
+msgid "Bot buttons"
+msgstr "Tombol bot"
+
+msgid "&Buttons:"
+msgstr "&Tombol:"
+
+msgid "React"
+msgstr "Beri reaksi"
+
+msgid "&Reactions:"
+msgstr "&Reaksi:"
+
+msgid "Links"
+msgstr "Tautan"
+
+msgid "&Links:"
+msgstr "&Tautan:"
+
+msgid "Pinned"
+msgstr "Disematkan"
+
+msgid "Unpinned"
+msgstr "Sematan dilepas"
+
+msgid "Reply (Alt+R)"
+msgstr "Balas (Alt+R)"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Download to Downloads (Alt+D)"
+msgstr "Unduh ke folder Downloads (Alt+D)"
+
+msgid "Open link (Alt+L)"
+msgstr "Buka tautan (Alt+L)"
+
+msgid "Bot buttons (Alt+B)"
+msgstr "Tombol bot (Alt+B)"
+
+msgid "Comments (Alt+O)"
+msgstr "Komentar (Alt+O)"
+
+msgid "Poll: vote and results"
+msgstr "Polling: pilih jawaban dan lihat hasil"
+
+msgid "Unpin"
+msgstr "Lepas sematan"
+
+msgid "Pin"
+msgstr "Sematkan"
+
+msgid "Replying to {sender}: {text}"
+msgstr "Membalas {sender}: {text}"
+
+msgid "Edited"
+msgstr "Diedit"
+
+msgid "Mark as read"
+msgstr "Tandai sudah dibaca"
+
+msgid "Mark as unread"
+msgstr "Tandai belum dibaca"
+
+msgid "Leave"
+msgstr "Keluar dari grup atau channel"
+
+msgid "Muted"
+msgstr "Dibisukan"
+
+msgid "Unmuted"
+msgstr "Notifikasi dibunyikan"
+
+msgid "Unarchived"
+msgstr "Dikeluarkan dari arsip"
+
+msgid "Leave {name}?"
+msgstr "Keluar dari {name}?"
+
+msgid "Delete the chat with {name}? Its messages are deleted for you."
+msgstr "Hapus chat dengan {name}? Pesannya akan terhapus untuk Anda."
+
+msgid "Join {name}? It has {count} members."
+msgstr "Bergabung ke {name}? Anggotanya {count} orang."
+
+msgid "No unread messages"
+msgstr "Tidak ada pesan belum dibaca"
+
+msgid "This topic is closed."
+msgstr "Topik ini sudah ditutup."
+
+msgid "Saved in Downloads: {name}"
+msgstr "Disimpan di Downloads: {name}"
+
+msgid "Vote sent"
+msgstr "Pilihan terkirim"
+
+msgid "Vote taken back"
+msgstr "Pilihan ditarik"
+
+msgid "Reaction removed"
+msgstr "Reaksi dihapus"
+
+msgid "Forwarded to {chat}"
+msgstr "Diteruskan ke {chat}"
+
+msgid "Delete this message?\n\n{message}"
+msgstr "Hapus pesan ini?\n\n{message}"
+
+msgid "Sending {count} files…"
+msgstr "Mengirim {count} file…"
+
+msgid "Unmute"
+msgstr "Bunyikan notifikasi"
+
+msgid "Mute"
+msgstr "Bisukan"
+
+msgid "Unarchive"
+msgstr "Keluarkan dari arsip"
+
+msgid "Archive"
+msgstr "Arsipkan"
+
+msgid "Block {name}? They will not be able to write to you or call you."
+msgstr "Blokir {name}? Mereka tidak akan bisa mengirim pesan atau menelepon Anda."
+
+msgid "Profile saved"
+msgstr "Profil disimpan"
+
+msgid "Privacy saved"
+msgstr "Privasi disimpan"
+
+msgid "This is this computer. Use Log out of Telegram here instead."
+msgstr "Ini komputer ini. Gunakan Keluar dari Telegram di sini."
+
+msgid "Log out device"
+msgstr "Keluarkan perangkat"
+
+msgid "Devices"
+msgstr "Perangkat"
+
+msgid "&Logged in on:"
+msgstr "&Masuk di:"
+
+msgid "&Blocked people and bots:"
+msgstr "Orang dan bot yang &diblokir:"
+
+msgid "No chat open"
+msgstr "Tidak ada chat yang terbuka"
+
+msgid "&Press"
+msgstr "&Tekan"
+
+msgid "&React"
+msgstr "&Beri reaksi"
+
+msgid "&Open"
+msgstr "&Buka"
+
+msgid "Reacted {emoji}"
+msgstr "Bereaksi {emoji}"
+
+msgid "Log out {device}?"
+msgstr "Keluarkan {device}?"
+
+msgid "Log &out this device"
+msgstr "&Keluarkan perangkat ini"
+
+msgid "Nobody is blocked"
+msgstr "Tidak ada yang diblokir"
+
+msgid "&Unblock"
+msgstr "&Buka blokir"
+
+msgid "Message"
+msgstr "Pesan"
+
+msgid "&Answers (Space checks):"
+msgstr "&Jawaban (Spasi mencentang):"
+
+msgid "&Answers:"
+msgstr "&Jawaban:"
+
+msgid "&Save"
+msgstr "&Simpan"
+
+msgid "Poll"
+msgstr "Polling"
+
+msgid "&Vote"
+msgstr "&Kirim pilihan"
+
+msgid "Choose an answer first"
+msgstr "Pilih jawaban dulu"
+
+msgid "Your profile"
+msgstr "Profil Anda"
+
+msgid "&First name:"
+msgstr "Nama &depan:"
+
+msgid "&Last name:"
+msgstr "Nama &belakang:"
+
+msgid "&Bio (up to 70 characters):"
+msgstr "B&io (paling banyak 70 karakter):"
+
+msgid "&Username, without @ (people can find you by it):"
+msgstr "&Username, tanpa @ (orang bisa menemukan Anda dengannya):"
+
+msgid "Privacy"
+msgstr "Privasi"
+
+msgid "If you chose exceptions for some people in another Telegram app, changing a setting here removes that setting's exceptions."
+msgstr "Jika Anda membuat pengecualian untuk orang tertentu di aplikasi Telegram lain, mengubah pengaturan di sini menghapus pengecualian pengaturan itu."
+
+msgid "New chat"
+msgstr "Chat baru"
+
+msgid "&Open chat"
+msgstr "&Buka chat"
+
+msgid "&Retract vote"
+msgstr "&Tarik pilihan"
+
+msgid "&Phone number:"
+msgstr "Nomor &telepon:"
+
+msgid "&Name, @username, phone number with country code, or t.me link:"
+msgstr "&Nama, @username, nomor telepon dengan kode negara, atau tautan t.me:"
+
+msgid "&Found:"
+msgstr "&Ditemukan:"
+
+msgid "Nothing found"
+msgstr "Tidak ada yang ditemukan"
+
+msgid "invite link, {count} members"
+msgstr "tautan undangan, {count} anggota"
+
+msgid "&Phone number, with country code, such as +62 812 3456 7890:"
+msgstr "Nomor &telepon, dengan kode negara, misalnya +62 812 3456 7890:"
+
+msgid "Programs that use Telegram as you, not as a bot, need their own API ID and API hash from Telegram. They are free. Open my.telegram.org, log in with your phone number, choose API development tools, and create an application with any name, such as NVDA. Then copy the API ID and API hash here. They are not your password; keep them to yourself all the same."
+msgstr "Program yang memakai Telegram sebagai Anda, bukan sebagai bot, perlu API ID dan API hash sendiri dari Telegram. Keduanya gratis. Buka my.telegram.org, masuk dengan nomor telepon Anda, pilih API development tools, lalu buat aplikasi dengan nama apa saja, misalnya NVDA. Setelah itu salin API ID dan API hash ke sini. Keduanya bukan kata sandi Anda, tetapi tetap simpan untuk diri sendiri."
+
+msgid "API &ID:"
+msgstr "API &ID:"
+
+msgid "API &hash:"
+msgstr "API &hash:"
+
+msgid "Type the phone number of your Telegram account. Telegram sends a login code to it."
+msgstr "Ketik nomor telepon akun Telegram Anda. Telegram akan mengirim kode login ke nomor itu."
+
+msgid "Telegram sent a login code, usually as a message in the Telegram app on your phone, from Telegram itself. Never give this code to anyone."
+msgstr "Telegram sudah mengirim kode login, biasanya berupa pesan dari Telegram sendiri di aplikasi Telegram di HP Anda. Jangan pernah memberikan kode ini kepada siapa pun."
+
+msgid "Login &code:"
+msgstr "&Kode login:"
+
+msgid "Your account has two-step verification. Type its password, the one you chose in Telegram."
+msgstr "Akun Anda memakai verifikasi dua langkah. Ketik kata sandinya, yang Anda buat di Telegram."
+
+msgid "Pass&word:"
+msgstr "Kata &sandi:"
+
+msgid "Asking Telegram for a code…"
+msgstr "Meminta kode ke Telegram…"
+
+msgid "Logging in…"
+msgstr "Sedang masuk…"
+
+msgid "Log in to Telegram"
+msgstr "Masuk ke Telegram"
+
+msgid "&Next"
+msgstr "&Berikutnya"
+
+msgid "&Back"
+msgstr "&Kembali"
+
+msgid "&Open my.telegram.org"
+msgstr "&Buka my.telegram.org"
+
+msgid "&Log in"
+msgstr "&Masuk"
+
+msgid "The API ID is a number, and the API hash is 32 letters and digits. Check both."
+msgstr "API ID berupa angka, dan API hash terdiri dari 32 huruf dan angka. Periksa keduanya."
+
+msgid "Code sent by SMS"
+msgstr "Kode dikirim lewat SMS"
+
+msgid "Code sent to the Telegram app"
+msgstr "Kode dikirim ke aplikasi Telegram"
+
+msgid "Notice"
+msgstr "Pemberitahuan"
+
+msgid "sent"
+msgstr "terkirim"
+
+msgid "Something went wrong. Details are in NVDA's log."
+msgstr "Terjadi kesalahan. Rinciannya ada di log NVDA."
+
+msgid "You cannot send messages in this chat."
+msgstr "Anda tidak bisa mengirim pesan di chat ini."
+
+msgid "All"
+msgstr "Semua"
+
+msgid "Unread"
+msgstr "Belum dibaca"
+
+msgid "Personal"
+msgstr "Pribadi"
+
+msgid "Groups"
+msgstr "Grup"
+
+msgid "Channels"
+msgstr "Channel"
+
+msgid "Bots"
+msgstr "Bot"
+
+msgid "You"
+msgstr "Anda"
+
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Location"
+msgstr "Lokasi"
+
+msgid "Message this add-on cannot show yet"
+msgstr "Pesan yang belum bisa ditampilkan add-on ini"
+
+msgid "sending"
+msgstr "sedang dikirim"
+
+msgid "read"
+msgstr "dibaca"
+
+msgid "Last seen and online"
+msgstr "Terakhir dilihat dan online"
+
+msgid "Phone number"
+msgstr "Nomor telepon"
+
+msgid "Profile photo"
+msgstr "Foto profil"
+
+msgid "Bio"
+msgstr "Bio"
+
+msgid "Forwarded messages link to your account"
+msgstr "Pesan yang diteruskan menautkan ke akun Anda"
+
+msgid "Calls"
+msgstr "Panggilan"
+
+msgid "Adding you to groups and channels"
+msgstr "Menambahkan Anda ke grup dan channel"
+
+msgid "Everybody"
+msgstr "Semua orang"
+
+msgid "My contacts"
+msgstr "Kontak saya"
+
+msgid "Nobody"
+msgstr "Tidak ada"
+
+msgid "group"
+msgstr "grup"
+
+msgid "channel"
+msgstr "channel"
+
+msgid "bot"
+msgstr "bot"
+
+msgid "the rest is in the chat"
+msgstr "sisanya ada di chat"
+
+msgid "online"
+msgstr "online"
+
+msgid "Enter your API ID and API hash from my.telegram.org first."
+msgstr "Masukkan API ID dan API hash dari my.telegram.org dulu."
+
+msgid "Telegram did not accept the API ID or API hash. Copy them again from my.telegram.org."
+msgstr "Telegram tidak menerima API ID atau API hash. Salin lagi dari my.telegram.org."
+
+msgid "Telegram does not know this number. Type it with its country code, such as +62 812 3456 7890."
+msgstr "Telegram tidak mengenal nomor ini. Ketik dengan kode negaranya, misalnya +62 812 3456 7890."
+
+msgid "This number is banned from Telegram. Contact Telegram's support from the official app."
+msgstr "Nomor ini diblokir oleh Telegram. Hubungi dukungan Telegram dari aplikasi resminya."
+
+msgid "The code is not right. Check it and type it again."
+msgstr "Kodenya salah. Periksa lalu ketik lagi."
+
+msgid "The code has expired. Go back and ask for a new one."
+msgstr "Kodenya sudah kedaluwarsa. Kembali lalu minta kode baru."
+
+msgid "The password is not right. Type it again."
+msgstr "Kata sandinya salah. Ketik lagi."
+
+msgid "You are logged out of Telegram here. Press NVDA+Control+Shift+T to log in again."
+msgstr "Anda sudah keluar dari Telegram di sini. Tekan NVDA+Control+Shift+T untuk masuk lagi."
+
+msgid "Telegram cannot be reached. Check the internet connection; the add-on keeps trying."
+msgstr "Telegram tidak bisa dihubungi. Periksa koneksi internet; add-on akan terus mencoba."
+
+msgid "Nothing was changed."
+msgstr "Tidak ada yang berubah."
+
+msgid "This message can no longer be changed."
+msgstr "Pesan ini sudah tidak bisa diubah."
+
+msgid "This username is taken. Choose another."
+msgstr "Username ini sudah dipakai. Pilih yang lain."
+
+msgid "No one has this username, or it is not allowed. Usernames have 5 to 32 letters, digits and underscores."
+msgstr "Tidak ada yang memakai username ini, atau username ini tidak diizinkan. Username terdiri dari 5 sampai 32 huruf, angka, dan garis bawah."
+
+msgid "This invite link no longer works. Ask for a new one."
+msgstr "Tautan undangan ini sudah tidak berlaku. Minta yang baru."
+
+msgid "Your request to join was sent. The admins will decide."
+msgstr "Permintaan bergabung sudah dikirim. Admin yang akan memutuskan."
+
+msgid "You are in too many groups and channels. Leave some first."
+msgstr "Anda sudah ada di terlalu banyak grup dan channel. Keluar dari beberapa dulu."
+
+msgid "Telegram lets a device log out others only after it has been logged in for a day."
+msgstr "Telegram baru mengizinkan perangkat mengeluarkan perangkat lain setelah perangkat itu masuk selama sehari."
+
+msgid "This message or its file is no longer there."
+msgstr "Pesan ini atau file-nya sudah tidak ada."
+
+msgid "Only the channel's admins can post here."
+msgstr "Hanya admin channel yang bisa memposting di sini."
+
+msgid "Missed call"
+msgstr "Panggilan tak terjawab"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video message"
+msgstr "Pesan video"
+
+msgid "Voice message"
+msgstr "Pesan suara"
+
+msgid "reactions: {list}"
+msgstr "reaksi: {list}"
+
+msgid "edited"
+msgstr "diedit"
+
+msgid "has buttons"
+msgstr "ada tombol"
+
+msgid "pinned"
+msgstr "disematkan"
+
+msgid "closed"
+msgstr "ditutup"
+
+msgid "muted"
+msgstr "dibisukan"
+
+msgid "your vote"
+msgstr "pilihan Anda"
+
+msgid "correct answer"
+msgstr "jawaban yang benar"
+
+msgid "Quiz"
+msgstr "Kuis"
+
+msgid "Closed"
+msgstr "Ditutup"
+
+msgid "this device"
+msgstr "perangkat ini"
+
+msgid "New message from {sender}: {message}"
+msgstr "Pesan baru dari {sender}: {message}"
+
+msgid "{names} are typing…"
+msgstr "{names} sedang mengetik…"
+
+msgid "yesterday {time}"
+msgstr "kemarin {time}"
+
+msgid "{name} joined"
+msgstr "{name} bergabung"
+
+msgid "{name} joined with an invite link"
+msgstr "{name} bergabung lewat tautan undangan"
+
+msgid "{actor} added {names}"
+msgstr "{actor} menambahkan {names}"
+
+msgid "{name} left"
+msgstr "{name} keluar"
+
+msgid "{actor} removed {name}"
+msgstr "{actor} mengeluarkan {name}"
+
+msgid "{actor} created the group \"{title}\""
+msgstr "{actor} membuat grup \"{title}\""
+
+msgid "{actor} changed the name to \"{title}\""
+msgstr "{actor} mengganti nama menjadi \"{title}\""
+
+msgid "{actor} changed the photo"
+msgstr "{actor} mengganti foto"
+
+msgid "{actor} pinned a message"
+msgstr "{actor} menyematkan pesan"
+
+msgid "Call, {duration}"
+msgstr "Panggilan, {duration}"
+
+msgid "{actor} took a screenshot"
+msgstr "{actor} mengambil tangkapan layar"
+
+msgid "Audio: {name}"
+msgstr "Audio: {name}"
+
+msgid "File: {name}"
+msgstr "File: {name}"
+
+msgid "Poll: {question}"
+msgstr "Polling: {question}"
+
+msgid "Contact: {name}"
+msgstr "Kontak: {name}"
+
+msgid "forwarded"
+msgstr "diteruskan"
+
+msgid "Several answers can be chosen"
+msgstr "Boleh memilih lebih dari satu jawaban"
+
+msgid "{count} votes in all"
+msgstr "Total {count} suara"
+
+msgid "marked unread"
+msgstr "ditandai belum dibaca"
+
+msgid "New message from {sender}"
+msgstr "Pesan baru dari {sender}"
+
+msgid "New message in {chat} from {sender}: {message}"
+msgstr "Pesan baru di {chat} dari {sender}: {message}"
+
+msgid "last seen {time}"
+msgstr "terakhir dilihat {time}"
+
+msgid "{name} is typing…"
+msgstr "{name} sedang mengetik…"
+
+msgid "Telegram asks you to wait {seconds} seconds before trying again."
+msgstr "Telegram meminta Anda menunggu {seconds} detik sebelum mencoba lagi."
+
+msgid "Video, {duration}"
+msgstr "Video, {duration}"
+
+msgid "Video message, {duration}"
+msgstr "Pesan video, {duration}"
+
+msgid "Voice message, {duration}"
+msgstr "Pesan suara, {duration}"
+
+msgid "quoting {sender}: \"{text}\""
+msgstr "mengutip {sender}: \"{text}\""
+
+msgid "forwarded from {name}"
+msgstr "diteruskan dari {name}"
+
+msgid "{count} comments"
+msgstr "{count} komentar"
+
+msgid "{count} views"
+msgstr "dilihat {count} kali"
+
+msgid "{count} unread"
+msgstr "{count} belum dibaca"
+
+msgid "{count} mentions"
+msgstr "{count} sebutan"
+
+msgid "{count} votes, {percent}%"
+msgstr "{count} suara, {percent}%"
+
+msgid "New message in {chat} from {sender}"
+msgstr "Pesan baru di {chat} dari {sender}"
+
+msgid "{count} members"
+msgstr "{count} anggota"
+
+msgid "Sticker {emoji}"
+msgstr "Stiker {emoji}"
+
+msgid "active {time}"
+msgstr "aktif {time}"
+
+msgid "&Yes"
+msgstr "&Ya"
+
+msgid "&No"
+msgstr "&Tidak"
+
+msgid "From any program"
+msgstr "Dari program apa pun"
+
+msgid "General"
+msgstr "Umum"
+
+msgid "Chat list"
+msgstr "Daftar chat"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "Typing a message"
+msgstr "Mengetik pesan"
+
+msgid "Messages"
+msgstr "Pesan"
+
+msgid "Open Telegram"
+msgstr "Buka Telegram"
+
+msgid "Ctrl+1 to Ctrl+3"
+msgstr "Ctrl+1 sampai Ctrl+3"
+
+msgid "Chats, Archived, Settings"
+msgstr "Chat, Diarsipkan, Pengaturan"
+
+msgid "New chat: find a person, group, channel or bot"
+msgstr "Chat baru: cari orang, grup, channel, atau bot"
+
+msgid "Next section; in a chat, next chat"
+msgstr "Bagian berikutnya; di chat, chat berikutnya"
+
+msgid "Previous section; in a chat, previous chat"
+msgstr "Bagian sebelumnya; di chat, chat sebelumnya"
+
+msgid "Close chat, or close the window; Telegram stays connected"
+msgstr "Tutup chat, atau tutup jendela; Telegram tetap tersambung"
+
+msgid "Close the open chat; the chat list stays"
+msgstr "Tutup chat yang terbuka; daftar chat tetap ada"
+
+msgid "Search chats"
+msgstr "Cari chat"
+
+msgid "Alt+Shift+1 to Alt+Shift+6"
+msgstr "Alt+Shift+1 sampai Alt+Shift+6"
+
+msgid "All, Unread, Personal, Groups, Channels, Bots"
+msgstr "Semua, Belum dibaca, Pribadi, Grup, Channel, Bot"
+
+msgid "Next unread chat"
+msgstr "Chat belum dibaca berikutnya"
+
+msgid "Open chat"
+msgstr "Buka chat"
+
+msgid "Applications"
+msgstr "Tombol Aplikasi"
+
+msgid "Archive, mute, pin, mark as unread, delete"
+msgstr "Arsipkan, bisukan, sematkan, tandai belum dibaca, hapus"
+
+msgid "Delete chat or leave the group"
+msgstr "Hapus chat atau keluar dari grup"
+
+msgid "First unread message"
+msgstr "Pesan pertama yang belum dibaca"
+
+msgid "Type a message"
+msgstr "Ketik pesan"
+
+msgid "Online or last seen"
+msgstr "Online atau terakhir dilihat"
+
+msgid "Attach a file"
+msgstr "Lampirkan file"
+
+msgid "Send"
+msgstr "Kirim"
+
+msgid "New line"
+msgstr "Baris baru"
+
+msgid "Up Arrow, in the empty box"
+msgstr "Panah atas, di kotak kosong"
+
+msgid "Edit last message"
+msgstr "Edit pesan terakhir"
+
+msgid "Cancel reply or edit"
+msgstr "Batalkan balasan atau edit"
+
+msgid "Reply"
+msgstr "Balas"
+
+msgid "Forward"
+msgstr "Teruskan"
+
+msgid "Read the message's text"
+msgstr "Baca teks pesan"
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Download to the Downloads folder"
+msgstr "Unduh ke folder Downloads"
+
+msgid "Open link"
+msgstr "Buka tautan"
+
+msgid "Edit, reply, forward and more"
+msgstr "Edit, balas, teruskan, dan lainnya"
+
+msgid "Up Arrow, on the first message"
+msgstr "Panah atas, di pesan pertama"
+
+msgid "Load older messages"
+msgstr "Muat pesan lebih lama"
+
+msgid "&Auto-delete messages in new chats:"
+msgstr "Hapus pesan &otomatis di chat baru:"
+
+msgid "&Delete my account if I am away for:"
+msgstr "Hapus akun saya kalau tidak a&ktif selama:"
+
+msgid "&Hide when I read messages (then you don't see others' read time either)"
+msgstr "Sembunyikan &waktu saya membaca pesan (Anda juga tidak melihat waktu baca orang lain)"
+
+msgid "&Keep chats in the archive when new messages come"
+msgstr "&Tetap di arsip walaupun ada pesan baru"
+
+msgid "&Log out devices not used for:"
+msgstr "&Keluarkan perangkat yang tidak dipakai selama:"
+
+msgid "&Microphone for voice messages:"
+msgstr "&Mikrofon untuk pesan suara:"
+
+msgid "&Voice message volume:"
+msgstr "Volume pesan s&uara:"
+
+msgid "1 month"
+msgstr "1 bulan"
+
+msgid "1 week"
+msgstr "1 minggu"
+
+msgid "1 year"
+msgstr "1 tahun"
+
+msgid "18 months"
+msgstr "18 bulan"
+
+msgid "2 years"
+msgstr "2 tahun"
+
+msgid "3 months"
+msgstr "3 bulan"
+
+msgid "6 months"
+msgstr "6 bulan"
+
+msgid "A&rchive and mute new chats from people not in your contacts"
+msgstr "A&rsipkan dan bisukan chat baru dari orang yang bukan kontak"
+
+msgid "Account settings"
+msgstr "Pengaturan akun"
+
+msgid "Account: notifications, auto-delete, archive, read time and more"
+msgstr "Akun: notifikasi, hapus otomatis, arsip, waktu baca, dan lainnya"
+
+msgid "After 1 day"
+msgstr "Setelah 1 hari"
+
+msgid "After 1 month"
+msgstr "Setelah 1 bulan"
+
+msgid "After 1 week"
+msgstr "Setelah 1 minggu"
+
+msgid "Back or on 5 seconds in the voice message playing"
+msgstr "Mundur atau maju 5 detik di pesan suara yang sedang diputar"
+
+msgid "Clear (64 kbps)"
+msgstr "Jernih (64 kbps)"
+
+msgid "Ctrl+D or Escape"
+msgstr "Ctrl+D atau Escape"
+
+msgid "Date of birth"
+msgstr "Tanggal lahir"
+
+msgid "Delete voice message"
+msgstr "Hapus pesan suara"
+
+msgid "Left Arrow, Right Arrow"
+msgstr "Panah kiri, panah kanan"
+
+msgid "Notifications are your Telegram account's, for your phone and Telegram's own apps. What NVDA reads out is in the add-on's settings."
+msgstr "Notifikasi di sini milik akun Telegram Anda, untuk HP dan aplikasi Telegram resmi. Pesan yang dibacakan NVDA diatur di pengaturan add-on."
+
+msgid "Notify for &groups"
+msgstr "Notifikasi untuk &grup"
+
+msgid "Notify for &personal chats"
+msgstr "Notifikasi untuk chat &pribadi"
+
+msgid "Notify for c&hannels"
+msgstr "Notifikasi untuk c&hannel"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Pause or resume recording"
+msgstr "Jeda atau lanjutkan rekaman"
+
+msgid "Paused"
+msgstr "Dijeda"
+
+msgid "Paused, {position}"
+msgstr "Dijeda, {position}"
+
+msgid "Play or pause a voice message; open a photo, video or file"
+msgstr "Putar atau jeda pesan suara; buka foto, video, atau file"
+
+msgid "Record voice messages in s&tereo (for stereo microphones)"
+msgstr "Rekam pesan suara secara s&tereo (untuk mikrofon stereo)"
+
+msgid "Record; while recording, stop and listen"
+msgstr "Rekam; saat merekam, berhenti dan dengarkan"
+
+msgid "Recording"
+msgstr "Merekam"
+
+msgid "Recording paused, {duration}"
+msgstr "Rekaman dijeda, {duration}"
+
+msgid "Recording. Ctrl+R stops and plays it back, Ctrl+Shift+R sends."
+msgstr "Merekam. Ctrl+R berhenti dan memutarnya, Ctrl+Shift+R mengirim."
+
+msgid "Send voice message"
+msgstr "Kirim pesan suara"
+
+msgid "Sending voice message…"
+msgstr "Mengirim pesan suara…"
+
+msgid "Settings saved"
+msgstr "Pengaturan disimpan"
+
+msgid "Show &sensitive content"
+msgstr "Tampilkan konten &sensitif"
+
+msgid "Show message text for channels"
+msgstr "Tampilkan isi pesan untuk channel"
+
+msgid "Show message text for groups"
+msgstr "Tampilkan isi pesan untuk grup"
+
+msgid "Show message text for personal chats"
+msgstr "Tampilkan isi pesan untuk chat pribadi"
+
+msgid "Standard, as Telegram's apps (32 kbps)"
+msgstr "Standar, seperti aplikasi Telegram (32 kbps)"
+
+msgid "Studio, for music (192 kbps)"
+msgstr "Studio, untuk musik (192 kbps)"
+
+msgid "The microphone could not be opened. Check the microphone in the add-on's settings."
+msgstr "Mikrofon tidak bisa dibuka. Periksa pilihan mikrofon di pengaturan add-on."
+
+msgid "The recording is stopped. Ctrl+Shift+R sends it, Ctrl+D throws it away."
+msgstr "Rekaman sudah berhenti. Ctrl+Shift+R mengirimnya, Ctrl+D membuangnya."
+
+msgid "The voice message was kept. Ctrl+Shift+R tries again."
+msgstr "Pesan suara tetap disimpan. Ctrl+Shift+R mencoba lagi."
+
+msgid "This voice message could not be played. Alt+D saves it."
+msgstr "Pesan suara ini tidak bisa diputar. Alt+D menyimpannya."
+
+msgid "Too short to send. Hold on a little longer."
+msgstr "Terlalu pendek untuk dikirim. Rekam sedikit lebih lama."
+
+msgid "Very clear (128 kbps)"
+msgstr "Sangat jernih (128 kbps)"
+
+msgid "Voice message &quality:"
+msgstr "&Kualitas pesan suara:"
+
+msgid "Voice message deleted"
+msgstr "Pesan suara dihapus"
+
+msgid "Voice messages"
+msgstr "Pesan suara"
+
+msgid "Voice messages need the add-on's Opus library, which is missing. Reinstall the add-on."
+msgstr "Pesan suara memerlukan library Opus milik add-on, dan library itu tidak ada. Pasang ulang add-on."
+
+msgid "Windows default"
+msgstr "Bawaan Windows"
+
+msgid "Left and Right Arrow to choose, Enter to add"
+msgstr "Panah kiri dan kanan untuk memilih, Enter untuk menambahkan"
+
+msgid "Suggestions closed"
+msgstr "Saran ditutup"
+
+msgid "Up and Down Arrow to choose, Enter to add"
+msgstr "Panah atas dan bawah untuk memilih, Enter untuk menambahkan"
+
+msgid "{count} commands"
+msgstr "{count} perintah"
+
+msgid "{count} emoji"
+msgstr "{count} emoji"
+
+msgid "{count} people"
+msgstr "{count} orang"
+
+msgid "{item}, {position} of {count}"
+msgstr "{item}, {position} dari {count}"
+
+msgid "/ at the start"
+msgstr "/ di awal"
+
+msgid "A bot's commands, Up and Down Arrow to choose"
+msgstr "Perintah bot, panah atas dan bawah untuk memilih"
+
+msgid "@ in a group"
+msgstr "@ di grup"
+
+msgid "Mention someone, Up and Down Arrow to choose"
+msgstr "Mention seseorang, panah atas dan bawah untuk memilih"
+
+msgid ":name, such as :smile"
+msgstr ":nama, misalnya :smile"
+
+msgid "Emoji, Left and Right Arrow to choose"
+msgstr "Emoji, panah kiri dan kanan untuk memilih"
+
+msgid "&Go to message"
+msgstr "&Buka pesan"
+
+msgid "&Messages found, newest first:"
+msgstr "&Pesan yang ditemukan, terbaru dulu:"
+
+msgid "Alt+Shift+7 to Alt+Shift+9"
+msgstr "Alt+Shift+7 sampai Alt+Shift+9"
+
+msgid "Bold, italic, strikethrough"
+msgstr "Tebal, miring, coret"
+
+msgid "Ctrl+B, Ctrl+I, Ctrl+Shift+X"
+msgstr "Ctrl+B, Ctrl+I, Ctrl+Shift+X"
+
+msgid "Ctrl+Shift+M, Ctrl+Shift+P"
+msgstr "Ctrl+Shift+M, Ctrl+Shift+P"
+
+msgid "Find messages containing:"
+msgstr "Cari pesan yang berisi:"
+
+msgid "Folder: {name}"
+msgstr "Folder: {name}"
+
+msgid "Monospace, spoiler"
+msgstr "Monospace, spoiler"
+
+msgid "No such folder"
+msgstr "Folder itu tidak ada"
+
+msgid "Search in chat"
+msgstr "Cari di chat"
+
+msgid "Search messages in this chat"
+msgstr "Cari pesan di chat ini"
+
+msgid "Searching…"
+msgstr "Mencari…"
+
+msgid "Your first three Telegram folders; the rest are in Filter"
+msgstr "Tiga folder Telegram pertama Anda; sisanya ada di Filter"
+
+msgid "bold"
+msgstr "tebal"
+
+msgid "italic"
+msgstr "miring"
+
+msgid "monospace"
+msgstr "monospace"
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "strikethrough"
+msgstr "coret"
+
+msgid "{count} found"
+msgstr "{count} ditemukan"
+
+msgid "{format} off"
+msgstr "{format} mati"
+
+msgid "&Open the folder for your own sounds"
+msgstr "Buka &folder suara Anda sendiri"
+
+msgid "&Sounds and volumes…"
+msgstr "&Suara dan volume…"
+
+msgid "&Translate messages into (Ctrl+T):"
+msgstr "Ter&jemahkan pesan ke (Ctrl+T):"
+
+msgid "Already in {language}"
+msgstr "Sudah dalam {language}"
+
+msgid "Bell"
+msgstr "Lonceng"
+
+msgid "Choose a WAV file for groups…"
+msgstr "Pilih file WAV untuk grup…"
+
+msgid "Choose a WAV file for personal chats…"
+msgstr "Pilih file WAV untuk chat pribadi…"
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "Could not translate. Check the internet connection and try again"
+msgstr "Tidak bisa menerjemahkan. Periksa koneksi internet lalu coba lagi"
+
+msgid "Enter sends it, Ctrl+T gives back your own words"
+msgstr "Enter mengirimnya, Ctrl+T mengembalikan kata-kata Anda"
+
+msgid "Flute"
+msgstr "Seruling"
+
+msgid "From {language}: {text}"
+msgstr "Dari {language}: {text}"
+
+msgid "In {language}: {text}"
+msgstr "Dalam {language}: {text}"
+
+msgid "Kalimba"
+msgstr "Kalimba"
+
+msgid "NVDA's language"
+msgstr "Bahasa NVDA"
+
+msgid "No sound chosen"
+msgstr "Tidak ada suara yang dipilih"
+
+msgid "Play"
+msgstr "Putar"
+
+msgid "Play the add-on's so&unds"
+msgstr "Putar s&uara add-on"
+
+msgid "Reading out and hints"
+msgstr "Pembacaan dan petunjuk"
+
+msgid "Sound for new messages in pe&rsonal chats:"
+msgstr "Suara pesan baru di chat p&ribadi:"
+
+msgid "Sounds and volumes"
+msgstr "Suara dan volume"
+
+msgid "This message has no text"
+msgstr "Pesan ini tidak berisi teks"
+
+msgid "Translate what I write into (Ctrl+T in the message box):"
+msgstr "Terjemahkan tulisan saya ke (Ctrl+T di kotak pesan):"
+
+msgid "Translating"
+msgstr "Menerjemahkan"
+
+msgid "Translation of a message from {sender}"
+msgstr "Terjemahan pesan dari {sender}"
+
+msgid "Write the message first, then Ctrl+T translates it"
+msgstr "Tulis pesannya dulu, lalu Ctrl+T menerjemahkannya"
+
+msgid "Your file: {name}"
+msgstr "File Anda: {name}"
+
+msgid "Your own words back: {text}"
+msgstr "Kata-kata Anda kembali: {text}"
+
+msgid "&Connection and API ID…"
+msgstr "&Koneksi dan API ID…"
+
+msgid "&Play the next voice message when one ends, as WhatsApp does"
+msgstr "&Putar pesan suara berikutnya saat satu pesan selesai, seperti di WhatsApp"
+
+msgid "&Translation…"
+msgstr "&Terjemahan…"
+
+msgid "Choose a sound"
+msgstr "Pilih suara"
+
+msgid "Connection and API ID"
+msgstr "Koneksi dan API ID"
+
+msgid "Micro&phone, speaker and voice messages…"
+msgstr "Mikro&fon, speaker, dan pesan suara…"
+
+msgid "Microphone, speaker and voice messages"
+msgstr "Mikrofon, speaker, dan pesan suara"
+
+msgid "Put WAV files here named as the add-on's sounds below, such as sent.wav. They play instead of the add-on's own."
+msgstr "Taruh file WAV di sini dengan nama seperti suara add-on di bawah, misalnya sent.wav. File itu diputar menggantikan suara bawaan add-on."
+
+msgid "Reading out and &hints…"
+msgstr "Pembacaan dan &petunjuk…"
+
+msgid "Sound for new messages in &groups and channels:"
+msgstr "Suara pesan baru di &grup dan channel:"
+
+msgid "Sp&eaker for voice messages:"
+msgstr "Sp&eaker untuk pesan suara:"
+
+msgid "Text goes to Google Translate only when you press Ctrl+T."
+msgstr "Teks dikirim ke Google Translate hanya saat Anda menekan Ctrl+T."
+
+msgid "Translate a message into your language; twice, show it. In the box, your text"
+msgstr "Terjemahkan pesan ke bahasa Anda; dua kali, tampilkan. Di kotak pesan, teks Anda"
+
+msgid "Translation"
+msgstr "Terjemahan"
+
+msgid "Use &hints, such as which keys send or throw away a voice message"
+msgstr "Gunakan &petunjuk, misalnya tombol untuk mengirim atau membuang pesan suara"
+
+msgid "Volume of new message sounds, in percent:"
+msgstr "Volume suara pesan baru, dalam persen:"
+
+msgid "Volume of other sounds (sent, recording, chat open), in percent:"
+msgstr "Volume suara lain (terkirim, merekam, buka chat), dalam persen:"
+
+msgid "Volume of voice messages, in percent:"
+msgstr "Volume pesan suara, dalam persen:"
+
+msgid "WAV sound files"
+msgstr "File suara WAV"
+
+msgid "&Add"
+msgstr "&Tambahkan"
+
+msgid "&Contact…"
+msgstr "&Kontak…"
+
+msgid "&Copy"
+msgstr "&Salin"
+
+msgid "&Description:"
+msgstr "&Deskripsi:"
+
+msgid "&Poll…"
+msgstr "&Polling…"
+
+msgid "&Post"
+msgstr "&Kirim"
+
+msgid "&Question:"
+msgstr "&Pertanyaan:"
+
+msgid "&Sticker…"
+msgstr "&Stiker…"
+
+msgid "No pinned messages"
+msgstr "Tidak ada pesan yang disematkan"
+
+msgid "No unread mentions"
+msgstr "Tidak ada sebutan yang belum dibaca"
+
+msgid "Nobody yet"
+msgstr "Belum ada"
+
+msgid "Opening…"
+msgstr "Membuka…"
+
+msgid "Photos"
+msgstr "Foto"
+
+msgid "Pinned messages"
+msgstr "Pesan yang disematkan"
+
+msgid "Posting…"
+msgstr "Mengirim…"
+
+msgid "Reactions"
+msgstr "Reaksi"
+
+msgid "Read by"
+msgstr "Dibaca oleh"
+
+msgid "Saved"
+msgstr "Disimpan"
+
+msgid "Sent"
+msgstr "Terkirim"
+
+msgid "This message has no photo"
+msgstr "Pesan ini tidak berisi foto"
+
+msgid "admin"
+msgstr "admin"
+
+msgid "&Answers, one on each line (2 to 10):"
+msgstr "&Jawaban, satu per baris (2 sampai 10):"
+
+msgid "&Caption (optional):"
+msgstr "&Keterangan (opsional):"
+
+msgid "&Contacts:"
+msgstr "&Kontak:"
+
+msgid "&Day:"
+msgstr "&Hari:"
+
+msgid "&Delete"
+msgstr "&Hapus"
+
+msgid "&Delete contact"
+msgstr "&Hapus kontak"
+
+msgid "&Description (optional):"
+msgstr "&Deskripsi (opsional):"
+
+msgid "&Files: photos, videos, documents…"
+msgstr "&File: foto, video, dokumen…"
+
+msgid "&GIFs:"
+msgstr "&GIF:"
+
+msgid "&GIF…"
+msgstr "&GIF…"
+
+msgid "&Last name (optional):"
+msgstr "Nama &belakang (opsional):"
+
+msgid "&Link:"
+msgstr "&Tautan:"
+
+msgid "&Make a:"
+msgstr "&Buat:"
+
+msgid "&Make it"
+msgstr "&Buat sekarang"
+
+msgid "&Message"
+msgstr "&Kirim pesan"
+
+msgid "&More than one answer can be chosen"
+msgstr "&Boleh memilih lebih dari satu jawaban"
+
+msgid "&Name:"
+msgstr "&Nama:"
+
+msgid "&New link"
+msgstr "Tautan &baru"
+
+msgid "&Next: add people"
+msgstr "&Berikutnya: tambahkan orang"
+
+msgid "&People (Space checks):"
+msgstr "&Orang (Spasi untuk mencentang):"
+
+msgid "&People, owner and admins first:"
+msgstr "&Orang, pemilik dan admin di atas:"
+
+msgid "&Phone number, with the country code, such as +62 812 3456 7890:"
+msgstr "Nomor &HP, dengan kode negara, misalnya +62 812 3456 7890:"
+
+msgid "&Pinned messages, newest first:"
+msgstr "&Pesan yang disematkan, terbaru dulu:"
+
+msgid "&Post a photo story…"
+msgstr "&Posting story foto…"
+
+msgid "&Quiz: one answer is right"
+msgstr "&Kuis: satu jawaban benar"
+
+msgid "&Read by:"
+msgstr "&Dibaca oleh:"
+
+msgid "&Refresh"
+msgstr "&Muat ulang"
+
+msgid "&Remove"
+msgstr "&Keluarkan"
+
+msgid "&Schedule"
+msgstr "&Jadwalkan"
+
+msgid "&Search:"
+msgstr "&Cari:"
+
+msgid "&Send poll"
+msgstr "&Kirim polling"
+
+msgid "&Stickers, favourites first:"
+msgstr "&Stiker, favorit dulu:"
+
+msgid "&Stories, new first:"
+msgstr "&Story, yang baru dulu:"
+
+msgid "&Stories, oldest first:"
+msgstr "&Story, yang terlama dulu:"
+
+msgid "&Time (hours:minutes, such as 21:30):"
+msgstr "&Jam (jam:menit, misalnya 21:30):"
+
+msgid "&Waiting to be sent:"
+msgstr "&Menunggu dikirim:"
+
+msgid "&Who sees it:"
+msgstr "&Siapa yang melihat:"
+
+msgid "A&nonymous: nobody sees who voted for what"
+msgstr "A&nonim: tidak ada yang tahu siapa memilih apa"
+
+msgid "Add a contact"
+msgstr "Tambah kontak"
+
+msgid "Add people"
+msgstr "Tambahkan orang"
+
+msgid "Add people to {name}"
+msgstr "Tambahkan orang ke {name}"
+
+msgid "Attach: files, contact, poll, sticker, GIF"
+msgstr "Lampirkan: file, kontak, polling, stiker, GIF"
+
+msgid "Channel: only you and admins post"
+msgstr "Channel: hanya Anda dan admin yang memposting"
+
+msgid "Chats, Stories, Archived, Settings"
+msgstr "Chat, Story, Diarsipkan, Pengaturan"
+
+msgid "Choose a photo for your story"
+msgstr "Pilih foto untuk story Anda"
+
+msgid "Close friends"
+msgstr "Teman dekat"
+
+msgid "Contacts"
+msgstr "Kontak"
+
+msgid "Ctrl+1 to Ctrl+4"
+msgstr "Ctrl+1 sampai Ctrl+4"
+
+msgid "Delete contact"
+msgstr "Hapus kontak"
+
+msgid "Delete {name} from your contacts?"
+msgstr "Hapus {name} dari kontak Anda?"
+
+msgid "Go to the message it answers"
+msgstr "Buka pesan yang dibalas"
+
+msgid "Go to the message it answers (Alt+Q)"
+msgstr "Buka pesan yang dibalas (Alt+Q)"
+
+msgid "Group: everyone in it can write"
+msgstr "Grup: semua anggota bisa menulis"
+
+msgid "Invite link"
+msgstr "Tautan undangan"
+
+msgid "Make a new link? The old one will stop working."
+msgstr "Buat tautan baru? Tautan lama tidak akan berfungsi lagi."
+
+msgid "Make or stop being &admin"
+msgstr "Jadikan atau berhentikan sebagai &admin"
+
+msgid "Making…"
+msgstr "Membuat…"
+
+msgid "Name and description"
+msgstr "Nama dan deskripsi"
+
+msgid "New group or channel"
+msgstr "Grup atau channel baru"
+
+msgid "New invite link"
+msgstr "Tautan undangan baru"
+
+msgid "New poll"
+msgstr "Polling baru"
+
+msgid "Next new reaction to your messages"
+msgstr "Reaksi baru berikutnya di pesan Anda"
+
+msgid "Next unread mention"
+msgstr "Sebutan berikutnya yang belum dibaca"
+
+msgid "No contacts"
+msgstr "Tidak ada kontak"
+
+msgid "No new reactions"
+msgstr "Tidak ada reaksi baru"
+
+msgid "No reactions"
+msgstr "Tidak ada reaksi"
+
+msgid "No saved GIFs. Save GIFs in Telegram's app to send them here."
+msgstr "Tidak ada GIF tersimpan. Simpan GIF di aplikasi Telegram supaya bisa dikirim dari sini."
+
+msgid "No scheduled messages"
+msgstr "Tidak ada pesan terjadwal"
+
+msgid "No stickers yet. Send or favourite stickers in Telegram's app to have them here."
+msgstr "Belum ada stiker. Kirim atau jadikan favorit stiker di aplikasi Telegram supaya muncul di sini."
+
+msgid "No stories now"
+msgstr "Tidak ada story saat ini"
+
+msgid "No text found in the photo"
+msgstr "Tidak ada teks di foto ini"
+
+msgid "Number of the &right answer (for a quiz):"
+msgstr "Nomor jawaban yang &benar (untuk kuis):"
+
+msgid "Only admins can do this."
+msgstr "Hanya admin yang bisa melakukan ini."
+
+msgid "People"
+msgstr "Anggota"
+
+msgid "Read the text in a photo"
+msgstr "Baca teks di foto"
+
+msgid "Read the text in the photo (Alt+P)"
+msgstr "Baca teks di foto (Alt+P)"
+
+msgid "Reading the photo…"
+msgstr "Membaca foto…"
+
+msgid "Remove"
+msgstr "Keluarkan"
+
+msgid "Remove {name} from {chat}?"
+msgstr "Keluarkan {name} dari {chat}?"
+
+msgid "Schedule message"
+msgstr "Jadwalkan pesan"
+
+msgid "Schedule the message"
+msgstr "Jadwalkan pesan"
+
+msgid "Scheduled for {time}"
+msgstr "Dijadwalkan untuk {time}"
+
+msgid "Scheduled messages"
+msgstr "Pesan terjadwal"
+
+msgid "Send &now"
+msgstr "Kirim &sekarang"
+
+msgid "Send a GIF"
+msgstr "Kirim GIF"
+
+msgid "Send a contact"
+msgstr "Kirim kontak"
+
+msgid "Send a sticker"
+msgstr "Kirim stiker"
+
+msgid "Send silently"
+msgstr "Kirim tanpa suara"
+
+msgid "Sent silently"
+msgstr "Terkirim tanpa suara"
+
+msgid "Stories"
+msgstr "Story"
+
+msgid "Stories of {name}"
+msgstr "Story {name}"
+
+msgid "Story"
+msgstr "Story"
+
+msgid "Story posted for 24 hours"
+msgstr "Story diposting selama 24 jam"
+
+msgid "Text in the photo"
+msgstr "Teks di foto"
+
+msgid "That time has passed. Choose a later one."
+msgstr "Waktu itu sudah lewat. Pilih yang lebih nanti."
+
+msgid "The photo could not be read."
+msgstr "Foto tidak bisa dibaca."
+
+msgid "The right answer's number is more than the answers."
+msgstr "Nomor jawaban benar melebihi jumlah jawaban."
+
+msgid "This message is not a reply"
+msgstr "Pesan ini bukan balasan"
+
+msgid "This number is not on Telegram."
+msgstr "Nomor ini tidak ada di Telegram."
+
+msgid "This person's privacy settings do not allow it."
+msgstr "Pengaturan privasi orang ini tidak mengizinkannya."
+
+msgid "Today"
+msgstr "Hari ini"
+
+msgid "Tomorrow"
+msgstr "Besok"
+
+msgid "Type the time as hours and minutes, such as 21:30."
+msgstr "Tulis jamnya sebagai jam dan menit, misalnya 21:30."
+
+msgid "Who reacted"
+msgstr "Siapa yang bereaksi"
+
+msgid "Windows' text recognition is not available. Check NVDA's Windows OCR settings."
+msgstr "Pengenalan teks Windows tidak tersedia. Periksa pengaturan Windows OCR di NVDA."
+
+msgid "Write 2 to 10 answers, one on each line."
+msgstr "Tulis 2 sampai 10 jawaban, satu per baris."
+
+msgid "Write the question first."
+msgstr "Tulis pertanyaannya dulu."
+
+msgid "Your story"
+msgstr "Story Anda"
+
+msgid "new"
+msgstr "baru"
+
+msgid "owner"
+msgstr "pemilik"
+
+msgid "{count} added"
+msgstr "{count} ditambahkan"
+
+msgid "{count} contacts"
+msgstr "{count} kontak"
+
+msgid "{count} more"
+msgstr "{count} lagi"
+
+msgid "{count} people in {chat}"
+msgstr "{count} orang di {chat}"
+
+msgid "{count} pinned messages"
+msgstr "{count} pesan disematkan"
+
+msgid "{name} is no longer an admin"
+msgstr "{name} bukan admin lagi"
+
+msgid "{name} is now an admin"
+msgstr "{name} sekarang admin"
+
+msgid "{name} made"
+msgstr "{name} dibuat"
+
+msgid "{name} removed"
+msgstr "{name} dikeluarkan"
+
+msgid "{name} saved"
+msgstr "{name} disimpan"
+
+msgid "{name}, {count} stories"
+msgstr "{name}, {count} story"
+
+msgid "{name}, {new} new of {count}"
+msgstr "{name}, {new} baru dari {count}"
+
+msgid "{name}, {time}"
+msgstr "{name}, {time}"
+
+msgid "{number}: {label}"
+msgstr "{number}: {label}"
+
+msgid "{time}: {message}"
+msgstr "{time}: {message}"
+
+msgid "&Name, @username, phone number with country code, or t.me link (empty: your contacts):"
+msgstr "&Nama, @username, nomor HP dengan kode negara, atau tautan t.me (kosong: kontak Anda):"
+
+msgid "Loading contacts…"
+msgstr "Memuat kontak…"
+
+msgid "Searching Telegram…"
+msgstr "Mencari di Telegram…"
+
+msgid "Nobody on Telegram has the username @{name}."
+msgstr "Tidak ada pengguna Telegram dengan username @{name}."
+
+msgid "This person charges {stars} Telegram Stars for each message. Telegram Access does not pay for messages; write to them from Telegram's app if you want to pay."
+msgstr "Orang ini memasang tarif {stars} Telegram Stars untuk setiap pesan. Telegram Access tidak membayar pesan; kirim dari aplikasi Telegram kalau Anda mau membayar."
+
+msgid "This person charges Telegram Stars for messages. Write to them from Telegram's app to pay."
+msgstr "Orang ini memasang tarif Telegram Stars untuk pesan. Kirim dari aplikasi Telegram untuk membayar."
+
+msgid "&Call back"
+msgstr "&Telepon balik"
+
+msgid "&Microphone:"
+msgstr "&Mikrofon:"
+
+msgid "&Speaker:"
+msgstr "&Speaker:"
+
+msgid "Call ended"
+msgstr "Panggilan berakhir"
+
+msgid "Call ended, {duration}"
+msgstr "Panggilan berakhir, {duration}"
+
+msgid "Call:"
+msgstr "Panggilan:"
+
+msgid "Calling {name}…"
+msgstr "Menelepon {name}…"
+
+msgid "Choose a WAV file for the ringtone…"
+msgstr "Pilih file WAV untuk nada dering…"
+
+msgid "Connected"
+msgstr "Tersambung"
+
+msgid "Declined"
+msgstr "Ditolak"
+
+msgid "Microphone and &speaker…"
+msgstr "Mikrofon dan &speaker…"
+
+msgid "Microphone and speaker"
+msgstr "Mikrofon dan speaker"
+
+msgid "Microphone off"
+msgstr "Mikrofon mati"
+
+msgid "Microphone on"
+msgstr "Mikrofon menyala"
+
+msgid "No answer"
+msgstr "Tidak diangkat"
+
+msgid "Not in a call"
+msgstr "Tidak sedang dalam panggilan"
+
+msgid "Voice call (Ctrl+Shift+C)"
+msgstr "Panggilan suara (Ctrl+Shift+C)"
+
+msgid "ended"
+msgstr "berakhir"
+
+msgid "ringing"
+msgstr "berdering"
+
+msgid "&Answer (NVDA+Alt+Shift+A)"
+msgstr "&Terima (NVDA+Alt+Shift+A)"
+
+msgid "&Calls, newest first:"
+msgstr "&Panggilan, terbaru dulu:"
+
+msgid "&Decline (NVDA+Alt+Shift+H)"
+msgstr "&Tolak (NVDA+Alt+Shift+H)"
+
+msgid "&End call (NVDA+Alt+Shift+H)"
+msgstr "&Akhiri panggilan (NVDA+Alt+Shift+H)"
+
+msgid "&Mute (Ctrl+M)"
+msgstr "&Bisukan (Ctrl+M)"
+
+msgid "&Ringtone for calls:"
+msgstr "&Nada dering panggilan:"
+
+msgid "Answered on another device"
+msgstr "Dijawab di perangkat lain"
+
+msgid "Answers a Telegram call, or shows the window of the call in progress"
+msgstr "Menerima panggilan Telegram, atau menampilkan jendela panggilan yang sedang berlangsung"
+
+msgid "Call cut off, {duration}. Check the internet connection."
+msgstr "Panggilan terputus, {duration}. Periksa koneksi internet."
+
+msgid "Calls need NVDA 2026.1 or later, 64-bit."
+msgstr "Panggilan memerlukan NVDA 2026.1 atau lebih baru, 64-bit."
+
+msgid "Declines a ringing Telegram call, or ends the call in progress"
+msgstr "Menolak panggilan Telegram yang berdering, atau mengakhiri panggilan yang sedang berlangsung"
+
+msgid "Encryption &key (Ctrl+K)"
+msgstr "&Kunci enkripsi (Ctrl+K)"
+
+msgid "Encryption key: {emojis}. The same four emoji on both sides mean the call is secure."
+msgstr "Kunci enkripsi: {emojis}. Empat emoji yang sama di kedua pihak berarti panggilan aman."
+
+msgid "Microphone &on (Ctrl+M)"
+msgstr "&Nyalakan mikrofon (Ctrl+M)"
+
+msgid "Missed call from {name}"
+msgstr "Panggilan tak terjawab dari {name}"
+
+msgid "NVDA+Alt+Shift+A answers, NVDA+Alt+Shift+H declines"
+msgstr "NVDA+Alt+Shift+A menerima, NVDA+Alt+Shift+H menolak"
+
+msgid "No Telegram call"
+msgstr "Tidak ada panggilan Telegram"
+
+msgid "No calls"
+msgstr "Belum ada panggilan"
+
+msgid "Only people can be called."
+msgstr "Hanya orang yang bisa ditelepon."
+
+msgid "Ringing"
+msgstr "Berdering"
+
+msgid "Telegram Access ring"
+msgstr "Dering Telegram Access"
+
+msgid "Telegram call"
+msgstr "Panggilan Telegram"
+
+msgid "The call could not connect. Check the internet connection."
+msgstr "Panggilan tidak bisa tersambung. Periksa koneksi internet."
+
+msgid "The microphone or speaker could not be used for the call. Check them in the add-on's settings."
+msgstr "Mikrofon atau speaker tidak bisa dipakai untuk panggilan. Periksa di pengaturan add-on."
+
+msgid "This person's Telegram app cannot take the call. They may need to update it."
+msgstr "Aplikasi Telegram orang ini tidak bisa menerima panggilan. Mungkin perlu diperbarui."
+
+msgid "Turns the microphone off or on again during a Telegram call, from any program"
+msgstr "Mematikan atau menyalakan lagi mikrofon saat panggilan Telegram, dari program apa pun"
+
+msgid "Voice call from {name}"
+msgstr "Panggilan suara dari {name}"
+
+msgid "You are already in a call. End it first."
+msgstr "Anda sedang dalam panggilan. Akhiri dulu."
+
+msgid "calling…"
+msgstr "memanggil…"
+
+msgid "connecting…"
+msgstr "menyambungkan…"
+
+msgid "incoming, {duration}"
+msgstr "masuk, {duration}"
+
+msgid "missed"
+msgstr "tak terjawab"
+
+msgid "not answered"
+msgstr "tidak diangkat"
+
+msgid "outgoing, {duration}"
+msgstr "keluar, {duration}"
+
+msgid "{name} declined the call"
+msgstr "{name} menolak panggilan"
+
+msgid "{name} is busy"
+msgstr "{name} sedang sibuk"
+
+msgid "{name}, voice call, {state}"
+msgstr "{name}, panggilan suara, {state}"
+
+msgid "Voice call"
+msgstr "Panggilan suara"
+
+msgid "Answer a call, or show the call's window"
+msgstr "Terima panggilan, atau tampilkan jendela panggilan"
+
+msgid "Decline or end a call"
+msgstr "Tolak atau akhiri panggilan"
+
+msgid "Microphone off or on during a call"
+msgstr "Matikan atau nyalakan mikrofon saat panggilan"
+
+msgid "&Write your own…"
+msgstr "&Tulis sendiri…"
+
+msgid "Can't talk now. Call me later?"
+msgstr "Lagi nggak bisa ngobrol. Telepon nanti ya?"
+
+msgid "Can't talk now. What's up?"
+msgstr "Lagi nggak bisa ngobrol. Ada apa?"
+
+msgid "Decline with a &message…"
+msgstr "Tolak dengan &pesan…"
+
+msgid "Decline with a message"
+msgstr "Tolak dengan pesan"
+
+msgid "I'll call you later."
+msgstr "Nanti aku telepon."
+
+msgid "I'll call you right back."
+msgstr "Sebentar lagi aku telepon balik."
+
+msgid "Message sent"
+msgstr "Pesan terkirim"
+
+msgid "Message to send:"
+msgstr "Pesan yang dikirim:"
+
+msgid "Telegram call: {name}"
+msgstr "Panggilan Telegram: {name}"
+
+msgid "&Add people…"
+msgstr "&Tambahkan orang…"
+
+msgid "&Groups you are both in:"
+msgstr "&Grup yang sama-sama Anda ikuti:"
+
+msgid "Files"
+msgstr "File"
+
+msgid "GIFs"
+msgstr "GIF"
+
+msgid "Groups in common"
+msgstr "Grup yang sama"
+
+msgid "Info: {name}"
+msgstr "Info: {name}"
+
+msgid "Load &more"
+msgstr "Muat &lagi"
+
+msgid "Manage &people…"
+msgstr "Kelola &anggota…"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Nothing here"
+msgstr "Belum ada"
+
+msgid "Photos and videos"
+msgstr "Foto dan video"
+
+msgid "Save in &Downloads"
+msgstr "Simpan di &Downloads"
+
+msgid "{name} ({count})"
+msgstr "{name} ({count})"
+
+msgid "{name}, newest first:"
+msgstr "{name}, terbaru dulu:"
+
+msgid "&Messages, newest first:"
+msgstr "&Pesan, terbaru dulu:"
+
+msgid "A channel's history cannot be cleared. Leave the channel instead."
+msgstr "Riwayat channel tidak bisa dihapus. Keluar dari channel saja."
+
+msgid "Auto-delete messages"
+msgstr "Hapus otomatis pesan"
+
+msgid "Auto-delete messages…"
+msgstr "Hapus otomatis pesan…"
+
+msgid "Auto-delete: {period}"
+msgstr "Hapus otomatis: {period}"
+
+msgid "Clear all messages in {chat}? They are deleted for you only, and cannot be brought back."
+msgstr "Hapus semua pesan di {chat}? Pesan hanya terhapus untuk Anda, dan tidak bisa dikembalikan."
+
+msgid "Clear history"
+msgstr "Hapus riwayat"
+
+msgid "Copy link (Alt+K)"
+msgstr "Salin tautan (Alt+K)"
+
+msgid "Found: {query}"
+msgstr "Ditemukan: {query}"
+
+msgid "History cleared"
+msgstr "Riwayat dihapus"
+
+msgid "Link copied"
+msgstr "Tautan disalin"
+
+msgid "Mark all chats as read"
+msgstr "Tandai semua chat sudah dibaca"
+
+msgid "New messages in {chat} disappear:"
+msgstr "Pesan baru di {chat} hilang:"
+
+msgid "Only messages in channels and supergroups have links."
+msgstr "Hanya pesan di channel dan supergrup yang punya tautan."
+
+msgid "Save to Saved Messages (Alt+M)"
+msgstr "Simpan ke Pesan Tersimpan (Alt+M)"
+
+msgid "Saved in Saved Messages"
+msgstr "Disimpan di Pesan Tersimpan"
+
+msgid "Search all chats"
+msgstr "Cari di semua chat"
+
+msgid "Words to find in all your chats:"
+msgstr "Kata yang dicari di semua chat Anda:"
+
+msgid "{count} chats marked as read"
+msgstr "{count} chat ditandai sudah dibaca"
+
+msgid "Search messages in all chats"
+msgstr "Cari pesan di semua chat"
+
+msgid "Save the message to Saved Messages"
+msgstr "Simpan pesan ke Pesan Tersimpan"
+
+msgid "Copy the message's link"
+msgstr "Salin tautan pesan"
+
+msgid "&Download and install"
+msgstr "&Unduh dan pasang"
+
+msgid "&Not now"
+msgstr "&Nanti saja"
+
+msgid "&What's new:"
+msgstr "&Yang baru:"
+
+msgid "Already checking for updates. The answer comes in a moment"
+msgstr "Sedang memeriksa pembaruan. Jawabannya sebentar lagi"
+
+msgid "Checking for updates…"
+msgstr "Memeriksa pembaruan…"
+
+msgid "Could not check for updates. Check your internet connection and try again."
+msgstr "Tidak bisa memeriksa pembaruan. Periksa koneksi internet Anda lalu coba lagi."
+
+msgid "Downloading version {version}…"
+msgstr "Mengunduh versi {version}…"
+
+msgid "No description."
+msgstr "Tidak ada keterangan."
+
+msgid "No version has been published on GitHub yet."
+msgstr "Belum ada versi yang diterbitkan di GitHub."
+
+msgid "The new version could not be downloaded. Try again later."
+msgstr "Versi baru tidak bisa diunduh. Coba lagi nanti."
+
+msgid "Version {new} is available. You have version {current}."
+msgstr "Versi {new} sudah tersedia. Anda memakai versi {current}."
+
+msgid "You have the newest version, {version}"
+msgstr "Anda sudah memakai versi terbaru, {version}"
+
+msgid "Check for &updates once a day"
+msgstr "Periksa &pembaruan sekali sehari"
+
+msgid "Check for updates"
+msgstr "Periksa pembaruan"
+
+msgid "Check for updates &now"
+msgstr "Periksa pembaruan &sekarang"
+
+msgid "Telegram Access update"
+msgstr "Pembaruan Telegram Access"
+
+msgid "How new messages are read &out:"
+msgstr "Cara pesan baru dibaca&kan:"
+
+msgid "New message in Kantor from Budi: Halo"
+msgstr "Pesan baru di Kantor dari Budi: Halo"
+
+msgid "Only who sent it: New message in Kantor from Budi"
+msgstr "Pengirimnya saja: Pesan baru di Kantor dari Budi"
+
+msgid "Only the sound, nothing is said"
+msgstr "Suaranya saja, tanpa dibacakan"
+
+msgid "This copy runs from NVDA's scratchpad, not as an installed add-on, so it is not updated"
+msgstr "Salinan ini berjalan dari scratchpad NVDA, bukan sebagai add-on terpasang, jadi tidak diperbarui"
+
+msgid "{speed}x"
+msgstr "{speed}x"
+
+msgid "Voice message &playback speed (Ctrl+S in a chat):"
+msgstr "&Kecepatan putar pesan suara (Ctrl+S di chat):"
+
+msgid "Voice message speed: 1, 1.5, 2, 2.5 or 3 times"
+msgstr "Kecepatan pesan suara: 1, 1,5, 2, 2,5 atau 3 kali"
+
+msgid "Turning voice into text needs Telegram Premium, or the free tries for this week are used up."
+msgstr "Mengubah suara menjadi teks butuh Telegram Premium, atau jatah gratis minggu ini sudah habis."
+
+msgid "Telegram could not turn this message into text."
+msgstr "Telegram tidak bisa mengubah pesan ini menjadi teks."
+
+msgid "This is not a voice message"
+msgstr "Ini bukan pesan suara"
+
+msgid "Turning it into text…"
+msgstr "Mengubah menjadi teks…"
+
+msgid "No words found in this message"
+msgstr "Tidak ada kata-kata di pesan ini"
+
+msgid "{count} free tries left this week"
+msgstr "Sisa {count} kali gratis minggu ini"
+
+msgid "What the voice message says"
+msgstr "Isi pesan suara"
+
+msgid "Turn a voice message into text"
+msgstr "Ubah pesan suara menjadi teks"
+
+msgid "Export chat"
+msgstr "Ekspor chat"
+
+msgid "Export chat…"
+msgstr "Ekspor chat…"
+
+msgid "Text files (*.txt)|*.txt"
+msgstr "File teks (*.txt)|*.txt"
+
+msgid "Telegram chat: {chat}, exported {date}"
+msgstr "Chat Telegram: {chat}, diekspor {date}"
+
+msgid "Exporting the chat. Long chats take a while."
+msgstr "Mengekspor chat. Chat yang panjang butuh waktu."
+
+msgid "{count} messages so far"
+msgstr "Sudah {count} pesan"
+
+msgid "Exported {count} messages to {file}"
+msgstr "{count} pesan diekspor ke {file}"
+
+msgid "Select or unselect a message; Alt+F and Delete then act on all selected"
+msgstr "Pilih atau batalkan pilihan pesan; Alt+F dan Delete lalu berlaku untuk semua yang dipilih"
+
+msgid "Selected, {message}"
+msgstr "Dipilih, {message}"
+
+msgid "Selection cleared"
+msgstr "Pilihan dihapus"
+
+msgid "Not selected, {count} selected"
+msgstr "Tidak dipilih, {count} dipilih"
+
+msgid "Selected, {count} selected"
+msgstr "Dipilih, {count} dipilih"
+
+msgid "Forward {count} messages to"
+msgstr "Teruskan {count} pesan ke"
+
+msgid "&Chats (Space checks):"
+msgstr "&Chat (Spasi mencentang):"
+
+msgid "Forwarded {count} messages to {chats} chats"
+msgstr "{count} pesan diteruskan ke {chats} chat"
+
+msgid "Delete {count} selected messages?"
+msgstr "Hapus {count} pesan yang dipilih?"
+
+msgid "Delete messages"
+msgstr "Hapus pesan"
+
+msgid "{count} messages deleted"
+msgstr "{count} pesan dihapus"
+
+msgid "{count} results"
+msgstr "{count} hasil"
+
+msgid "Up and Down Arrow to choose, Enter to send"
+msgstr "Panah Atas dan Bawah untuk memilih, Enter untuk mengirim"
+
+msgid "No messages saved from other chats yet"
+msgstr "Belum ada pesan yang disimpan dari chat lain"
+
+msgid "Saved from"
+msgstr "Disimpan dari"
+
+msgid "&Chats messages were saved from:"
+msgstr "&Chat asal pesan yang disimpan:"
+
+msgid "&Show messages"
+msgstr "&Tampilkan pesan"
+
+msgid "Saved from a chat…"
+msgstr "Disimpan dari chat…"
+
+msgid "Accounts: switch to another, or add one"
+msgstr "Akun: pindah ke akun lain, atau tambah akun"
+
+msgid "Accounts: switch or add one (Ctrl+Shift+A)"
+msgstr "Akun: pindah atau tambah (Ctrl+Shift+A)"
+
+msgid "{account}, open now"
+msgstr "{account}, sedang dibuka"
+
+msgid "{account}, connecting"
+msgstr "{account}, menyambung"
+
+msgid "Accounts"
+msgstr "Akun"
+
+msgid "&Accounts (new messages and calls come on all of them):"
+msgstr "&Akun (pesan dan panggilan baru masuk di semuanya):"
+
+msgid "&Switch to it"
+msgstr "&Pindah ke akun ini"
+
+msgid "A&dd an account"
+msgstr "&Tambah akun"
+
+msgid "Switched to {account}"
+msgstr "Pindah ke {account}"
+
+msgid "Open the message's text, to read it by character, word or line"
+msgstr "Buka teks pesan, untuk dibaca per karakter, kata, atau baris"
+
+msgid "Choose a volume: sound effects, notifications, voice messages"
+msgstr "Pilih volume: efek suara, notifikasi, pesan suara"
+
+msgid "Notifications"
+msgstr "Notifikasi"
+
+msgid "{name} volume, {value} percent"
+msgstr "Volume {name}, {value} persen"
+
+msgid "Volume down, volume up"
+msgstr "Kecilkan volume, besarkan volume"
+
+msgid "Sound effects"
+msgstr "Efek suara"
+
+msgid "{value} percent"
+msgstr "{value} persen"
+
+msgid "Volume of the other person in a call, in percent:"
+msgstr "Volume lawan bicara di panggilan, dalam persen:"
+
+msgid "In call"
+msgstr "Panggilan"
+
+msgid "Choose a volume: sound effects, notifications, voice messages, in call"
+msgstr "Pilih volume: efek suara, notifikasi, pesan suara, panggilan"
