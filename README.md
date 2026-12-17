@@ -82,6 +82,16 @@ Press **Ctrl+/** in the window for every key. The most used:
 | Ctrl+Shift+Enter, Ctrl+Alt+Enter | In the message box: send silently, schedule the message |
 | Ctrl+B, Ctrl+I, Ctrl+Shift+X, Ctrl+Shift+M, Ctrl+Shift+P | In the message box: bold, italic, strikethrough, monospace, spoiler |
 
+## With WhatsApp Access
+
+Telegram Access and [WhatsApp Access](https://github.com/InfiArtt/whatsapp-access) work as one when both are installed:
+
+- **One set of call keys.** NVDA+Alt+A answers or brings back the call, NVDA+Alt+H declines or ends it and NVDA+Alt+M turns your microphone off or on, whichever of the two the call is in. If both ever had a call, the key works on the one that got it from NVDA first.
+- **NVDA+Ctrl+Tab moves between the two windows.** In the Telegram window it opens WhatsApp Access's, and in WhatsApp Access's it comes back here, opening the other first if it was not open yet.
+- **One window at a time.** The window you leave is hidden once the other is in front, so Escape closes only the one you are in. A hidden window is not closed: NVDA+Ctrl+Tab, or its own key, brings it back as you left it. A window with one of its dialogs open stays.
+- **Elsewhere nothing changes.** Outside these two windows, NVDA+Ctrl+Tab goes to NVDA and the program as before.
+- Without WhatsApp Access, NVDA+Ctrl+Tab says it is not installed, or that it is installed but not running.
+
 ## Settings
 
 The **Settings** section in the window has:

@@ -125,6 +125,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			toggleCallMute=self.calls.toggleMute,
 			windowInFront=self._windowInFront,
 			showWindow=lambda: self.script_openTelegram(None),
+			hideWindow=lambda: companion.hide(self.window),
 		)
 		self.window = None
 		self._loginDialog = None
@@ -415,13 +416,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	def _windowInFront(self) -> bool:
 		"""Whether the user is in the Telegram window, the call's window, or one of their dialogs."""
-		windows = [w for w in (self.window, self.calls.window) if w]
-		active = wx.GetActiveWindow()
-		while windows and active is not None:
-			if active in windows:
-				return True
-			active = active.GetParent()
-		return False
+		return companion.inFront([self.window, self.calls.window])
 
 	def _showLogin(self, account: Account) -> None:
 		from .loginDialog import LoginDialog

@@ -82,6 +82,16 @@ Tekan **Ctrl+/** di jendela untuk melihat semua tombol. Yang paling sering dipak
 | Ctrl+Shift+Enter, Ctrl+Alt+Enter | Di kotak pesan: kirim tanpa suara, jadwalkan pesan |
 | Ctrl+B, Ctrl+I, Ctrl+Shift+X, Ctrl+Shift+M, Ctrl+Shift+P | Di kotak pesan: tebal, miring, coret, monospace, spoiler |
 
+## Bersama WhatsApp Access
+
+Telegram Access dan [WhatsApp Access](https://github.com/InfiArtt/whatsapp-access) bekerja seperti satu add-on kalau keduanya terpasang:
+
+- **Satu set tombol panggilan.** NVDA+Alt+A menerima atau menampilkan lagi panggilan, NVDA+Alt+H menolak atau mengakhirinya, dan NVDA+Alt+M mematikan atau menyalakan mikrofon, di add-on mana pun panggilannya. Kalau keduanya sama-sama ada panggilan, tombolnya bekerja untuk add-on yang lebih dulu menerimanya dari NVDA.
+- **NVDA+Ctrl+Tab berpindah antara dua jendela.** Di jendela Telegram tombol ini membuka jendela WhatsApp Access, dan di jendela WhatsApp Access kembali ke sini; kalau jendela yang lain belum terbuka, dibuka dulu.
+- **Satu jendela sekaligus.** Jendela yang Anda tinggalkan disembunyikan setelah yang lain tampil, jadi Escape hanya menutup jendela tempat Anda berada. Jendela yang disembunyikan tidak ditutup: NVDA+Ctrl+Tab, atau tombolnya sendiri, menampilkannya lagi seperti saat ditinggalkan. Jendela yang sedang membuka dialog tetap tampil.
+- **Di tempat lain tidak ada yang berubah.** Di luar dua jendela ini, NVDA+Ctrl+Tab tetap untuk NVDA dan programnya seperti biasa.
+- Tanpa WhatsApp Access, NVDA+Ctrl+Tab memberi tahu bahwa add-on itu belum terpasang, atau terpasang tapi tidak berjalan.
+
 ## Pengaturan
 
 Bagian **Pengaturan** di jendela berisi:

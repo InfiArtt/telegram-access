@@ -23,6 +23,13 @@ def companion(monkeypatch):
 
 def make(module, name, call=False, front=False):
     done = []
+    if callable(front):
+        inFront = front
+    else:
+
+        def inFront():
+            return front
+
     plugin = types.SimpleNamespace()
     plugin.infiArttCompanion = module.Companion(
         addonName=name,
@@ -30,8 +37,9 @@ def make(module, name, call=False, front=False):
         answerOrShowCall=lambda: done.append("answer"),
         hangUpCall=lambda: done.append("hang up"),
         toggleCallMute=lambda: done.append("mute"),
-        windowInFront=lambda: front,
+        windowInFront=lambda: inFront(),
         showWindow=lambda: done.append("show"),
+        hideWindow=lambda: done.append("hide"),
     )
     module.running.append(plugin)
     return plugin.infiArttCompanion, done
@@ -73,3 +81,26 @@ def test_control_tab_only_in_the_two_windows(companion):
     assert companion.switchWindow(inFront) is None
     run(companion)
     assert whatsAppDone == ["show"]
+
+
+def test_the_window_left_hides_once_the_other_is_in_front(companion):
+    where = {"front": "telegramAccess"}
+    telegram, telegramDone = make(
+        companion, "telegramAccess", front=lambda: where["front"] == "telegramAccess"
+    )
+    _whatsApp, whatsAppDone = make(
+        companion, "whatsAppAccess", front=lambda: where["front"] == "whatsAppAccess"
+    )
+    assert companion.switchWindow(telegram) is None
+    companion.later.pop(0)()
+    where["front"] = "whatsAppAccess"
+    run(companion)
+    assert (telegramDone, whatsAppDone) == (["hide"], ["show"])
+
+
+def test_the_window_stays_when_the_other_did_not_come(companion):
+    telegram, telegramDone = make(companion, "telegramAccess", front=True)
+    make(companion, "whatsAppAccess")
+    companion.switchWindow(telegram)
+    run(companion)
+    assert telegramDone == []

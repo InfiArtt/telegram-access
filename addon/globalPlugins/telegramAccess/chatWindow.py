@@ -16,7 +16,17 @@ import ui
 import wx
 from logHandler import log
 
-from . import dataFolder, fileSafety, gestureKeys, messageText, shortcuts, sounds, updateCheck, volumes
+from . import (
+	companion,
+	dataFolder,
+	fileSafety,
+	gestureKeys,
+	messageText,
+	shortcuts,
+	sounds,
+	updateCheck,
+	volumes,
+)
 from .chatExtras import ChatExtras
 from .composeSuggestions import ComposeSuggestions
 from .dialogs import (
@@ -2498,8 +2508,7 @@ class ChatWindow(wx.Dialog):
 		self.Destroy()
 
 	def bringToFront(self) -> None:
-		self.Show()
-		self.Raise()
+		companion.bringForward(self)
 		if self.chat is not None:
 			self.messageList.SetFocus()
 		else:

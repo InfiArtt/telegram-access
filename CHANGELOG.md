@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.2
+
+Telegram Access and WhatsApp Access now feel like one add-on (see "With WhatsApp Access" in the help):
+
+- NVDA+Ctrl+Tab in the Telegram window goes to WhatsApp Access's window, and back. It works only in these two
+  windows; everywhere else the key does what it always did. It did nothing in 0.1.1, as the add-on asked for the
+  window in front from NVDA's keyboard thread, where wx knows no window.
+- Going back to a window that was already open brings it to the front: from WhatsApp Access's window, Telegram's
+  stayed behind.
+- One window at a time: the window you leave is hidden once the other is in front, so Escape closes only the one
+  you are in. NVDA+Ctrl+Tab or its own key brings the hidden one back as you left it. A window with a dialog
+  open is not hidden.
+- Without WhatsApp Access, NVDA+Ctrl+Tab says whether it is not installed or installed but not running.
+- Needs WhatsApp Access 0.13.1 or later for all of this; with an older one the call keys still work together.
+
 ## 0.1.1
 
 - The global key that answers or shows a call works: showing the call window from inside the command failed.
