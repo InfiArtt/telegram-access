@@ -66,6 +66,7 @@ Tekan **Ctrl+/** di jendela untuk melihat semua tombol. Yang paling sering dipak
 | / di awal, @, :nama | Di kotak pesan: perintah bot, orang yang bisa di-mention di grup, emoji (misalnya :smile atau :senyum) |
 | Tombol Aplikasi | Semua hal lain untuk chat atau pesan |
 | Ctrl+N | Chat baru: nama, @username, nomor HP, atau tautan t.me |
+| NVDA+Ctrl+Tab | Ke jendela WhatsApp Access, dan kembali (hanya di dua jendela ini) |
 | F6, F7, F8 | Pilih volume (efek suara, notifikasi, pesan suara, lawan bicara di panggilan), lalu kecilkan atau besarkan, seperti di WhatsApp Access |
 | Alt+U | Chat belum dibaca berikutnya |
 | Alt+Shift+1 sampai Alt+Shift+6 | Semua, Belum dibaca, Pribadi, Grup, Channel, Bot |
@@ -110,8 +111,10 @@ Panggilan suara antara dua orang bekerja seperti di aplikasi Telegram, dengan NV
 
 - **Ctrl+Shift+C** di chat seseorang, tombol **Panggilan suara** di samping namanya, atau **Panggilan suara** di menu chat menelepon orang itu. NVDA memberi tahu saat berdering, tersambung, dan berakhir, beserta alasannya (ditolak, sibuk, tidak diangkat).
 - Saat ada yang menelepon, nada dering berbunyi dan NVDA menyebut siapa yang menelepon. Di program lain Anda tetap di tempat; di jendela Telegram panggilan langsung muncul, dengan **Terima**, **Tolak**, dan **Tolak dengan pesan** (jawaban cepat Telegram, atau tulis sendiri).
-- Dari program apa pun: **NVDA+Alt+Shift+A** menerima, atau menampilkan lagi jendela panggilan; **NVDA+Alt+Shift+H** menolak atau mengakhiri panggilan; **NVDA+Alt+Shift+M** mematikan atau menyalakan mikrofon. (WhatsApp Access tetap memakai NVDA+Alt+A, H, dan M.)
+- Dari program apa pun: **NVDA+Alt+A** menerima, atau menampilkan lagi jendela panggilan; **NVDA+Alt+H** menolak atau mengakhiri panggilan; **NVDA+Alt+M** mematikan atau menyalakan mikrofon. Tombol ini sama dengan WhatsApp Access: kalau dua add-on terpasang, tombolnya bekerja untuk add-on yang sedang ada panggilan.
 - Jendela panggilan berisi tombol yang sama, **Ctrl+M** untuk membisukan, **Ctrl+K** untuk kunci enkripsi panggilan (empat emoji yang sama di kedua pihak berarti aman), **Ctrl+I** untuk lama panggilan, dan pilihan mikrofon serta speaker yang bisa diganti saat panggilan. Escape menyembunyikan jendela; panggilan tetap berjalan.
+- Selama panggilan, bagian atas jendela Telegram berisi **Kembali ke panggilan** dan **Matikan mikrofon**, seperti di WhatsApp Access.
+- Kalau tombol-tombol ini Anda pindah di dialog Gestur Input NVDA, tombol dan petunjuknya menyebut tombol pilihan Anda.
 - **Panggilan** di bagian Pengaturan berisi panggilan terakhir Anda, untuk menelepon balik atau mengirim pesan.
 
 Pakai headset: lewat speaker, lawan bicara bisa mendengar suara NVDA. Nada dering ada di **Suara dan volume**. Panggilan memakai ntgcalls, library panggilan Telegram (LGPL-3), yang membuat add-on sekitar 12 MB lebih besar. Pesan suara yang dipercepat memakai Sonic (Apache 2.0).

@@ -1,6 +1,6 @@
 [project]
 name = "telegram-access"
-version = "0.1.0"
+version = "0.1.1"
 description = "Development tools for the Telegram Access NVDA add-on."
 requires-python = ">=3.11"
 license = "GPL-2.0-or-later"

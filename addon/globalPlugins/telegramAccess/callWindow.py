@@ -3,8 +3,8 @@
 # This file is covered by the GNU General Public License.
 
 """Calls as the user hears them: what NVDA says as a call rings, connects and ends, and a small window to answer,
-mute and hang up, as in WhatsApp Access. From anywhere, NVDA+Alt+Shift+A answers or shows the call, NVDA+Alt+Shift+H
-declines or ends it, and NVDA+Alt+Shift+M turns the microphone off or on; WhatsApp Access keeps NVDA+Alt+A, H and M.
+mute and hang up, as in WhatsApp Access. From anywhere, NVDA+Alt+A answers or shows the call, NVDA+Alt+H declines or
+ends it, and NVDA+Alt+M turns the microphone off or on: the same keys as WhatsApp Access's, shared through companion.
 """
 
 import time
@@ -14,7 +14,7 @@ import config
 import ui
 import wx
 
-from . import callEngine, messageText, recorder, sounds, volumes
+from . import callEngine, gestureKeys, messageText, recorder, sounds, volumes
 from .configSpec import CONFIG_SECTION
 from .localization import gettext as _
 
@@ -116,11 +116,9 @@ class CallWindow(wx.Dialog):
 		)
 		sizer.Add(self.statusBox, 0, wx.EXPAND | wx.ALL, 8)
 		buttons = wx.BoxSizer(wx.HORIZONTAL)
-		# Translators: A button that answers a call. NVDA+Alt+Shift+A does this from anywhere.
-		self.answerButton = wx.Button(self, label=_("&Answer (NVDA+Alt+Shift+A)"))
+		self.answerButton = wx.Button(self, label="")
 		self.answerButton.Bind(wx.EVT_BUTTON, lambda evt: self.calls.answer())
-		# Translators: A button that declines a ringing call. NVDA+Alt+Shift+H does this from anywhere.
-		self.declineButton = wx.Button(self, label=_("&Decline (NVDA+Alt+Shift+H)"))
+		self.declineButton = wx.Button(self, label="")
 		self.declineButton.Bind(wx.EVT_BUTTON, lambda evt: self.calls.hangUp())
 		# Translators: A button that declines a ringing call and sends the caller a short message.
 		self.messageButton = wx.Button(self, label=_("Decline with a &message…"))
@@ -133,8 +131,7 @@ class CallWindow(wx.Dialog):
 		# Translators: A button in a call: choose the microphone and the speaker or headphones.
 		self.devicesButton = wx.Button(self, label=_("Microphone and &speaker…"))
 		self.devicesButton.Bind(wx.EVT_BUTTON, lambda evt: self._showDevices())
-		# Translators: A button that ends the call. NVDA+Alt+Shift+H does this from anywhere.
-		self.endButton = wx.Button(self, label=_("&End call (NVDA+Alt+Shift+H)"))
+		self.endButton = wx.Button(self, label="")
 		self.endButton.Bind(wx.EVT_BUTTON, lambda evt: self.calls.hangUp())
 		for button in (
 			self.answerButton,
@@ -186,6 +183,16 @@ class CallWindow(wx.Dialog):
 		ringingIn = bool(call.get("incoming") and call.get("ringing"))
 		active = not call.get("ended") and not ringingIn
 		connected = active and bool(call.get("connected"))
+		# The keys the user has for these from anywhere, which they may have moved in Input Gestures.
+		plugin = self.calls.plugin
+		answerKey = gestureKeys.scriptKey(plugin, "answerCall")
+		hangUpKey = gestureKeys.scriptKey(plugin, "hangUpCall")
+		# Translators: A button that answers a call; the key that does it from anywhere follows it.
+		self.answerButton.SetLabel(gestureKeys.withKey(_("&Answer"), answerKey))
+		# Translators: A button that declines a ringing call; the key that does it from anywhere follows it.
+		self.declineButton.SetLabel(gestureKeys.withKey(_("&Decline"), hangUpKey))
+		# Translators: A button that ends the call; the key that does it from anywhere follows it.
+		self.endButton.SetLabel(gestureKeys.withKey(_("&End call"), hangUpKey))
 		self.muteButton.SetLabel(
 			# Translators: A button that turns the microphone back on during a call.
 			_("Microphone &on (Ctrl+M)")
@@ -252,7 +259,7 @@ class CallWindow(wx.Dialog):
 		if volumes.handleKey(key, modifiers):
 			return
 		if key == wx.WXK_ESCAPE and not evt.HasAnyModifiers():
-			# Hiding the window leaves the call going; NVDA+Alt+Shift+A brings it back.
+			# Hiding the window leaves the call going; NVDA+Alt+A brings it back.
 			self.Hide()
 			return
 		if modifiers == wx.MOD_CONTROL and key == ord("M"):
@@ -435,7 +442,7 @@ class CallAnnouncer:
 			self.session.callDevices(devices(), None, self._failed)
 
 	def answerOrShow(self) -> bool:
-		"""NVDA+Alt+Shift+A: answer a ringing call, or bring back the window of the call."""
+		"""NVDA+Alt+A: answer a ringing call, or bring back the window of the call."""
 		if not self.active:
 			return False
 		self.showWindow(focus=True)
@@ -463,9 +470,13 @@ class CallAnnouncer:
 				sounds.startRing(config.conf[CONFIG_SECTION]["ringSound"])
 				# Translators: Said when someone calls the user.
 				message = _("Voice call from {name}").format(name=call.get("name", ""))
-				if config.conf[CONFIG_SECTION]["hints"]:
-					# Translators: A hint after an incoming call is announced.
-					message += ". " + _("NVDA+Alt+Shift+A answers, NVDA+Alt+Shift+H declines")
+				answerKey = gestureKeys.scriptKey(self.plugin, "answerCall")
+				hangUpKey = gestureKeys.scriptKey(self.plugin, "hangUpCall")
+				if config.conf[CONFIG_SECTION]["hints"] and answerKey and hangUpKey:
+					# Translators: A hint after an incoming call is announced: the keys that answer and decline.
+					message += ". " + _("{answer} answers, {decline} declines").format(
+						answer=answerKey, decline=hangUpKey
+					)
 				ui.message(message)
 			else:
 				# Translators: Said when the user's call starts.
@@ -492,6 +503,13 @@ class CallAnnouncer:
 		self.call = call
 		if self.window:
 			self.window.update(call, self.connectedAt)
+		self.updateChatWindow()
+
+	def updateChatWindow(self) -> None:
+		"""The call bar in the Telegram window follows the call."""
+		window = self.plugin.window
+		if window:
+			window.onCallChanged(self.call if self.active else None, self.connectedAt)
 
 	def connectionGone(self) -> None:
 		"""Telegram is gone, as on logging out: no call can go on, so it is forgotten here."""
@@ -499,6 +517,7 @@ class CallAnnouncer:
 		self.call = None
 		if self.window:
 			self.window.Close()
+		self.updateChatWindow()
 
 	# The window -----------------------------------------------------------------------------------------
 

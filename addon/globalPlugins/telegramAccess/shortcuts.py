@@ -38,14 +38,16 @@ def sections() -> list[tuple[str, list[tuple[str, str]]]]:
 				("F6", _("Choose a volume: sound effects, notifications, voice messages, in call")),
 				# Translators: In the keyboard shortcuts list.
 				("F7, F8", _("Volume down, volume up")),
+				# Translators: In the keyboard shortcuts list.
+				("NVDA+Ctrl+Tab", _("To WhatsApp Access's window, and back")),
 				# Translators: In the keyboard shortcuts list: calls the person of the chat.
 				("Ctrl+Shift+C", _("Voice call")),
 				# Translators: In the keyboard shortcuts list: works from any program.
-				("NVDA+Alt+Shift+A", _("Answer a call, or show the call's window")),
+				("NVDA+Alt+A", _("Answer a call, or show the call's window")),
 				# Translators: In the keyboard shortcuts list: works from any program.
-				("NVDA+Alt+Shift+H", _("Decline or end a call")),
+				("NVDA+Alt+H", _("Decline or end a call")),
 				# Translators: In the keyboard shortcuts list: works from any program.
-				("NVDA+Alt+Shift+M", _("Microphone off or on during a call")),
+				("NVDA+Alt+M", _("Microphone off or on during a call")),
 				# Translators: In the keyboard shortcuts list.
 				("Ctrl+Tab", _("Next section; in a chat, next chat")),
 				# Translators: In the keyboard shortcuts list.

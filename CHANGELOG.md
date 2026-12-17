@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+- The global key that answers or shows a call works: showing the call window from inside the command failed.
+- During a call, the Telegram window has Return to call and Mute microphone at the top, as WhatsApp Access does;
+  buttons and hints name the keys the user chose.
+- Works together with WhatsApp Access: the call keys are NVDA+Alt+A, H and M, as in WhatsApp Access, and each
+  works on whichever add-on has the call; NVDA+Ctrl+Tab in either window opens the other.
+
 ## 0.1.0
 
 The first version: Telegram in a window laid out like WhatsApp Access, talking to Telegram directly through Telethon.

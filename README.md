@@ -66,6 +66,7 @@ Press **Ctrl+/** in the window for every key. The most used:
 | / at the start, @, :name | In the message box: a bot's commands, people to mention in a group, emoji (such as :smile or :senyum) |
 | Applications key | Everything else you can do with a chat or message |
 | Ctrl+N | New chat: a name, @username, phone number or t.me link |
+| NVDA+Ctrl+Tab | To WhatsApp Access's window, and back from it (only in these two windows) |
 | F6, F7, F8 | Choose a volume (sound effects, notifications, voice messages, the other person in a call), then lower or raise it, as in WhatsApp Access |
 | Alt+U | Next unread chat |
 | Alt+Shift+1 to Alt+Shift+6 | All, Unread, Personal, Groups, Channels, Bots |
@@ -110,8 +111,10 @@ Voice calls between two people work as in Telegram's apps, with NVDA 2026.1 or l
 
 - **Ctrl+Shift+C** in a person's chat, the **Voice call** button beside their name, or **Voice call** in the chat's menu calls them. NVDA says when it rings, connects and ends, and why it ended (declined, busy, no answer).
 - When someone calls, the ringtone plays and NVDA says who is calling. In another program you stay where you are; in the Telegram window the call comes forward at once, with **Answer**, **Decline** and **Decline with a message** (Telegram's quick answers, or your own).
-- From any program: **NVDA+Alt+Shift+A** answers, or brings the call's window back; **NVDA+Alt+Shift+H** declines or ends the call; **NVDA+Alt+Shift+M** turns your microphone off or on. (WhatsApp Access keeps NVDA+Alt+A, H and M.)
+- From any program: **NVDA+Alt+A** answers, or brings the call's window back; **NVDA+Alt+H** declines or ends the call; **NVDA+Alt+M** turns your microphone off or on. These are WhatsApp Access's keys too: with both add-ons, each key works on whichever has the call.
 - The call's window has the same buttons, **Ctrl+M** to mute, **Ctrl+K** for the call's encryption key (the same four emoji on both sides mean it is secure), **Ctrl+I** for how long the call has lasted, and a choice of microphone and speaker that works during the call. Escape hides the window; the call goes on.
+- During a call, the top of the Telegram window has **Return to call** and **Mute microphone**, as in WhatsApp Access.
+- If you move these keys in NVDA's Input Gestures dialog, the buttons and hints name your keys instead.
 - **Calls** in the Settings section lists your last calls, to call back or write.
 
 Use headphones: through loudspeakers the other person may hear NVDA. The ringtone is in **Sounds and volumes**. Calls use ntgcalls, Telegram's call library (LGPL-3), which makes the add-on about 12 MB larger. Faster voice messages use Sonic (Apache 2.0).

@@ -2477,3 +2477,39 @@ msgstr "Panggilan"
 
 msgid "Choose a volume: sound effects, notifications, voice messages, in call"
 msgstr "Pilih volume: efek suara, notifikasi, pesan suara, panggilan"
+
+msgid "&Decline"
+msgstr "&Tolak"
+
+msgid "&Answer"
+msgstr "&Terima"
+
+msgid "{answer} answers, {decline} declines"
+msgstr "{answer} menerima, {decline} menolak"
+
+msgid "Return to call"
+msgstr "Kembali ke panggilan"
+
+msgid "&End call"
+msgstr "&Akhiri panggilan"
+
+msgid "Mute microphone"
+msgstr "Matikan mikrofon"
+
+msgid "Turn microphone on"
+msgstr "Nyalakan mikrofon"
+
+msgid "No WhatsApp or Telegram call"
+msgstr "Tidak ada panggilan WhatsApp atau Telegram"
+
+msgid "In the Telegram or WhatsApp Access window, moves to the other one"
+msgstr "Di jendela Telegram atau WhatsApp Access, pindah ke jendela yang lain"
+
+msgid "{addon} is installed but not running. Enable it in NVDA's Add-on Store"
+msgstr "{addon} terpasang tapi tidak berjalan. Aktifkan di Toko Add-on NVDA"
+
+msgid "{addon} is not installed"
+msgstr "{addon} belum terpasang"
+
+msgid "To WhatsApp Access's window, and back"
+msgstr "Ke jendela WhatsApp Access, dan kembali"

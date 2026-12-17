@@ -16,7 +16,7 @@ import ui
 import wx
 from logHandler import log
 
-from . import dataFolder, fileSafety, messageText, shortcuts, sounds, updateCheck, volumes
+from . import dataFolder, fileSafety, gestureKeys, messageText, shortcuts, sounds, updateCheck, volumes
 from .chatExtras import ChatExtras
 from .composeSuggestions import ComposeSuggestions
 from .dialogs import (
@@ -131,6 +131,7 @@ class ChatWindow(wx.Dialog):
 		self._loadGeneration = 0
 		self._lastTyping = 0.0
 		self._typing: dict[str, float] = {}
+		self._callTimer: wx.CallLater | None = None
 		self._picked: set[tuple[int, int]] = set()
 		"""Messages selected with Space, by (chat id, message id), to forward or delete together."""
 		self._typingTimer: wx.CallLater | None = None
@@ -150,6 +151,20 @@ class ChatWindow(wx.Dialog):
 		self.media = Media(self)
 
 		main = wx.BoxSizer(wx.VERTICAL)
+		# During a call, as in WhatsApp Access: who it is with, and buttons back to it and for the microphone.
+		self.callPanel = wx.Panel(self)
+		callSizer = wx.BoxSizer(wx.HORIZONTAL)
+		self.callText = wx.StaticText(self.callPanel, label="")
+		callSizer.Add(self.callText, 1, wx.ALIGN_CENTER_VERTICAL | wx.RIGHT, 6)
+		self.returnToCallButton = wx.Button(self.callPanel, label="")
+		self.returnToCallButton.Bind(wx.EVT_BUTTON, lambda evt: self.plugin.calls.answerOrShow())
+		callSizer.Add(self.returnToCallButton, 0, wx.RIGHT, 6)
+		self.callMuteButton = wx.Button(self.callPanel, label="")
+		self.callMuteButton.Bind(wx.EVT_BUTTON, lambda evt: self.plugin.calls.toggleMute())
+		callSizer.Add(self.callMuteButton)
+		self.callPanel.SetSizer(callSizer)
+		self.callPanel.Hide()
+		main.Add(self.callPanel, 0, wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, 6)
 		self.tabs = wx.Simplebook(self)
 		self.chatsPanel = wx.Panel(self.tabs)
 		self.storiesPanel = wx.Panel(self.tabs)
@@ -2125,6 +2140,48 @@ class ChatWindow(wx.Dialog):
 		# Translators: The title of the window listing the keyboard shortcuts.
 		TextDialog(self, _("Keyboard shortcuts"), shortcuts.shortcutsText()).ShowModal()
 
+	def onCallChanged(self, call: dict | None, connectedAt: float | None) -> None:
+		"""The call bar above the sections: shown during a call, hidden when there is none."""
+		if not call:
+			if self.callPanel.IsShown():
+				self.callPanel.Hide()
+				self.Layout()
+			return
+		from .callWindow import callStatus
+
+		plugin = self.plugin
+		self.callText.SetLabel(callStatus(call, connectedAt))
+		if self._callTimer is None:
+			# Keeps the call's length up to date beside the buttons.
+			self._callTimer = wx.CallLater(1000, self._callTick)
+		self.returnToCallButton.SetLabel(
+			# Translators: A button in the Telegram window during a call: shows the call's window again.
+			gestureKeys.withKey(_("Return to call"), gestureKeys.scriptKey(plugin, "answerCall"))
+		)
+		muteKey = gestureKeys.scriptKey(plugin, "toggleCallMute")
+		self.callMuteButton.SetLabel(
+			# Translators: A button in the Telegram window during a call: turns the microphone back on.
+			gestureKeys.withKey(_("Turn microphone on"), muteKey)
+			if call.get("muted")
+			# Translators: A button in the Telegram window during a call: turns the microphone off.
+			else gestureKeys.withKey(_("Mute microphone"), muteKey)
+		)
+		self.callMuteButton.Show(bool(call.get("connected")))
+		if not self.callPanel.IsShown():
+			self.callPanel.Show()
+		self.callPanel.Layout()
+		self.Layout()
+
+	def _callTick(self) -> None:
+		self._callTimer = None
+		if not self:
+			return
+		calls = self.plugin.calls
+		if calls.active:
+			self.onCallChanged(calls.call, calls.connectedAt)
+		else:
+			self.onCallChanged(None, None)
+
 	def _accounts(self) -> None:
 		"""The Telegram accounts logged in here: switch to one, or add one more."""
 		plugin = self.plugin
@@ -2434,7 +2491,7 @@ class ChatWindow(wx.Dialog):
 	def _onClose(self, evt: wx.CloseEvent) -> None:
 		self.extras.keepDraft(self.chat, self.thread)
 		self.voice.close()
-		for timer in (self._refreshTimer, self._typingTimer, self._topicsTimer):
+		for timer in (self._refreshTimer, self._typingTimer, self._topicsTimer, self._callTimer):
 			if timer is not None:
 				timer.Stop()
 		self.plugin.windowClosed()
