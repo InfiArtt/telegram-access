@@ -155,10 +155,13 @@ class LoginDialog(wx.Dialog):
 
 	# Steps ------------------------------------------------------------------------------------------------
 
-	def _show(self, step: str) -> None:
+	def _show(self, step: str, explanation: str = "") -> None:
+		"""Go to step; explanation, when given, is said and shown in place of the step's usual one."""
 		self._step = step
 		self.book.SetSelection(list(self.pages).index(step))
-		self.problem.SetLabel("")
+		self.problem.SetLabel(explanation)
+		self.problem.Wrap(520)
+		self.Layout()
 		self.backButton.Enable(step not in ("api", "phone") or (step == "phone" and self._asksApi))
 		# Translators: The button that finishes logging in, on the last step.
 		self.nextButton.SetLabel(_("&Log in") if step in ("code", "password") else _("&Next"))
@@ -171,11 +174,11 @@ class LoginDialog(wx.Dialog):
 		box.SetFocus()
 		box.SelectAll()
 		# After NVDA has said the dialog and the box, which would otherwise cut it off.
-		wx.CallLater(EXPLAIN_DELAY_MS, self._explain, step)
+		wx.CallLater(EXPLAIN_DELAY_MS, self._explain, step, explanation)
 
-	def _explain(self, step: str) -> None:
+	def _explain(self, step: str, explanation: str = "") -> None:
 		if self and self._step == step:
-			ui.message(self._explanations[step])
+			ui.message(explanation or self._explanations[step])
 
 	def _back(self) -> None:
 		if self._busy:
@@ -193,6 +196,10 @@ class LoginDialog(wx.Dialog):
 		self.nextButton.Enable()
 		if error.code == "passwordNeeded":
 			self._show("password")
+			return
+		if error.code == "codeAlreadySent":
+			# The code sent before still works: go on to typing it, and say why no new one came.
+			self._show("code", messageText.errorText(error.code))
 			return
 		if error.code == "unknown":
 			from logHandler import log

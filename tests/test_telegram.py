@@ -42,6 +42,7 @@ def test_errors_get_codes():
     assert telegram._translate(errors.FloodWaitError(request=None, capture=30)).code == "flood"
     assert telegram._translate(errors.FloodWaitError(request=None, capture=30)).detail == "30"
     assert telegram._translate(errors.SessionPasswordNeededError(request=None)).code == "passwordNeeded"
+    assert telegram._translate(errors.SendCodeUnavailableError(request=None)).code == "codeAlreadySent"
     assert telegram._translate(ConnectionError("down")).code == "network"
     assert telegram._translate(TimeoutError()).code == "network"
     assert telegram._translate(ValueError("odd")).code == "unknown"

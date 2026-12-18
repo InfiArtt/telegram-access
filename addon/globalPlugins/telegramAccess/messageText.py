@@ -593,6 +593,12 @@ def errorText(code: str, detail: str = "") -> str:
 	if code == "codeInvalid":
 		# Translators: Reported when the login code is wrong.
 		return _("The code is not right. Check it and type it again.")
+	if code == "codeAlreadySent":
+		return _(
+			# Translators: Reported when the user asks for a login code again and Telegram cannot send another.
+			"Telegram already sent a code and cannot send another one now. Type the code it sent before: look "
+			"in the Telegram app on your other devices, or in your SMS. If you have none, try again in a few hours."
+		)
 	if code == "codeExpired":
 		# Translators: Reported when the login code is too old.
 		return _("The code has expired. Go back and ask for a new one.")
