@@ -103,6 +103,10 @@ def _translate(error: BaseException) -> TelegramError:
 		return TelegramError("codeInvalid")
 	if isinstance(error, errors.PhoneCodeExpiredError):
 		return TelegramError("codeExpired")
+	if isinstance(error, errors.SendCodeUnavailableError):
+		# Asking again for the same number resends the code, and Telegram has no other way left to send it.
+		# The code it sent before still works.
+		return TelegramError("codeAlreadySent")
 	if isinstance(error, errors.SessionPasswordNeededError):
 		return TelegramError("passwordNeeded")
 	if isinstance(error, errors.PasswordHashInvalidError):

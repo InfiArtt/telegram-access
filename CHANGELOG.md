@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+- Logging in: asking for the code again when Telegram has no other way left to send it no longer ends in an
+  error. The add-on goes on to the code box and says to type the code Telegram sent before, from the Telegram
+  app on another device or from SMS.
+
 ## 0.1.2
 
 Telegram Access and WhatsApp Access now feel like one add-on (see "With WhatsApp Access" in the help):

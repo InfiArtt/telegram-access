@@ -2513,3 +2513,7 @@ msgstr "{addon} belum terpasang"
 
 msgid "To WhatsApp Access's window, and back"
 msgstr "Ke jendela WhatsApp Access, dan kembali"
+
+#. Translators: Reported when the user asks for a login code again and Telegram cannot send another.
+msgid "Telegram already sent a code and cannot send another one now. Type the code it sent before: look in the Telegram app on your other devices, or in your SMS. If you have none, try again in a few hours."
+msgstr "Telegram sudah mengirim kode dan tidak bisa mengirim kode lain sekarang. Ketik kode yang dikirim tadi: lihat di aplikasi Telegram di perangkat Anda yang lain, atau di SMS. Kalau tidak ada, coba lagi beberapa jam lagi."
