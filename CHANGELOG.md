@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.4
 
 - NVDA no longer lags while files download or are sent. Telegram's encryption was done in Python, at about
   90 KB a second, and kept NVDA waiting; now the OpenSSL library that comes with NVDA does it, some 300 times
