@@ -32,7 +32,9 @@ from telethon.extensions import markdown
 from telethon.sessions import StringSession
 from telethon.tl import functions, types
 
-from . import suggestions
+from . import fastAes, suggestions, transfers
+
+fastAes.install()
 
 MESSAGES_TO_LOAD = 50
 # Going to a found message: this many before it, and up to this many after it.
@@ -63,6 +65,8 @@ APP_NAME = "Telegram Access for NVDA"
 Dispatch = Callable[..., Any]
 OnDone = Callable[[Any], None]
 OnError = Callable[["TelegramError"], None]
+# Called in Telethon's thread with the bytes gone so far and how many there are.
+OnProgress = Callable[[int, int], None]
 
 
 class TelegramError(Exception):
@@ -422,6 +426,7 @@ class TelegramSession:
 		if loop is None:
 			return
 		self._loop = None
+		transfers.current.forget(self)
 		client = self._client
 		self._client = None
 
@@ -1341,6 +1346,7 @@ class TelegramSession:
 		thread: dict | None,
 		onDone: OnDone,
 		onError: OnError,
+		onProgress: OnProgress | None = None,
 	) -> None:
 		async def run() -> dict:
 			target = self._target(thread, replyTo)
@@ -1354,7 +1360,9 @@ class TelegramSession:
 				)
 				root = discussion.messages[0]
 				entity, target = root.peer_id, {"reply_to": root.id}
-			sent = await self._client.send_file(entity, path, caption=caption, **target)
+			sent = await self._client.send_file(
+				entity, path, caption=caption, progress_callback=onProgress, **target
+			)
 			return await self._messageDict(sent, chatId)
 
 		self._run(run(), onDone, onError)
@@ -1466,7 +1474,15 @@ class TelegramSession:
 
 		self._run(run(), onDone, onError)
 
-	def download(self, chatId: int, messageId: int, folder: str, onDone: OnDone, onError: OnError) -> None:
+	def download(
+		self,
+		chatId: int,
+		messageId: int,
+		folder: str,
+		onDone: OnDone,
+		onError: OnError,
+		onProgress: OnProgress | None = None,
+	) -> None:
 		"""Download a message's file into the folder; onDone gets the file's path."""
 
 		async def run() -> str:
@@ -1476,7 +1492,7 @@ class TelegramSession:
 			if message is None or message.media is None:
 				raise TelegramError("notFound")
 			os.makedirs(folder, exist_ok=True)
-			path = await self._client.download_media(message, file=folder)
+			path = await self._client.download_media(message, file=folder, progress_callback=onProgress)
 			if not path:
 				raise TelegramError("notFound")
 			return path
@@ -2380,7 +2396,15 @@ class TelegramSession:
 
 		self._run(run(), onDone, onError)
 
-	def downloadStory(self, peerId: int, storyId: int, folder: str, onDone: OnDone, onError: OnError) -> None:
+	def downloadStory(
+		self,
+		peerId: int,
+		storyId: int,
+		folder: str,
+		onDone: OnDone,
+		onError: OnError,
+		onProgress: OnProgress | None = None,
+	) -> None:
 		"""Download a story's photo or video and mark it seen; onDone gets the file's path."""
 
 		async def run() -> str:
@@ -2390,7 +2414,7 @@ class TelegramSession:
 			if story is None or story.media is None:
 				raise TelegramError("notFound")
 			os.makedirs(folder, exist_ok=True)
-			path = await self._client.download_media(story.media, file=folder)
+			path = await self._client.download_media(story.media, file=folder, progress_callback=onProgress)
 			await self._client(functions.stories.ReadStoriesRequest(peer=peer, max_id=storyId))
 			if not path:
 				raise TelegramError("notFound")

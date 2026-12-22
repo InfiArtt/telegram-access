@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.4
+
+- NVDA no longer lags while files download or are sent. Telegram's encryption was done in Python, at about
+  90 KB a second, and kept NVDA waiting; now the OpenSSL library that comes with NVDA does it, some 300 times
+  faster. If that library is missing, it works as before.
+- Downloads and uploads say how far they are: at 25, 50 and 75 percent when they take more than a few seconds,
+  and whenever you press Ctrl+J in the Telegram window.
+
 ## 0.1.3
 
 - Logging in: asking for the code again when Telegram has no other way left to send it no longer ends in an
