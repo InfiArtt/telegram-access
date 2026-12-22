@@ -53,6 +53,8 @@ def sections() -> list[tuple[str, list[tuple[str, str]]]]:
 				# Translators: In the keyboard shortcuts list.
 				("Ctrl+Shift+Tab", _("Previous section; in a chat, previous chat")),
 				# Translators: In the keyboard shortcuts list.
+				("Ctrl+J", _("How far downloads and uploads are")),
+				# Translators: In the keyboard shortcuts list.
 				("Ctrl+/", _("Keyboard shortcuts")),
 				# Translators: In the keyboard shortcuts list.
 				("Escape", _("Close chat, or close the window; Telegram stays connected")),

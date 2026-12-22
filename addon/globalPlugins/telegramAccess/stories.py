@@ -130,7 +130,9 @@ class StoriesSection:
 			if fileSafety.isSafeToOpen(path):
 				os.startfile(path)
 
-		self.session.downloadStory(peer["peerId"], story["id"], folder, got, self.window._showError)
+		self.session.downloadStory(
+			peer["peerId"], story["id"], folder, *self.window.track(peer["name"], False, got)
+		)
 
 	def post(self) -> None:
 		window = self.window

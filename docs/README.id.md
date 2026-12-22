@@ -61,6 +61,7 @@ Tekan **Ctrl+/** di jendela untuk melihat semua tombol. Yang paling sering dipak
 | Alt+R, Alt+F, Alt+Y | Balas, teruskan, beri reaksi |
 | Alt+C, Ctrl+C | Buka teks pesan untuk dibaca per karakter atau kata, salin |
 | Alt+D, Alt+L | Unduh ke folder Downloads, buka tautan |
+| Ctrl+J | Sudah sampai mana unduhan dan kiriman file. File yang butuh waktu juga memberi tahu sendiri di 25, 50, dan 75 persen |
 | Delete | Hapus pesan, untuk semua orang atau untuk Anda |
 | Panah atas di kotak pesan kosong | Edit pesan terakhir Anda |
 | / di awal, @, :nama | Di kotak pesan: perintah bot, orang yang bisa di-mention di grup, emoji (misalnya :smile atau :senyum) |

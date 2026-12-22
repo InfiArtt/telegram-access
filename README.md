@@ -61,6 +61,7 @@ Press **Ctrl+/** in the window for every key. The most used:
 | Alt+R, Alt+F, Alt+Y | Reply, forward, react |
 | Alt+C, Ctrl+C | Open the message's text to read it by character or word, copy it |
 | Alt+D, Alt+L | Download to the Downloads folder, open a link |
+| Ctrl+J | How far downloads and uploads are. Files that take a while also say so by themselves at 25, 50 and 75 percent |
 | Delete | Delete the message, for everyone or for you |
 | Up Arrow in the empty message box | Edit your last message |
 | / at the start, @, :name | In the message box: a bot's commands, people to mention in a group, emoji (such as :smile or :senyum) |

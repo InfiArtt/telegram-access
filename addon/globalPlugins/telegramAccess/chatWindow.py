@@ -9,6 +9,7 @@ comments."""
 import os
 import time
 import webbrowser
+from collections.abc import Callable
 from typing import TYPE_CHECKING, Any
 
 import api
@@ -24,6 +25,7 @@ from . import (
 	messageText,
 	shortcuts,
 	sounds,
+	transfers,
 	updateCheck,
 	volumes,
 )
@@ -50,6 +52,9 @@ from .voiceMessages import VoiceMessages
 
 if TYPE_CHECKING:
 	from . import GlobalPlugin
+
+# Progress comes from Telethon's thread; NVDA speaks from its main one.
+transfers.current.say = lambda text: wx.CallAfter(ui.message, text)
 
 # The least width of the sections beside an open chat, and of the open chat, in pixels.
 SIDE_MIN_WIDTH = 300
@@ -1008,6 +1013,22 @@ class ChatWindow(wx.Dialog):
 			# Translators: The title of the window showing a message's whole text.
 			TextDialog(self, _("Message"), message["text"]).ShowModal()
 
+	def track(
+		self, name: str, upload: bool, onDone: Callable[[Any], None]
+	) -> tuple[Callable[[Any], None], Callable[[TelegramError], None], Callable[[int, int], None]]:
+		"""Follow a file on its way: the onDone, onError and onProgress to give the session for it."""
+		transfer = transfers.current.begin(name, upload, source=self.session)
+
+		def done(result: Any) -> None:
+			transfer.finish()
+			onDone(result)
+
+		def failed(error: TelegramError) -> None:
+			transfer.finish()
+			self._showError(error)
+
+		return done, failed, transfer.report
+
 	def _openFile(self, message: dict) -> None:
 		folder = dataFolder.downloadsPath(self.plugin.dataPath)
 		# Translators: Said while a file from a message downloads, before it opens.
@@ -1023,7 +1044,9 @@ class ChatWindow(wx.Dialog):
 				_("This kind of file is not opened, to keep your computer safe. Save it with Alt+D instead.")
 			)
 
-		self.session.download(message["chatId"], message["id"], folder, got, self._showError)
+		self.session.download(
+			message["chatId"], message["id"], folder, *self.track(message.get("fileName", ""), False, got)
+		)
 
 	def _download(self, message: dict | None = None) -> None:
 		message = message or self._selectedMessage()
@@ -1040,7 +1063,9 @@ class ChatWindow(wx.Dialog):
 			# Translators: Said when a file was saved, with its name.
 			ui.message(_("Saved in Downloads: {name}").format(name=os.path.basename(path)))
 
-		self.session.download(message["chatId"], message["id"], folder, got, self._showError)
+		self.session.download(
+			message["chatId"], message["id"], folder, *self.track(message.get("fileName", ""), False, got)
+		)
 
 	def _showPoll(self, message: dict) -> None:
 		def vote(choices: list[int]) -> None:
@@ -1682,8 +1707,7 @@ class ChatWindow(wx.Dialog):
 				caption if index == 0 else "",
 				replyTo["id"] if replyTo else None,
 				thread,
-				sent,
-				self._showError,
+				*self.track(os.path.basename(path), True, sent),
 			)
 
 	# Chats' menu and info ---------------------------------------------------------------------------------
@@ -2299,6 +2323,9 @@ class ChatWindow(wx.Dialog):
 				return
 			if key == ord("/"):
 				self._showShortcuts()
+				return
+			if key == ord("J"):
+				ui.message(transfers.current.statusText())
 				return
 			if key == wx.WXK_TAB:
 				if chatOpen:
