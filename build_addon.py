@@ -35,6 +35,7 @@ BUILT_IN_API = "globalPlugins/telegramAccess/builtInApi.py"
 HELP_SOURCES = {
     "en": ROOT / "README.md",
     "id": ROOT / "docs" / "README.id.md",
+    "tr": ROOT / "docs" / "README.tr.md",
 }
 LICENSE_FILE = ROOT / "COPYING.txt"
 # Markdown links that are not web addresses or anchors, such as docs/using.md.

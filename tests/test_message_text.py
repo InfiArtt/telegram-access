@@ -173,3 +173,9 @@ def test_a_message_in_an_exported_chat():
     date = time.mktime((2026, 12, 17, 14, 5, 0, 0, 0, -1))
     message = {"sender": "Budi", "text": "Halo\nApa kabar?", "kind": "text", "date": date}
     assert messageText.exportLine(message) == "2026-12-17 14:05 Budi: Halo\n    Apa kabar?"
+
+
+def test_search_matches_turkish_dotted_and_dotless_i():
+    assert messageText.matchesSearch({"title": "İbrahim Işık"}, "ibrahim isik")
+    assert messageText.matchesSearch({"title": "İbrahim Işık"}, "ıbrahim ışık")
+    assert messageText.matchesSearch({"title": "ISPARTA"}, "ısparta")

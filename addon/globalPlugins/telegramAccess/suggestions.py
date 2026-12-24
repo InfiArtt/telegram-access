@@ -31,8 +31,8 @@ def inlineQuery(text: str, position: int) -> tuple[str, str] | None:
 
 
 def searchKey(text: str) -> str:
-	"""Fold case and accents away, so "cafe" finds "café"."""
-	decomposed = unicodedata.normalize("NFKD", text.casefold())
+	"""Fold case and accents away, so "cafe" finds "café" and "isik" finds "Işık"."""
+	decomposed = unicodedata.normalize("NFKD", text.casefold().replace("ı", "i"))
 	return "".join(c for c in decomposed if not unicodedata.combining(c))
 
 

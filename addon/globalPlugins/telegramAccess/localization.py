@@ -6,7 +6,7 @@
 import gettext as _gettext
 from pathlib import Path
 
-LANGUAGES = ("nvda", "en", "id")
+LANGUAGES = ("nvda", "en", "id", "tr")
 _locale = Path(__file__).resolve().parents[2] / "locale"
 _catalog = _gettext.NullTranslations()
 
