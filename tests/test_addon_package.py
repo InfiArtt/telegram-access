@@ -10,7 +10,10 @@ from conftest import ROOT
 import build_addon
 
 ADDON_DIR = ROOT / "addon"
-CATALOGS = [ADDON_DIR / "locale" / "id" / "LC_MESSAGES" / "nvda.po"]
+CATALOGS = [
+    ADDON_DIR / "locale" / "id" / "LC_MESSAGES" / "nvda.po",
+    ADDON_DIR / "locale" / "tr" / "LC_MESSAGES" / "nvda.po",
+]
 
 
 def translatable_strings() -> set[str]:
@@ -68,7 +71,7 @@ def test_the_package_has_the_code_telethon_help_and_translations():
         n.startswith("globalPlugins/telegramAccess/lib/calls/ntgcalls") and n.endswith(".pyd") for n in names
     )
     assert "globalPlugins/telegramAccess/lib/calls/ntgcalls-LICENSE" in names
-    assert "locale/id/LC_MESSAGES/nvda.mo" in names
-    assert "doc/en/readme.html" in names and "doc/id/readme.html" in names
+    assert "locale/id/LC_MESSAGES/nvda.mo" in names and "locale/tr/LC_MESSAGES/nvda.mo" in names
+    assert "doc/en/readme.html" in names and "doc/id/readme.html" in names and "doc/tr/readme.html" in names
     assert "sounds/sent.wav" in names
     assert not any(name.endswith((".po", ".pyc")) or "__pycache__" in name for name in names)

@@ -10,6 +10,7 @@ tested on its own.
 
 import re
 import time
+import unicodedata
 
 from .localization import gettext as _
 
@@ -99,8 +100,10 @@ def isUnread(chat: dict) -> bool:
 
 
 def searchKey(text: str) -> str:
-	"""Text to compare names by: no case, no accents' worth of difference in spacing."""
-	return " ".join(text.casefold().split())
+	"""Text to compare names by: no case or accents (including dotted and dotless Turkish I), single spaces."""
+	decomposed = unicodedata.normalize("NFKD", text.casefold().replace("ı", "i"))
+	folded = "".join(c for c in decomposed if not unicodedata.combining(c))
+	return " ".join(folded.split())
 
 
 def looksLikeUsername(text: str) -> bool:

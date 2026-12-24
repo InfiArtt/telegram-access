@@ -13,7 +13,7 @@ ANNOUNCE_STYLES = ("full", "sender", "sound")
 VOICE_SPEEDS = ("1", "1.5", "2", "2.5", "3")
 
 CONFIG_SPEC = {
-	"interfaceLanguage": 'option("nvda", "en", "id", default="nvda")',
+	"interfaceLanguage": 'option("nvda", "en", "id", "tr", default="nvda")',
 	# The user's own API ID and hash from my.telegram.org, used in place of the ones the add-on was built with
 	# (see apiKeys). 0 and empty: the built-in ones.
 	"apiId": "integer(default=0)",

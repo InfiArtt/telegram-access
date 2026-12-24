@@ -1,0 +1,2503 @@
+# Turkish translation of the Telegram Access add-on.
+# This file is covered by the GNU General Public License.
+msgid ""
+msgstr ""
+"Project-Id-Version: telegramAccess 0.1.4\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Telegram Access"
+msgstr "Telegram Access"
+
+msgid "Connecting to Telegram…"
+msgstr "Telegram'a bağlanılıyor…"
+
+msgid "Opens Telegram"
+msgstr "Telegram penceresini açar"
+
+msgid "Logged in to Telegram. Loading chats…"
+msgstr "Telegram'a giriş yapıldı. Sohbetler yükleniyor…"
+
+msgid "Same as NVDA"
+msgstr "NVDA ile aynı"
+
+msgid "&Language (after restarting NVDA):"
+msgstr "&Dil (NVDA yeniden başlatıldıktan sonra):"
+
+msgid "All messages, except muted chats"
+msgstr "Sessize alınan sohbetler dışındaki tüm mesajlar"
+
+msgid "Only personal chats"
+msgstr "Yalnızca kişisel sohbetler"
+
+msgid "Only the open chat"
+msgstr "Yalnızca açık olan sohbet"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "&Read out new messages:"
+msgstr "&Yeni mesajları seslendir:"
+
+msgid "Your own API ID and API hash are optional. Leave them empty to use the add-on's."
+msgstr "Kendi API ID ve API hash değerleriniz isteğe bağlıdır. Eklentinin kendi değerlerini kullanmak için boş bırakın."
+
+msgid "This copy of the add-on has no API ID of its own. Enter yours from my.telegram.org."
+msgstr "Eklentinin bu kopyasında yerleşik API ID bulunmuyor. my.telegram.org adresinden kendi değerlerinizi girin."
+
+msgid "Your own API &ID (from my.telegram.org):"
+msgstr "Kendi API &ID değeriniz (my.telegram.org adresinden):"
+
+msgid "Your own API &hash:"
+msgstr "Kendi API &hash değeriniz:"
+
+msgid "Logged out of Telegram"
+msgstr "Telegram oturumu kapatıldı"
+
+msgid "Loading chats…"
+msgstr "Sohbetler yükleniyor…"
+
+msgid "The API ID is a number, and the API hash is 32 letters and digits. Check both, or leave both empty to use the add-on's."
+msgstr "API ID bir sayı, API hash ise 32 harf ve rakamdan oluşan bir değerdir. İkisini de kontrol edin veya eklentinin kendi değerlerini kullanmak için ikisini de boş bırakın."
+
+msgid "&Connect to Telegram when NVDA starts, to hear new messages"
+msgstr "Yeni mesajları duymak için NVDA başladığında Telegram'a &bağlan"
+
+msgid "Chats"
+msgstr "Sohbetler"
+
+msgid "Archived"
+msgstr "Arşivlenenler"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Comments"
+msgstr "Yorumlar"
+
+msgid "No unread chats"
+msgstr "Okunmamış sohbet yok"
+
+msgid "Open a topic to read and write in it."
+msgstr "Mesaj okumak ve yazmak için bir konu açın."
+
+msgid "Loading older messages"
+msgstr "Daha eski mesajlar yükleniyor"
+
+msgid "Downloading…"
+msgstr "İndiriliyor…"
+
+msgid "Forward to"
+msgstr "Şuraya ilet"
+
+msgid "&Forward"
+msgstr "&İlet"
+
+msgid "Cancel reply"
+msgstr "Yanıtı iptal et"
+
+msgid "Editing your message"
+msgstr "Mesajınız düzenleniyor"
+
+msgid "Cancel edit"
+msgstr "Düzenlemeyi iptal et"
+
+msgid "Marked as read"
+msgstr "Okundu olarak işaretlendi"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Log out of Telegram on this computer? You will need a new login code to come back."
+msgstr "Bu bilgisayarda Telegram oturumu kapatılsın mı? Tekrar girmek için yeni bir giriş koduna ihtiyacınız olacak."
+
+msgid "Log out"
+msgstr "Oturumu kapat"
+
+msgid "&New chat (Ctrl+N)"
+msgstr "&Yeni sohbet (Ctrl+N)"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Your profile: name, bio and username"
+msgstr "Profiliniz: ad, hakkında ve kullanıcı adı"
+
+msgid "Privacy: last seen, phone number, calls, groups and more"
+msgstr "Gizlilik: son görülme, telefon numarası, aramalar, gruplar ve fazlası"
+
+msgid "Devices: where you are logged in"
+msgstr "Cihazlar: oturum açık olan yerler"
+
+msgid "Blocked people and bots"
+msgstr "Engellenen kişiler ve botlar"
+
+msgid "Add-on settings: notifications, sounds and volumes"
+msgstr "Eklenti ayarları: bildirimler, sesler ve ses düzeyleri"
+
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
+msgid "Log out of Telegram here"
+msgstr "Bu bilgisayarda Telegram oturumunu kapat"
+
+msgid "More options"
+msgstr "Diğer seçenekler"
+
+msgid "&Messages:"
+msgstr "&Mesajlar:"
+
+msgid "Typ&e a message:"
+msgstr "M&esaj yazın:"
+
+msgid "&Attach"
+msgstr "E&kle"
+
+msgid "&Send"
+msgstr "&Gönder"
+
+msgid "No archived chats"
+msgstr "Arşivlenmiş sohbet yok"
+
+msgid "&Topics:"
+msgstr "&Konular:"
+
+msgid "No topics"
+msgstr "Konu yok"
+
+msgid "No messages yet"
+msgstr "Henüz mesaj yok"
+
+msgid "You are not in this chat. Join it from More options."
+msgstr "Bu sohbette değilsiniz. Diğer seçenekler menüsünden katılın."
+
+msgid "This post has no comments"
+msgstr "Bu gönderide yorum yok"
+
+msgid "This kind of file is not opened, to keep your computer safe. Save it with Alt+D instead."
+msgstr "Bilgisayarınızı korumak amacıyla bu tür dosyalar doğrudan açılmaz. Bunun yerine Alt+D ile kaydedin."
+
+msgid "This message has no file"
+msgstr "Bu mesajda dosya yok"
+
+msgid "This message has no buttons"
+msgstr "Bu mesajda düğme yok"
+
+msgid "Remove my reaction"
+msgstr "Tepkimi kaldır"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "No text"
+msgstr "Metin yok"
+
+msgid "This message has no links"
+msgstr "Bu mesajda bağlantı yok"
+
+msgid "Delete message"
+msgstr "Mesajı sil"
+
+msgid "Delete for &everyone"
+msgstr "&Herkesten sil"
+
+msgid "Delete for &me"
+msgstr "&Benden sil"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Deleted"
+msgstr "Silindi"
+
+msgid "React (Alt+Y)"
+msgstr "Tepki ver (Alt+Y)"
+
+msgid "Forward (Alt+F)"
+msgstr "İlet (Alt+F)"
+
+msgid "Copy (Ctrl+C)"
+msgstr "Kopyala (Ctrl+C)"
+
+msgid "Delete (Delete)"
+msgstr "Sil (Delete)"
+
+msgid "No message of yours to edit"
+msgstr "Düzenlenecek size ait mesaj yok"
+
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "Choose files to send"
+msgstr "Gönderilecek dosyaları seçin"
+
+msgid "Sending…"
+msgstr "Gönderiliyor…"
+
+msgid "Info"
+msgstr "Bilgi"
+
+msgid "Marked as unread"
+msgstr "Okunmadı olarak işaretlendi"
+
+msgid "Block"
+msgstr "Engelle"
+
+msgid "Blocked"
+msgstr "Engellendi"
+
+msgid "Delete chat"
+msgstr "Sohbeti sil"
+
+msgid "Done"
+msgstr "Tamamlandı"
+
+msgid "Joined"
+msgstr "Katılındı"
+
+msgid "Join"
+msgstr "Katıl"
+
+msgid "Logged out"
+msgstr "Çıkış yapıldı"
+
+msgid "Unblocked"
+msgstr "Engel kaldırıldı"
+
+msgid "Sections (Enter opens):"
+msgstr "Bölümler (Enter açar):"
+
+msgid "&Search chats:"
+msgstr "&Sohbet ara:"
+
+msgid "&Filter (Alt+Shift+1 to Alt+Shift+6):"
+msgstr "&Filtre (Alt+Shift+1 - Alt+Shift+6):"
+
+msgid "&Chats:"
+msgstr "So&hbetler:"
+
+msgid "&Archived chats:"
+msgstr "Arşivlenmiş so&hbetler:"
+
+msgid "Se&ttings:"
+msgstr "A&yarlar:"
+
+msgid "No chats"
+msgstr "Sohbet yok"
+
+msgid "&Comments:"
+msgstr "Y&orumlar:"
+
+msgid "Beginning of the chat"
+msgstr "Sohbetin başlangıcı"
+
+msgid "Bot buttons"
+msgstr "Bot düğmeleri"
+
+msgid "&Buttons:"
+msgstr "&Düğmeler:"
+
+msgid "React"
+msgstr "Tepki ver"
+
+msgid "&Reactions:"
+msgstr "&Tepkiler:"
+
+msgid "Links"
+msgstr "Bağlantılar"
+
+msgid "&Links:"
+msgstr "&Bağlantılar:"
+
+msgid "Pinned"
+msgstr "Sabitlendi"
+
+msgid "Unpinned"
+msgstr "Sabitleme kaldırıldı"
+
+msgid "Reply (Alt+R)"
+msgstr "Yanıtla (Alt+R)"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Download to Downloads (Alt+D)"
+msgstr "İndirilenler'e indir (Alt+D)"
+
+msgid "Open link (Alt+L)"
+msgstr "Bağlantıyı aç (Alt+L)"
+
+msgid "Bot buttons (Alt+B)"
+msgstr "Bot düğmeleri (Alt+B)"
+
+msgid "Comments (Alt+O)"
+msgstr "Yorumlar (Alt+O)"
+
+msgid "Poll: vote and results"
+msgstr "Anket: oy ver ve sonuçları gör"
+
+msgid "Unpin"
+msgstr "Sabitlemeyi kaldır"
+
+msgid "Pin"
+msgstr "Sabitle"
+
+msgid "Replying to {sender}: {text}"
+msgstr "{sender} kişisine yanıtlanıyor: {text}"
+
+msgid "Edited"
+msgstr "Düzenlendi"
+
+msgid "Mark as read"
+msgstr "Okundu olarak işaretle"
+
+msgid "Mark as unread"
+msgstr "Okunmadı olarak işaretle"
+
+msgid "Leave"
+msgstr "Ayrıl"
+
+msgid "Muted"
+msgstr "Sessize alındı"
+
+msgid "Unmuted"
+msgstr "Sesi açıldı"
+
+msgid "Unarchived"
+msgstr "Arşivden çıkarıldı"
+
+msgid "Leave {name}?"
+msgstr "{name} sohbetinden ayrılmak istiyor musunuz?"
+
+msgid "Delete the chat with {name}? Its messages are deleted for you."
+msgstr "{name} ile olan sohbet silinsin mi? Mesajları yalnızca sizden silinir."
+
+msgid "Join {name}? It has {count} members."
+msgstr "{count} üyesi olan {name} sohbetine katılmak istiyor musunuz?"
+
+msgid "No unread messages"
+msgstr "Okunmamış mesaj yok"
+
+msgid "This topic is closed."
+msgstr "Bu konu kapatılmış."
+
+msgid "Saved in Downloads: {name}"
+msgstr "İndirilenler klasörüne kaydedildi: {name}"
+
+msgid "Vote sent"
+msgstr "Oy gönderildi"
+
+msgid "Vote taken back"
+msgstr "Oy geri alındı"
+
+msgid "Reaction removed"
+msgstr "Tepki kaldırıldı"
+
+msgid "Forwarded to {chat}"
+msgstr "{chat} sohbetine iletildi"
+
+msgid "Delete this message?\n\n{message}"
+msgstr "Bu mesaj silinsin mi?\n\n{message}"
+
+msgid "Sending {count} files…"
+msgstr "{count} dosya gönderiliyor…"
+
+msgid "Unmute"
+msgstr "Sesi aç"
+
+msgid "Mute"
+msgstr "Sessize al"
+
+msgid "Unarchive"
+msgstr "Arşivden çıkar"
+
+msgid "Archive"
+msgstr "Arşivle"
+
+msgid "Block {name}? They will not be able to write to you or call you."
+msgstr "{name} engellensin mi? Size mesaj yazamaz ve sizi arayamaz."
+
+msgid "Profile saved"
+msgstr "Profil kaydedildi"
+
+msgid "Privacy saved"
+msgstr "Gizlilik ayarları kaydedildi"
+
+msgid "This is this computer. Use Log out of Telegram here instead."
+msgstr "Bu cihaz şu an kullandığınız bilgisayar. Bunun yerine 'Bu bilgisayarda Telegram oturumunu kapat' seçeneğini kullanın."
+
+msgid "Log out device"
+msgstr "Cihazdan çıkış yap"
+
+msgid "Devices"
+msgstr "Cihazlar"
+
+msgid "&Logged in on:"
+msgstr "&Oturum açık olan cihazlar:"
+
+msgid "&Blocked people and bots:"
+msgstr "&Engellenen kişiler ve botlar:"
+
+msgid "No chat open"
+msgstr "Açık sohbet yok"
+
+msgid "&Press"
+msgstr "&Bas"
+
+msgid "&React"
+msgstr "T&epki ver"
+
+msgid "&Open"
+msgstr "&Aç"
+
+msgid "Reacted {emoji}"
+msgstr "{emoji} tepkisi verildi"
+
+msgid "Log out {device}?"
+msgstr "{device} cihazından çıkış yapılsın mı?"
+
+msgid "Log &out this device"
+msgstr "Bu cihazdan &çıkış yap"
+
+msgid "Nobody is blocked"
+msgstr "Engellenen kimse yok"
+
+msgid "&Unblock"
+msgstr "En&geli kaldır"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "&Answers (Space checks):"
+msgstr "&Yanıtlar (Aralık çubuğu işaretler):"
+
+msgid "&Answers:"
+msgstr "&Yanıtlar:"
+
+msgid "&Save"
+msgstr "&Kaydet"
+
+msgid "Poll"
+msgstr "Anket"
+
+msgid "&Vote"
+msgstr "&Oy ver"
+
+msgid "Choose an answer first"
+msgstr "Önce bir yanıt seçin"
+
+msgid "Your profile"
+msgstr "Profiliniz"
+
+msgid "&First name:"
+msgstr "&Ad:"
+
+msgid "&Last name:"
+msgstr "&Soyad:"
+
+msgid "&Bio (up to 70 characters):"
+msgstr "&Hakkında (en fazla 70 karakter):"
+
+msgid "&Username, without @ (people can find you by it):"
+msgstr "@ olmadan k&ullanıcı adı (diğerleri sizi bununla bulabilir):"
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "If you chose exceptions for some people in another Telegram app, changing a setting here removes that setting's exceptions."
+msgstr "Başka bir Telegram uygulamasında bazı kişiler için istisnalar belirlediyseniz, buradan bir ayarı değiştirmek o ayarın istisnalarını kaldırır."
+
+msgid "New chat"
+msgstr "Yeni sohbet"
+
+msgid "&Open chat"
+msgstr "&Sohbeti aç"
+
+msgid "&Retract vote"
+msgstr "Oyu &geri al"
+
+msgid "&Phone number:"
+msgstr "&Telefon numarası:"
+
+msgid "&Found:"
+msgstr "&Bulunanlar:"
+
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+msgid "invite link, {count} members"
+msgstr "davet bağlantısı, {count} üye"
+
+msgid "&Phone number, with country code, such as +62 812 3456 7890:"
+msgstr "Ülke koduyla &telefon numarası, örneğin +90 555 123 4567:"
+
+msgid "Programs that use Telegram as you, not as a bot, need their own API ID and API hash from Telegram. They are free. Open my.telegram.org, log in with your phone number, choose API development tools, and create an application with any name, such as NVDA. Then copy the API ID and API hash here. They are not your password; keep them to yourself all the same."
+msgstr "Telegram'ı bir bot olarak değil, sizin hesabınızla kullanan programların Telegram'dan alınmış kendi API ID ve API hash değerlerine ihtiyacı vardır. Bunlar ücretsizdir. my.telegram.org adresini açın, telefon numaranızla giriş yapın, 'API development tools' bölümünü seçin ve NVDA gibi herhangi bir adla bir uygulama oluşturun. Ardından API ID ve API hash değerlerini buraya kopyalayın. Bunlar şifreniz değildir; yine de kimseyle paylaşmayın."
+
+msgid "API &ID:"
+msgstr "API &ID:"
+
+msgid "API &hash:"
+msgstr "API &hash:"
+
+msgid "Type the phone number of your Telegram account. Telegram sends a login code to it."
+msgstr "Telegram hesabınızın telefon numarasını yazın. Telegram bu numaraya bir giriş kodu gönderir."
+
+msgid "Telegram sent a login code, usually as a message in the Telegram app on your phone, from Telegram itself. Never give this code to anyone."
+msgstr "Telegram genellikle telefonunuzdaki Telegram uygulamasının içine doğrudan Telegram'dan gelen bir mesaj olarak giriş kodu gönderdi. Bu kodu asla kimseye vermeyin."
+
+msgid "Login &code:"
+msgstr "Giriş &kodu:"
+
+msgid "Your account has two-step verification. Type its password, the one you chose in Telegram."
+msgstr "Hesabınızda iki adımlı doğrulama açık. Telegram'da belirlediğiniz parolayı yazın."
+
+msgid "Pass&word:"
+msgstr "&Parola:"
+
+msgid "Asking Telegram for a code…"
+msgstr "Telegram'dan kod isteniyor…"
+
+msgid "Logging in…"
+msgstr "Giriş yapılıyor…"
+
+msgid "Log in to Telegram"
+msgstr "Telegram'a giriş yap"
+
+msgid "&Next"
+msgstr "İle&ri"
+
+msgid "&Back"
+msgstr "&Geri"
+
+msgid "&Open my.telegram.org"
+msgstr "my.telegram.org adresini &aç"
+
+msgid "&Log in"
+msgstr "&Oturum aç"
+
+msgid "The API ID is a number, and the API hash is 32 letters and digits. Check both."
+msgstr "API ID bir sayı, API hash ise 32 harf ve rakamdan oluşan bir değerdir. İkisini de kontrol edin."
+
+msgid "Code sent by SMS"
+msgstr "Kod SMS ile gönderildi"
+
+msgid "Code sent to the Telegram app"
+msgstr "Kod Telegram uygulamasına gönderildi"
+
+msgid "Notice"
+msgstr "Bildirim"
+
+msgid "sent"
+msgstr "gönderildi"
+
+msgid "Something went wrong. Details are in NVDA's log."
+msgstr "Bir sorun oluştu. Ayrıntılar NVDA günlüğünde yer alıyor."
+
+msgid "You cannot send messages in this chat."
+msgstr "Bu sohbette mesaj gönderemezsiniz."
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Unread"
+msgstr "Okunmamış"
+
+msgid "Personal"
+msgstr "Kişisel"
+
+msgid "Groups"
+msgstr "Gruplar"
+
+msgid "Channels"
+msgstr "Kanallar"
+
+msgid "Bots"
+msgstr "Botlar"
+
+msgid "You"
+msgstr "Siz"
+
+msgid "Unknown"
+msgstr "Bilinmeyen"
+
+msgid "Photo"
+msgstr "Fotoğraf"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Location"
+msgstr "Konum"
+
+msgid "Message this add-on cannot show yet"
+msgstr "Bu eklentinin henüz gösteremediği mesaj"
+
+msgid "sending"
+msgstr "gönderiliyor"
+
+msgid "read"
+msgstr "okundu"
+
+msgid "Last seen and online"
+msgstr "Son görülme ve çevrimiçi"
+
+msgid "Phone number"
+msgstr "Telefon numarası"
+
+msgid "Profile photo"
+msgstr "Profil fotoğrafı"
+
+msgid "Bio"
+msgstr "Hakkında"
+
+msgid "Forwarded messages link to your account"
+msgstr "İletilen mesajlarda hesabınıza bağlantı verilsin"
+
+msgid "Calls"
+msgstr "Aramalar"
+
+msgid "Adding you to groups and channels"
+msgstr "Sizi grup ve kanallara ekleyebilenler"
+
+msgid "Everybody"
+msgstr "Herkes"
+
+msgid "My contacts"
+msgstr "Kişilerim"
+
+msgid "Nobody"
+msgstr "Hiç kimse"
+
+msgid "group"
+msgstr "grup"
+
+msgid "channel"
+msgstr "kanal"
+
+msgid "bot"
+msgstr "bot"
+
+msgid "the rest is in the chat"
+msgstr "devamı sohbette"
+
+msgid "online"
+msgstr "çevrimiçi"
+
+msgid "Enter your API ID and API hash from my.telegram.org first."
+msgstr "Önce my.telegram.org adresinden aldığınız API ID ve API hash değerlerini girin."
+
+msgid "Telegram did not accept the API ID or API hash. Copy them again from my.telegram.org."
+msgstr "Telegram bu API ID veya API hash değerini kabul etmedi. my.telegram.org adresinden tekrar kopyalayın."
+
+msgid "Telegram does not know this number. Type it with its country code, such as +62 812 3456 7890."
+msgstr "Telegram bu numarayı tanımıyor. Numarayı +90 555 123 4567 gibi ülke koduyla birlikte yazın."
+
+msgid "This number is banned from Telegram. Contact Telegram's support from the official app."
+msgstr "Bu numara Telegram'dan yasaklanmış. Resmi uygulama üzerinden Telegram destek ekibiyle iletişime geçin."
+
+msgid "The code is not right. Check it and type it again."
+msgstr "Kod doğru değil. Kontrol edip tekrar yazın."
+
+msgid "The code has expired. Go back and ask for a new one."
+msgstr "Kodun süresi dolmuş. Geri dönüp yeni bir kod isteyin."
+
+msgid "The password is not right. Type it again."
+msgstr "Parola doğru değil. Tekrar yazın."
+
+msgid "You are logged out of Telegram here. Press NVDA+Control+Shift+T to log in again."
+msgstr "Bu bilgisayarda Telegram oturumunuz sonlandı. Tekrar giriş yapmak için NVDA+Control+Shift+T tuşlarına basın."
+
+msgid "Telegram cannot be reached. Check the internet connection; the add-on keeps trying."
+msgstr "Telegram'a ulaşılamıyor. İnternet bağlantısını kontrol edin; eklenti bağlanmayı denemeye devam ediyor."
+
+msgid "Nothing was changed."
+msgstr "Hiçbir şey değiştirilmedi."
+
+msgid "This message can no longer be changed."
+msgstr "Bu mesaj artık değiştirilemez."
+
+msgid "This username is taken. Choose another."
+msgstr "Bu kullanıcı adı alınmış. Başka bir ad seçin."
+
+msgid "No one has this username, or it is not allowed. Usernames have 5 to 32 letters, digits and underscores."
+msgstr "Bu kullanıcı adına sahip kimse yok veya bu ada izin verilmiyor. Kullanıcı adları 5 ile 32 arasında harf, rakam ve alt çizgiden oluşur."
+
+msgid "This invite link no longer works. Ask for a new one."
+msgstr "Bu davet bağlantısı artık geçerli değil. Yeni bir bağlantı isteyin."
+
+msgid "Your request to join was sent. The admins will decide."
+msgstr "Katılma isteğiniz gönderildi. Yöneticiler karar verecek."
+
+msgid "You are in too many groups and channels. Leave some first."
+msgstr "Çok fazla grup ve kanaldasınız. Önce bazılarından ayrılın."
+
+msgid "Telegram lets a device log out others only after it has been logged in for a day."
+msgstr "Telegram, yeni giriş yapılan bir cihazın diğer cihazlardan çıkış yapmasına ancak bir gün geçtikten sonra izin verir."
+
+msgid "This message or its file is no longer there."
+msgstr "Bu mesaj veya dosyası artık mevcut değil."
+
+msgid "Only the channel's admins can post here."
+msgstr "Burada yalnızca kanal yöneticileri gönderi paylaşabilir."
+
+msgid "Missed call"
+msgstr "Cevapsız arama"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video message"
+msgstr "Görüntülü mesaj"
+
+msgid "Voice message"
+msgstr "Sesli mesaj"
+
+msgid "reactions: {list}"
+msgstr "tepkiler: {list}"
+
+msgid "edited"
+msgstr "düzenlendi"
+
+msgid "has buttons"
+msgstr "düğmeli"
+
+msgid "pinned"
+msgstr "sabitlenmiş"
+
+msgid "closed"
+msgstr "kapalı"
+
+msgid "muted"
+msgstr "sessizde"
+
+msgid "your vote"
+msgstr "sizin oyunuz"
+
+msgid "correct answer"
+msgstr "doğru yanıt"
+
+msgid "Quiz"
+msgstr "Test"
+
+msgid "Closed"
+msgstr "Kapatıldı"
+
+msgid "this device"
+msgstr "bu cihaz"
+
+msgid "New message from {sender}: {message}"
+msgstr "{sender} kişisinden yeni mesaj: {message}"
+
+msgid "{names} are typing…"
+msgstr "{names} yazıyor…"
+
+msgid "yesterday {time}"
+msgstr "dün {time}"
+
+msgid "{name} joined"
+msgstr "{name} katıldı"
+
+msgid "{name} joined with an invite link"
+msgstr "{name} davet bağlantısıyla katıldı"
+
+msgid "{actor} added {names}"
+msgstr "{actor} tarafından eklendi: {names}"
+
+msgid "{name} left"
+msgstr "{name} ayrıldı"
+
+msgid "{actor} removed {name}"
+msgstr "{actor}, {name} kişisini çıkardı"
+
+msgid "{actor} created the group \"{title}\""
+msgstr "{actor}, \"{title}\" grubunu oluşturdu"
+
+msgid "{actor} changed the name to \"{title}\""
+msgstr "{actor}, adı \"{title}\" olarak değiştirdi"
+
+msgid "{actor} changed the photo"
+msgstr "{actor} fotoğrafı değiştirdi"
+
+msgid "{actor} pinned a message"
+msgstr "{actor} bir mesaj sabitledi"
+
+msgid "Call, {duration}"
+msgstr "Arama, {duration}"
+
+msgid "{actor} took a screenshot"
+msgstr "{actor} ekran görüntüsü aldı"
+
+msgid "Audio: {name}"
+msgstr "Ses dosyası: {name}"
+
+msgid "File: {name}"
+msgstr "Dosya: {name}"
+
+msgid "Poll: {question}"
+msgstr "Anket: {question}"
+
+msgid "Contact: {name}"
+msgstr "Kişi: {name}"
+
+msgid "forwarded"
+msgstr "iletildi"
+
+msgid "Several answers can be chosen"
+msgstr "Birden fazla yanıt seçilebilir"
+
+msgid "{count} votes in all"
+msgstr "Toplam {count} oy"
+
+msgid "marked unread"
+msgstr "okunmadı işaretli"
+
+msgid "New message from {sender}"
+msgstr "{sender} kişisinden yeni mesaj"
+
+msgid "New message in {chat} from {sender}: {message}"
+msgstr "{chat} içinde {sender} kişisinden yeni mesaj: {message}"
+
+msgid "last seen {time}"
+msgstr "son görülme {time}"
+
+msgid "{name} is typing…"
+msgstr "{name} yazıyor…"
+
+msgid "Telegram asks you to wait {seconds} seconds before trying again."
+msgstr "Telegram tekrar denemeden önce {seconds} saniye beklemenizi istiyor."
+
+msgid "Video, {duration}"
+msgstr "Video, {duration}"
+
+msgid "Video message, {duration}"
+msgstr "Görüntülü mesaj, {duration}"
+
+msgid "Voice message, {duration}"
+msgstr "Sesli mesaj, {duration}"
+
+msgid "quoting {sender}: \"{text}\""
+msgstr "{sender} alıntılanıyor: \"{text}\""
+
+msgid "forwarded from {name}"
+msgstr "{name} tarafından iletildi"
+
+msgid "{count} comments"
+msgstr "{count} yorum"
+
+msgid "{count} views"
+msgstr "{count} görüntülenme"
+
+msgid "{count} unread"
+msgstr "{count} okunmamış"
+
+msgid "{count} mentions"
+msgstr "{count} bahsetme"
+
+msgid "{count} votes, {percent}%"
+msgstr "{count} oy, %{percent}"
+
+msgid "New message in {chat} from {sender}"
+msgstr "{chat} içinde {sender} kişisinden yeni mesaj"
+
+msgid "{count} members"
+msgstr "{count} üye"
+
+msgid "Sticker {emoji}"
+msgstr "{emoji} çıkartması"
+
+msgid "active {time}"
+msgstr "etkin {time}"
+
+msgid "&Yes"
+msgstr "&Evet"
+
+msgid "&No"
+msgstr "&Hayır"
+
+msgid "From any program"
+msgstr "Herhangi bir programdan"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Chat list"
+msgstr "Sohbet listesi"
+
+msgid "Chat"
+msgstr "Sohbet"
+
+msgid "Typing a message"
+msgstr "Mesaj yazarken"
+
+msgid "Messages"
+msgstr "Mesajlar"
+
+msgid "Open Telegram"
+msgstr "Telegram penceresini aç"
+
+msgid "New chat: find a person, group, channel or bot"
+msgstr "Yeni sohbet: kişi, grup, kanal veya bot bul"
+
+msgid "Next section; in a chat, next chat"
+msgstr "Sonraki bölüm; açık sohbette sonraki sohbet"
+
+msgid "Previous section; in a chat, previous chat"
+msgstr "Önceki bölüm; açık sohbette önceki sohbet"
+
+msgid "Close chat, or close the window; Telegram stays connected"
+msgstr "Sohbeti veya pencereyi kapat; Telegram bağlı kalır"
+
+msgid "Close the open chat; the chat list stays"
+msgstr "Açık sohbeti kapat; sohbet listesi açık kalır"
+
+msgid "Search chats"
+msgstr "Sohbet ara"
+
+msgid "Alt+Shift+1 to Alt+Shift+6"
+msgstr "Alt+Shift+1 ile Alt+Shift+6 arası"
+
+msgid "All, Unread, Personal, Groups, Channels, Bots"
+msgstr "Tümü, Okunmamış, Kişisel, Gruplar, Kanallar, Botlar"
+
+msgid "Next unread chat"
+msgstr "Sonraki okunmamış sohbet"
+
+msgid "Open chat"
+msgstr "Sohbeti aç"
+
+msgid "Applications"
+msgstr "Uygulama tuşu"
+
+msgid "Archive, mute, pin, mark as unread, delete"
+msgstr "Arşivle, sessize al, sabitle, okunmadı işaretle, sil"
+
+msgid "Delete chat or leave the group"
+msgstr "Sohbeti sil veya gruptan ayrıl"
+
+msgid "First unread message"
+msgstr "İlk okunmamış mesaj"
+
+msgid "Type a message"
+msgstr "Mesaj yaz"
+
+msgid "Online or last seen"
+msgstr "Çevrimiçi veya son görülme durumu"
+
+msgid "Send"
+msgstr "Gönder"
+
+msgid "New line"
+msgstr "Yeni satır"
+
+msgid "Up Arrow, in the empty box"
+msgstr "Boş mesaj kutusunda Yukarı Ok"
+
+msgid "Edit last message"
+msgstr "Son mesajı düzenle"
+
+msgid "Cancel reply or edit"
+msgstr "Yanıtlamayı veya düzenlemeyi iptal et"
+
+msgid "Reply"
+msgstr "Yanıtla"
+
+msgid "Forward"
+msgstr "İlet"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Download to the Downloads folder"
+msgstr "İndirilenler klasörüne indir"
+
+msgid "Open link"
+msgstr "Bağlantıyı aç"
+
+msgid "Edit, reply, forward and more"
+msgstr "Düzenle, yanıtla, ilet ve diğer seçenekler"
+
+msgid "Up Arrow, on the first message"
+msgstr "İlk mesajdayken Yukarı Ok"
+
+msgid "Load older messages"
+msgstr "Daha eski mesajları yükle"
+
+msgid "&Auto-delete messages in new chats:"
+msgstr "Yeni sohbetlerde mesajları &otomatik sil:"
+
+msgid "&Delete my account if I am away for:"
+msgstr "Şu süre boyunca aktif olmazsam &hesabımı sil:"
+
+msgid "&Hide when I read messages (then you don't see others' read time either)"
+msgstr "Mesajları okuduğum zamanı gi&zle (böylece siz de başkalarının okuma zamanını göremezsiniz)"
+
+msgid "&Keep chats in the archive when new messages come"
+msgstr "Yeni mesaj geldiğinde sohbetleri arşivde &tut"
+
+msgid "&Log out devices not used for:"
+msgstr "Şu süre boyunca kullanılmayan &cihazlardan çıkış yap:"
+
+msgid "&Microphone for voice messages:"
+msgstr "Sesli mesajlar için &mikrofon:"
+
+msgid "1 month"
+msgstr "1 ay"
+
+msgid "1 week"
+msgstr "1 hafta"
+
+msgid "1 year"
+msgstr "1 yıl"
+
+msgid "18 months"
+msgstr "18 ay"
+
+msgid "2 years"
+msgstr "2 yıl"
+
+msgid "3 months"
+msgstr "3 ay"
+
+msgid "6 months"
+msgstr "6 ay"
+
+msgid "A&rchive and mute new chats from people not in your contacts"
+msgstr "Kişilerinizde olmayanlardan gelen yeni sohbetleri a&rşivle ve sessize al"
+
+msgid "Account settings"
+msgstr "Hesap ayarları"
+
+msgid "Account: notifications, auto-delete, archive, read time and more"
+msgstr "Hesap: bildirimler, otomatik silme, arşiv, okunma zamanı ve fazlası"
+
+msgid "After 1 day"
+msgstr "1 gün sonra"
+
+msgid "After 1 month"
+msgstr "1 ay sonra"
+
+msgid "After 1 week"
+msgstr "1 hafta sonra"
+
+msgid "Back or on 5 seconds in the voice message playing"
+msgstr "Oynatılan sesli mesajda 5 saniye geri veya ileri sar"
+
+msgid "Clear (64 kbps)"
+msgstr "Net (64 kbps)"
+
+msgid "Ctrl+D or Escape"
+msgstr "Ctrl+D veya Escape"
+
+msgid "Date of birth"
+msgstr "Doğum tarihi"
+
+msgid "Delete voice message"
+msgstr "Sesli mesajı sil"
+
+msgid "Left Arrow, Right Arrow"
+msgstr "Sol Ok, Sağ Ok"
+
+msgid "Notifications are your Telegram account's, for your phone and Telegram's own apps. What NVDA reads out is in the add-on's settings."
+msgstr "Bu bildirim ayarları telefonunuz ve Telegram'ın kendi uygulamaları içindir. NVDA'nın neleri seslendireceği eklenti ayarlarındadır."
+
+msgid "Notify for &groups"
+msgstr "&Gruplar için bildirim gönder"
+
+msgid "Notify for &personal chats"
+msgstr "Kişisel soh&betler için bildirim gönder"
+
+msgid "Notify for c&hannels"
+msgstr "Ka&nallar için bildirim gönder"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Pause or resume recording"
+msgstr "Kaydı duraklat veya sürdür"
+
+msgid "Paused"
+msgstr "Duraklatıldı"
+
+msgid "Paused, {position}"
+msgstr "Duraklatıldı, {position}"
+
+msgid "Play or pause a voice message; open a photo, video or file"
+msgstr "Sesli mesajı oynat veya duraklat; fotoğraf, video veya dosyayı aç"
+
+msgid "Record voice messages in s&tereo (for stereo microphones)"
+msgstr "Sesli mesajları s&tereo kaydet (stereo mikrofonlar için)"
+
+msgid "Record; while recording, stop and listen"
+msgstr "Kaydet; kayıt sırasındayken durdur ve dinle"
+
+msgid "Recording"
+msgstr "Kaydediliyor"
+
+msgid "Recording paused, {duration}"
+msgstr "Kayıt duraklatıldı, {duration}"
+
+msgid "Recording. Ctrl+R stops and plays it back, Ctrl+Shift+R sends."
+msgstr "Kaydediliyor. Ctrl+R durdurup dinletir, Ctrl+Shift+R gönderir."
+
+msgid "Send voice message"
+msgstr "Sesli mesajı gönder"
+
+msgid "Sending voice message…"
+msgstr "Sesli mesaj gönderiliyor…"
+
+msgid "Settings saved"
+msgstr "Ayarlar kaydedildi"
+
+msgid "Show &sensitive content"
+msgstr "&Duyarlı içerikleri göster"
+
+msgid "Show message text for channels"
+msgstr "Kanallarda mesaj metnini göster"
+
+msgid "Show message text for groups"
+msgstr "Gruplarda mesaj metnini göster"
+
+msgid "Show message text for personal chats"
+msgstr "Kişisel sohbetlerde mesaj metnini göster"
+
+msgid "Standard, as Telegram's apps (32 kbps)"
+msgstr "Standart, Telegram uygulamaları gibi (32 kbps)"
+
+msgid "Studio, for music (192 kbps)"
+msgstr "Stüdyo, müzik için (192 kbps)"
+
+msgid "The microphone could not be opened. Check the microphone in the add-on's settings."
+msgstr "Mikrofon açılamadı. Eklenti ayarlarından mikrofonu kontrol edin."
+
+msgid "The recording is stopped. Ctrl+Shift+R sends it, Ctrl+D throws it away."
+msgstr "Kayıt durduruldu. Ctrl+Shift+R gönderir, Ctrl+D siler."
+
+msgid "The voice message was kept. Ctrl+Shift+R tries again."
+msgstr "Sesli mesaj saklandı. Ctrl+Shift+R tekrar göndermeyi dener."
+
+msgid "This voice message could not be played. Alt+D saves it."
+msgstr "Bu sesli mesaj oynatılamadı. Alt+D ile kaydedebilirsiniz."
+
+msgid "Too short to send. Hold on a little longer."
+msgstr "Göndermek için çok kısa. Biraz daha uzun kaydedin."
+
+msgid "Very clear (128 kbps)"
+msgstr "Çok net (128 kbps)"
+
+msgid "Voice message &quality:"
+msgstr "Sesli mesaj &kalitesi:"
+
+msgid "Voice message deleted"
+msgstr "Sesli mesaj silindi"
+
+msgid "Voice messages"
+msgstr "Sesli mesajlar"
+
+msgid "Voice messages need the add-on's Opus library, which is missing. Reinstall the add-on."
+msgstr "Sesli mesajlar için eklentinin Opus kitaplığı gerekir ancak eksik. Eklentiyi yeniden kurun."
+
+msgid "Windows default"
+msgstr "Windows varsayılanı"
+
+msgid "Left and Right Arrow to choose, Enter to add"
+msgstr "Seçmek için Sol ve Sağ Ok, eklemek için Enter"
+
+msgid "Suggestions closed"
+msgstr "Öneriler kapatıldı"
+
+msgid "Up and Down Arrow to choose, Enter to add"
+msgstr "Seçmek için Yukarı ve Aşağı Ok, eklemek için Enter"
+
+msgid "{count} commands"
+msgstr "{count} komut"
+
+msgid "{count} emoji"
+msgstr "{count} emoji"
+
+msgid "{count} people"
+msgstr "{count} kişi"
+
+msgid "{item}, {position} of {count}"
+msgstr "{item}, {position} / {count}"
+
+msgid "/ at the start"
+msgstr "Başta / işareti"
+
+msgid "A bot's commands, Up and Down Arrow to choose"
+msgstr "Bot komutları; seçmek için Yukarı ve Aşağı Ok"
+
+msgid "@ in a group"
+msgstr "Grupta @ işareti"
+
+msgid "Mention someone, Up and Down Arrow to choose"
+msgstr "Birinden bahset; seçmek için Yukarı ve Aşağı Ok"
+
+msgid ":name, such as :smile"
+msgstr ":ad, örneğin :smile"
+
+msgid "Emoji, Left and Right Arrow to choose"
+msgstr "Emoji; seçmek için Sol ve Sağ Ok"
+
+msgid "&Go to message"
+msgstr "&Mesaja git"
+
+msgid "&Messages found, newest first:"
+msgstr "&Bulunan mesajlar, en yeniler başta:"
+
+msgid "Alt+Shift+7 to Alt+Shift+9"
+msgstr "Alt+Shift+7 ile Alt+Shift+9 arası"
+
+msgid "Bold, italic, strikethrough"
+msgstr "Kalın, eğik, üstü çizili"
+
+msgid "Ctrl+B, Ctrl+I, Ctrl+Shift+X"
+msgstr "Ctrl+B, Ctrl+I, Ctrl+Shift+X"
+
+msgid "Ctrl+Shift+M, Ctrl+Shift+P"
+msgstr "Ctrl+Shift+M, Ctrl+Shift+P"
+
+msgid "Find messages containing:"
+msgstr "Şu sözcükleri içeren mesajları bul:"
+
+msgid "Folder: {name}"
+msgstr "Klasör: {name}"
+
+msgid "Monospace, spoiler"
+msgstr "Eş aralıklı, gizli metin (spoiler)"
+
+msgid "No such folder"
+msgstr "Böyle bir klasör yok"
+
+msgid "Search in chat"
+msgstr "Sohbette ara"
+
+msgid "Search messages in this chat"
+msgstr "Bu sohbetteki mesajlarda ara"
+
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+msgid "Your first three Telegram folders; the rest are in Filter"
+msgstr "İlk üç Telegram klasörünüz; diğerleri Filtre menüsündedir"
+
+msgid "bold"
+msgstr "kalın"
+
+msgid "italic"
+msgstr "eğik"
+
+msgid "monospace"
+msgstr "eş aralıklı"
+
+msgid "spoiler"
+msgstr "gizli metin (spoiler)"
+
+msgid "strikethrough"
+msgstr "üstü çizili"
+
+msgid "{count} found"
+msgstr "{count} sonuç bulundu"
+
+msgid "{format} off"
+msgstr "{format} kapalı"
+
+msgid "&Open the folder for your own sounds"
+msgstr "Kendi sesleriniz için klasörü &aç"
+
+msgid "&Sounds and volumes…"
+msgstr "&Sesler ve ses düzeyleri…"
+
+msgid "&Translate messages into (Ctrl+T):"
+msgstr "Mesajları şu &dile çevir (Ctrl+T):"
+
+msgid "Already in {language}"
+msgstr "Zaten {language} dilinde"
+
+msgid "Bell"
+msgstr "Zil"
+
+msgid "Choose a WAV file for groups…"
+msgstr "Gruplar için WAV dosyası seçin…"
+
+msgid "Choose a WAV file for personal chats…"
+msgstr "Kişisel sohbetler için WAV dosyası seçin…"
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "Could not translate. Check the internet connection and try again"
+msgstr "Çevrilemedi. İnternet bağlantısını kontrol edip tekrar deneyin"
+
+msgid "Enter sends it, Ctrl+T gives back your own words"
+msgstr "Enter gönderir, Ctrl+T kendi yazdığınız metni geri getirir"
+
+msgid "Flute"
+msgstr "Flüt"
+
+msgid "From {language}: {text}"
+msgstr "{language} dilinden: {text}"
+
+msgid "In {language}: {text}"
+msgstr "{language} dilinde: {text}"
+
+msgid "Kalimba"
+msgstr "Kalimba"
+
+msgid "NVDA's language"
+msgstr "NVDA'nın dili"
+
+msgid "No sound chosen"
+msgstr "Ses seçilmedi"
+
+msgid "Play"
+msgstr "Dinle"
+
+msgid "Play the add-on's so&unds"
+msgstr "Eklenti &seslerini çal"
+
+msgid "Reading out and hints"
+msgstr "Seslendirme ve ipuçları"
+
+msgid "Sound for new messages in pe&rsonal chats:"
+msgstr "&Kişisel sohbetlerdeki yeni mesaj sesi:"
+
+msgid "Sounds and volumes"
+msgstr "Sesler ve ses düzeyleri"
+
+msgid "This message has no text"
+msgstr "Bu mesajda metin yok"
+
+msgid "Translate what I write into (Ctrl+T in the message box):"
+msgstr "Yazdıklarımı şu dile çevir (mesaj kutusunda Ctrl+T):"
+
+msgid "Translating"
+msgstr "Çevriliyor"
+
+msgid "Translation of a message from {sender}"
+msgstr "{sender} kişisinden gelen mesajın çevirisi"
+
+msgid "Write the message first, then Ctrl+T translates it"
+msgstr "Önce mesajı yazın, ardından Ctrl+T ile çevirin"
+
+msgid "Your file: {name}"
+msgstr "Dosyanız: {name}"
+
+msgid "Your own words back: {text}"
+msgstr "Kendi yazdığınız metin geri yüklendi: {text}"
+
+msgid "&Connection and API ID…"
+msgstr "&Bağlantı ve API ID…"
+
+msgid "&Play the next voice message when one ends, as WhatsApp does"
+msgstr "WhatsApp'ta olduğu gibi bir sesli mesaj bittiğinde &sonrakini oynat"
+
+msgid "&Translation…"
+msgstr "Çe&viri…"
+
+msgid "Choose a sound"
+msgstr "Ses seçin"
+
+msgid "Connection and API ID"
+msgstr "Bağlantı ve API ID"
+
+msgid "Micro&phone, speaker and voice messages…"
+msgstr "&Mikrofon, hoparlör ve sesli mesajlar…"
+
+msgid "Microphone, speaker and voice messages"
+msgstr "Mikrofon, hoparlör ve sesli mesajlar"
+
+msgid "Put WAV files here named as the add-on's sounds below, such as sent.wav. They play instead of the add-on's own."
+msgstr "Aşağıdaki eklenti sesleriyle aynı adı taşıyan (örneğin sent.wav gibi) WAV dosyalarını buraya koyun. Eklentinin kendi sesleri yerine bunlar çalınır."
+
+msgid "Reading out and &hints…"
+msgstr "Seslendirme ve ip&uçları…"
+
+msgid "Sound for new messages in &groups and channels:"
+msgstr "&Grup ve kanallardaki yeni mesaj sesi:"
+
+msgid "Sp&eaker for voice messages:"
+msgstr "Sesli mesajlar için &hoparlör:"
+
+msgid "Text goes to Google Translate only when you press Ctrl+T."
+msgstr "Metin yalnızca Ctrl+T tuşlarına bastığınızda Google Çeviri'ye gönderilir."
+
+msgid "Translate a message into your language; twice, show it. In the box, your text"
+msgstr "Mesajı dilinize çevirir; iki kez basılırsa pencerede gösterir. Mesaj kutusunda kendi yazdığınızı çevirir"
+
+msgid "Translation"
+msgstr "Çeviri"
+
+msgid "Use &hints, such as which keys send or throw away a voice message"
+msgstr "Sesli mesajı hangi tuşların gönderdiği veya sildiği gibi ip&uçlarını kullan"
+
+msgid "Volume of new message sounds, in percent:"
+msgstr "Yeni mesaj seslerinin düzeyi (yüzde):"
+
+msgid "Volume of other sounds (sent, recording, chat open), in percent:"
+msgstr "Diğer seslerin düzeyi (gönderildi, kayıt, sohbet açılışı - yüzde):"
+
+msgid "Volume of voice messages, in percent:"
+msgstr "Sesli mesajların ses düzeyi (yüzde):"
+
+msgid "WAV sound files"
+msgstr "WAV ses dosyaları"
+
+msgid "&Add"
+msgstr "&Ekle"
+
+msgid "&Contact…"
+msgstr "&Kişi…"
+
+msgid "&Copy"
+msgstr "&Kopyala"
+
+msgid "&Description:"
+msgstr "Açık&lama:"
+
+msgid "&Poll…"
+msgstr "&Anket…"
+
+msgid "&Post"
+msgstr "&Paylaş"
+
+msgid "&Question:"
+msgstr "&Soru:"
+
+msgid "&Sticker…"
+msgstr "Çıkart&ma…"
+
+msgid "No pinned messages"
+msgstr "Sabitlenmiş mesaj yok"
+
+msgid "No unread mentions"
+msgstr "Okunmamış bahsetme yok"
+
+msgid "Nobody yet"
+msgstr "Henüz kimse okumadı"
+
+msgid "Opening…"
+msgstr "Açılıyor…"
+
+msgid "Photos"
+msgstr "Fotoğraflar"
+
+msgid "Pinned messages"
+msgstr "Sabitlenmiş mesajlar"
+
+msgid "Posting…"
+msgstr "Paylaşılıyor…"
+
+msgid "Reactions"
+msgstr "Tepkiler"
+
+msgid "Read by"
+msgstr "Okuyanlar"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Sent"
+msgstr "Gönderildi"
+
+msgid "This message has no photo"
+msgstr "Bu mesajda fotoğraf yok"
+
+msgid "admin"
+msgstr "yönetici"
+
+msgid "&Answers, one on each line (2 to 10):"
+msgstr "&Yanıtlar, her satıra bir tane (2 ile 10 arası):"
+
+msgid "&Caption (optional):"
+msgstr "&Açıklama (isteğe bağlı):"
+
+msgid "&Contacts:"
+msgstr "&Kişiler:"
+
+msgid "&Day:"
+msgstr "&Gün:"
+
+msgid "&Delete"
+msgstr "&Sil"
+
+msgid "&Delete contact"
+msgstr "Kişiyi &sil"
+
+msgid "&Description (optional):"
+msgstr "Açık&lama (isteğe bağlı):"
+
+msgid "&Files: photos, videos, documents…"
+msgstr "&Dosyalar: fotoğraf, video, belge…"
+
+msgid "&GIFs:"
+msgstr "G&IF'ler:"
+
+msgid "&GIF…"
+msgstr "&GIF…"
+
+msgid "&Last name (optional):"
+msgstr "&Soyad (isteğe bağlı):"
+
+msgid "&Link:"
+msgstr "&Bağlantı:"
+
+msgid "&Make a:"
+msgstr "&Oluşturulacak tür:"
+
+msgid "&Make it"
+msgstr "&Oluştur"
+
+msgid "&Message"
+msgstr "&Mesaj yaz"
+
+msgid "&More than one answer can be chosen"
+msgstr "&Birden fazla yanıt seçilebilir"
+
+msgid "&Name:"
+msgstr "&Ad:"
+
+msgid "&New link"
+msgstr "&Yeni bağlantı"
+
+msgid "&Next: add people"
+msgstr "İle&ri: kişi ekle"
+
+msgid "&People (Space checks):"
+msgstr "&Kişiler (Aralık çubuğu işaretler):"
+
+msgid "&People, owner and admins first:"
+msgstr "&Kişiler, kurucu ve yöneticiler başta:"
+
+msgid "&Phone number, with the country code, such as +62 812 3456 7890:"
+msgstr "Ülke koduyla &telefon numarası, örneğin +90 555 123 4567:"
+
+msgid "&Pinned messages, newest first:"
+msgstr "&Sabitlenmiş mesajlar, en yeniler başta:"
+
+msgid "&Post a photo story…"
+msgstr "&Fotoğraf hikâyesi paylaş…"
+
+msgid "&Quiz: one answer is right"
+msgstr "&Test modu: tek bir doğru yanıt vardır"
+
+msgid "&Read by:"
+msgstr "&Okuyanlar:"
+
+msgid "&Refresh"
+msgstr "&Yenile"
+
+msgid "&Remove"
+msgstr "Çıka&r"
+
+msgid "&Schedule"
+msgstr "&Zamanla"
+
+msgid "&Search:"
+msgstr "&Ara:"
+
+msgid "&Send poll"
+msgstr "Anketi &gönder"
+
+msgid "&Stickers, favourites first:"
+msgstr "&Çıkartmalar, favoriler başta:"
+
+msgid "&Stories, new first:"
+msgstr "&Hikâyeler, yeniler başta:"
+
+msgid "&Stories, oldest first:"
+msgstr "&Hikâyeler, en eskiler başta:"
+
+msgid "&Time (hours:minutes, such as 21:30):"
+msgstr "&Saat (saat:dakika, örneğin 21:30):"
+
+msgid "&Waiting to be sent:"
+msgstr "&Gönderilmeyi bekleyenler:"
+
+msgid "&Who sees it:"
+msgstr "&Kimler görebilir:"
+
+msgid "A&nonymous: nobody sees who voted for what"
+msgstr "A&nonim: kimse kimin neye oy verdiğini görmez"
+
+msgid "Add a contact"
+msgstr "Kişi ekle"
+
+msgid "Add people"
+msgstr "Kişi ekle"
+
+msgid "Add people to {name}"
+msgstr "{name} içine kişi ekle"
+
+msgid "Attach: files, contact, poll, sticker, GIF"
+msgstr "Ekle: dosya, kişi, anket, çıkartma, GIF"
+
+msgid "Channel: only you and admins post"
+msgstr "Kanal: yalnızca siz ve yöneticiler gönderi paylaşabilir"
+
+msgid "Chats, Stories, Archived, Settings"
+msgstr "Sohbetler, Hikâyeler, Arşivlenenler, Ayarlar"
+
+msgid "Choose a photo for your story"
+msgstr "Hikâyeniz için bir fotoğraf seçin"
+
+msgid "Close friends"
+msgstr "Yakın arkadaşlar"
+
+msgid "Contacts"
+msgstr "Kişiler"
+
+msgid "Ctrl+1 to Ctrl+4"
+msgstr "Ctrl+1 ile Ctrl+4 arası"
+
+msgid "Delete contact"
+msgstr "Kişiyi sil"
+
+msgid "Delete {name} from your contacts?"
+msgstr "{name} kişilerinizden silinsin mi?"
+
+msgid "Go to the message it answers"
+msgstr "Yanıtladığı mesaja git"
+
+msgid "Go to the message it answers (Alt+Q)"
+msgstr "Yanıtladığı mesaja git (Alt+Q)"
+
+msgid "Group: everyone in it can write"
+msgstr "Grup: içindeki herkes yazabilir"
+
+msgid "Invite link"
+msgstr "Davet bağlantısı"
+
+msgid "Make a new link? The old one will stop working."
+msgstr "Yeni bağlantı oluşturulsun mu? Eski bağlantı geçersiz kalacaktır."
+
+msgid "Make or stop being &admin"
+msgstr "&Yönetici yap veya yöneticilikten çıkar"
+
+msgid "Making…"
+msgstr "Oluşturuluyor…"
+
+msgid "Name and description"
+msgstr "Ad ve açıklama"
+
+msgid "New group or channel"
+msgstr "Yeni grup veya kanal"
+
+msgid "New invite link"
+msgstr "Yeni davet bağlantısı"
+
+msgid "New poll"
+msgstr "Yeni anket"
+
+msgid "Next new reaction to your messages"
+msgstr "Mesajlarınıza gelen sonraki yeni tepki"
+
+msgid "Next unread mention"
+msgstr "Sonraki okunmamış bahsetme"
+
+msgid "No contacts"
+msgstr "Kişi yok"
+
+msgid "No new reactions"
+msgstr "Yeni tepki yok"
+
+msgid "No reactions"
+msgstr "Tepki yok"
+
+msgid "No saved GIFs. Save GIFs in Telegram's app to send them here."
+msgstr "Kayıtlı GIF yok. Buradan gönderebilmek için Telegram uygulamasında GIF kaydedin."
+
+msgid "No scheduled messages"
+msgstr "Zamanlanmış mesaj yok"
+
+msgid "No stickers yet. Send or favourite stickers in Telegram's app to have them here."
+msgstr "Henüz çıkartma yok. Burada görünmeleri için Telegram uygulamasında çıkartma gönderin veya favorilere ekleyin."
+
+msgid "No stories now"
+msgstr "Şu an hikâye yok"
+
+msgid "No text found in the photo"
+msgstr "Fotoğrafta metin bulunamadı"
+
+msgid "Number of the &right answer (for a quiz):"
+msgstr "&Doğru yanıtın sıra numarası (test modu için):"
+
+msgid "Only admins can do this."
+msgstr "Bunu yalnızca yöneticiler yapabilir."
+
+msgid "People"
+msgstr "Kişiler"
+
+msgid "Read the text in a photo"
+msgstr "Fotoğraftaki metni oku"
+
+msgid "Read the text in the photo (Alt+P)"
+msgstr "Fotoğraftaki metni oku (Alt+P)"
+
+msgid "Reading the photo…"
+msgstr "Fotoğraf okunuyor…"
+
+msgid "Remove"
+msgstr "Çıkar"
+
+msgid "Remove {name} from {chat}?"
+msgstr "{name}, {chat} içinden çıkarılsın mı?"
+
+msgid "Schedule message"
+msgstr "Mesajı zamanla"
+
+msgid "Schedule the message"
+msgstr "Mesajı zamanla"
+
+msgid "Scheduled for {time}"
+msgstr "{time} zamanına ayarlandı"
+
+msgid "Scheduled messages"
+msgstr "Zamanlanmış mesajlar"
+
+msgid "Send &now"
+msgstr "Şi&mdi gönder"
+
+msgid "Send a GIF"
+msgstr "GIF gönder"
+
+msgid "Send a contact"
+msgstr "Kişi gönder"
+
+msgid "Send a sticker"
+msgstr "Çıkartma gönder"
+
+msgid "Send silently"
+msgstr "Sessiz gönder"
+
+msgid "Sent silently"
+msgstr "Sessiz gönderildi"
+
+msgid "Stories"
+msgstr "Hikâyeler"
+
+msgid "Stories of {name}"
+msgstr "{name} hikâyeleri"
+
+msgid "Story"
+msgstr "Hikâye"
+
+msgid "Story posted for 24 hours"
+msgstr "Hikâye 24 saatliğine paylaşıldı"
+
+msgid "Text in the photo"
+msgstr "Fotoğraftaki metin"
+
+msgid "That time has passed. Choose a later one."
+msgstr "Bu saat geçti. Daha ileri bir saat seçin."
+
+msgid "The photo could not be read."
+msgstr "Fotoğraf okunamadı."
+
+msgid "The right answer's number is more than the answers."
+msgstr "Doğru yanıt sıra numarası toplam yanıt sayısından büyük."
+
+msgid "This message is not a reply"
+msgstr "Bu mesaj bir yanıt değil"
+
+msgid "This number is not on Telegram."
+msgstr "Bu numara Telegram'da kayıtlı değil."
+
+msgid "This person's privacy settings do not allow it."
+msgstr "Bu kişinin gizlilik ayarları buna izin vermiyor."
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "Tomorrow"
+msgstr "Yarın"
+
+msgid "Type the time as hours and minutes, such as 21:30."
+msgstr "Saati 21:30 gibi saat:dakika biçiminde yazın."
+
+msgid "Who reacted"
+msgstr "Tepki verenler"
+
+msgid "Windows' text recognition is not available. Check NVDA's Windows OCR settings."
+msgstr "Windows metin tanıma kullanılamıyor. NVDA'nın Windows OCR ayarlarını kontrol edin."
+
+msgid "Write 2 to 10 answers, one on each line."
+msgstr "Her satıra bir tane gelecek şekilde 2 ile 10 arasında yanıt yazın."
+
+msgid "Write the question first."
+msgstr "Önce soruyu yazın."
+
+msgid "Your story"
+msgstr "Hikâyeniz"
+
+msgid "new"
+msgstr "yeni"
+
+msgid "owner"
+msgstr "kurucu"
+
+msgid "{count} added"
+msgstr "{count} kişi eklendi"
+
+msgid "{count} contacts"
+msgstr "{count} kişi"
+
+msgid "{count} more"
+msgstr "{count} tane daha"
+
+msgid "{count} people in {chat}"
+msgstr "{chat} içinde {count} kişi"
+
+msgid "{count} pinned messages"
+msgstr "{count} sabitlenmiş mesaj"
+
+msgid "{name} is no longer an admin"
+msgstr "{name} artık yönetici değil"
+
+msgid "{name} is now an admin"
+msgstr "{name} artık yönetici"
+
+msgid "{name} made"
+msgstr "{name} oluşturuldu"
+
+msgid "{name} removed"
+msgstr "{name} çıkarıldı"
+
+msgid "{name} saved"
+msgstr "{name} kaydedildi"
+
+msgid "{name}, {count} stories"
+msgstr "{name}, {count} hikâye"
+
+msgid "{name}, {new} new of {count}"
+msgstr "{name}, toplam {count} hikâyeden {new} tanesi yeni"
+
+msgid "{name}, {time}"
+msgstr "{name}, {time}"
+
+msgid "{number}: {label}"
+msgstr "{number}: {label}"
+
+msgid "{time}: {message}"
+msgstr "{time}: {message}"
+
+msgid "&Name, @username, phone number with country code, or t.me link (empty: your contacts):"
+msgstr "&Ad, @kullanıcıadı, ülke kodlu telefon numarası veya t.me bağlantısı (boş bırakılırsa: kişileriniz):"
+
+msgid "Loading contacts…"
+msgstr "Kişiler yükleniyor…"
+
+msgid "Searching Telegram…"
+msgstr "Telegram'da aranıyor…"
+
+msgid "Nobody on Telegram has the username @{name}."
+msgstr "Telegram'da @{name} kullanıcı adına sahip kimse yok."
+
+msgid "This person charges {stars} Telegram Stars for each message. Telegram Access does not pay for messages; write to them from Telegram's app if you want to pay."
+msgstr "Bu kişi her mesaj için {stars} Telegram Yıldızı talep ediyor. Telegram Access ücretli mesaj göndermez; ödeme yaparak yazmak istiyorsanız Telegram'ın kendi uygulamasını kullanın."
+
+msgid "This person charges Telegram Stars for messages. Write to them from Telegram's app to pay."
+msgstr "Bu kişi mesajlar için Telegram Yıldızı talep ediyor. Ödeme yaparak yazmak için Telegram'ın kendi uygulamasını kullanın."
+
+msgid "&Call back"
+msgstr "&Geri ara"
+
+msgid "&Microphone:"
+msgstr "&Mikrofon:"
+
+msgid "&Speaker:"
+msgstr "&Hoparlör:"
+
+msgid "Call ended"
+msgstr "Arama sona erdi"
+
+msgid "Call ended, {duration}"
+msgstr "Arama sona erdi, {duration}"
+
+msgid "Call:"
+msgstr "Arama:"
+
+msgid "Calling {name}…"
+msgstr "{name} aranıyor…"
+
+msgid "Choose a WAV file for the ringtone…"
+msgstr "Zil sesi için WAV dosyası seçin…"
+
+msgid "Connected"
+msgstr "Bağlandı"
+
+msgid "Declined"
+msgstr "Reddedildi"
+
+msgid "Microphone and &speaker…"
+msgstr "Mikrofon ve &hoparlör…"
+
+msgid "Microphone and speaker"
+msgstr "Mikrofon ve hoparlör"
+
+msgid "Microphone off"
+msgstr "Mikrofon kapalı"
+
+msgid "Microphone on"
+msgstr "Mikrofon açık"
+
+msgid "No answer"
+msgstr "Yanıt yok"
+
+msgid "Not in a call"
+msgstr "Aktif bir arama yok"
+
+msgid "Voice call (Ctrl+Shift+C)"
+msgstr "Sesli arama (Ctrl+Shift+C)"
+
+msgid "ended"
+msgstr "sona erdi"
+
+msgid "ringing"
+msgstr "çalıyor"
+
+msgid "&Calls, newest first:"
+msgstr "&Aramalar, en yeniler başta:"
+
+msgid "&Mute (Ctrl+M)"
+msgstr "&Sesi kapat (Ctrl+M)"
+
+msgid "&Ringtone for calls:"
+msgstr "Aramalar için &zil sesi:"
+
+msgid "Answered on another device"
+msgstr "Başka bir cihazda yanıtlandı"
+
+msgid "Answers a Telegram call, or shows the window of the call in progress"
+msgstr "Gelen Telegram aramasını yanıtlar veya devam eden aramanın penceresini gösterir"
+
+msgid "Call cut off, {duration}. Check the internet connection."
+msgstr "Arama kesildi, {duration}. İnternet bağlantısını kontrol edin."
+
+msgid "Calls need NVDA 2026.1 or later, 64-bit."
+msgstr "Aramalar için 64 bit NVDA 2026.1 veya daha yeni bir sürüm gerekir."
+
+msgid "Declines a ringing Telegram call, or ends the call in progress"
+msgstr "Çalan Telegram aramasını reddeder veya devam eden aramayı sonlandırır"
+
+msgid "Encryption &key (Ctrl+K)"
+msgstr "Şifreleme a&nahtarı (Ctrl+K)"
+
+msgid "Encryption key: {emojis}. The same four emoji on both sides mean the call is secure."
+msgstr "Şifreleme anahtarı: {emojis}. Her iki tarafta da aynı dört emojinin görünmesi aramanın güvenli olduğu anlamına gelir."
+
+msgid "Microphone &on (Ctrl+M)"
+msgstr "Mikrofonu &aç (Ctrl+M)"
+
+msgid "Missed call from {name}"
+msgstr "{name} kişisinden cevapsız arama"
+
+msgid "No Telegram call"
+msgstr "Aktif Telegram araması yok"
+
+msgid "No calls"
+msgstr "Arama yok"
+
+msgid "Only people can be called."
+msgstr "Yalnızca kişiler aranabilir."
+
+msgid "Ringing"
+msgstr "Çalıyor"
+
+msgid "Telegram Access ring"
+msgstr "Telegram Access zil sesi"
+
+msgid "Telegram call"
+msgstr "Telegram araması"
+
+msgid "The call could not connect. Check the internet connection."
+msgstr "Arama bağlanamadı. İnternet bağlantısını kontrol edin."
+
+msgid "The microphone or speaker could not be used for the call. Check them in the add-on's settings."
+msgstr "Arama için mikrofon veya hoparlör kullanılamadı. Eklenti ayarlarından kontrol edin."
+
+msgid "This person's Telegram app cannot take the call. They may need to update it."
+msgstr "Bu kişinin Telegram uygulaması aramayı kabul edemiyor. Uygulamasını güncellemesi gerekebilir."
+
+msgid "Turns the microphone off or on again during a Telegram call, from any program"
+msgstr "Herhangi bir programdayken Telegram araması sırasında mikrofonu kapatır veya açar"
+
+msgid "Voice call from {name}"
+msgstr "{name} kişisinden sesli arama"
+
+msgid "You are already in a call. End it first."
+msgstr "Zaten bir aramadasınız. Önce mevcut aramayı sonlandırın."
+
+msgid "calling…"
+msgstr "aranıyor…"
+
+msgid "connecting…"
+msgstr "bağlanıyor…"
+
+msgid "incoming, {duration}"
+msgstr "gelen, {duration}"
+
+msgid "missed"
+msgstr "cevapsız"
+
+msgid "not answered"
+msgstr "yanıtlanmadı"
+
+msgid "outgoing, {duration}"
+msgstr "giden, {duration}"
+
+msgid "{name} declined the call"
+msgstr "{name} aramayı reddetti"
+
+msgid "{name} is busy"
+msgstr "{name} meşgul"
+
+msgid "{name}, voice call, {state}"
+msgstr "{name}, sesli arama, {state}"
+
+msgid "Voice call"
+msgstr "Sesli arama"
+
+msgid "Answer a call, or show the call's window"
+msgstr "Aramayı yanıtla veya arama penceresini göster"
+
+msgid "Decline or end a call"
+msgstr "Aramayı reddet veya sonlandır"
+
+msgid "Microphone off or on during a call"
+msgstr "Arama sırasında mikrofonu kapat veya aç"
+
+msgid "&Write your own…"
+msgstr "&Kendiniz yazın…"
+
+msgid "Can't talk now. Call me later?"
+msgstr "Şu an konuşamıyorum. Daha sonra arar mısın?"
+
+msgid "Can't talk now. What's up?"
+msgstr "Şu an konuşamıyorum. Ne oldu?"
+
+msgid "Decline with a &message…"
+msgstr "&Mesajla reddet…"
+
+msgid "Decline with a message"
+msgstr "Mesajla reddet"
+
+msgid "I'll call you later."
+msgstr "Seni daha sonra arayacağım."
+
+msgid "I'll call you right back."
+msgstr "Seni hemen geri arayacağım."
+
+msgid "Message sent"
+msgstr "Mesaj gönderildi"
+
+msgid "Message to send:"
+msgstr "Gönderilecek mesaj:"
+
+msgid "Telegram call: {name}"
+msgstr "Telegram araması: {name}"
+
+msgid "&Add people…"
+msgstr "Kişi &ekle…"
+
+msgid "&Groups you are both in:"
+msgstr "&Ortak gruplarınız:"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "GIFs"
+msgstr "GIF'ler"
+
+msgid "Groups in common"
+msgstr "Ortak gruplar"
+
+msgid "Info: {name}"
+msgstr "Bilgi: {name}"
+
+msgid "Load &more"
+msgstr "Daha &fazla yükle"
+
+msgid "Manage &people…"
+msgstr "Ü&yeleri yönet…"
+
+msgid "Music"
+msgstr "Müzik"
+
+msgid "Nothing here"
+msgstr "Burada hiçbir şey yok"
+
+msgid "Photos and videos"
+msgstr "Fotoğraflar ve videolar"
+
+msgid "Save in &Downloads"
+msgstr "İn&dirilenler'e kaydet"
+
+msgid "{name} ({count})"
+msgstr "{name} ({count})"
+
+msgid "{name}, newest first:"
+msgstr "{name}, en yeniler başta:"
+
+msgid "&Messages, newest first:"
+msgstr "Mesaj&lar, en yeniler başta:"
+
+msgid "A channel's history cannot be cleared. Leave the channel instead."
+msgstr "Bir kanalın geçmişi temizlenemez. Bunun yerine kanaldan ayrılın."
+
+msgid "Auto-delete messages"
+msgstr "Mesajları otomatik sil"
+
+msgid "Auto-delete messages…"
+msgstr "Mesajları otomatik sil…"
+
+msgid "Auto-delete: {period}"
+msgstr "Otomatik silme: {period}"
+
+msgid "Clear all messages in {chat}? They are deleted for you only, and cannot be brought back."
+msgstr "{chat} sohbetindeki tüm mesajlar temizlensin mi? Mesajlar yalnızca sizden silinir ve geri getirilemez."
+
+msgid "Clear history"
+msgstr "Geçmişi temizle"
+
+msgid "Copy link (Alt+K)"
+msgstr "Bağlantıyı kopyala (Alt+K)"
+
+msgid "Found: {query}"
+msgstr "Bulunan: {query}"
+
+msgid "History cleared"
+msgstr "Geçmiş temizlendi"
+
+msgid "Link copied"
+msgstr "Bağlantı kopyalandı"
+
+msgid "Mark all chats as read"
+msgstr "Tüm sohbetleri okundu olarak işaretle"
+
+msgid "New messages in {chat} disappear:"
+msgstr "{chat} sohbetindeki yeni mesajların silinme süresi:"
+
+msgid "Only messages in channels and supergroups have links."
+msgstr "Yalnızca kanal ve süper gruplardaki mesajların bağlantısı vardır."
+
+msgid "Save to Saved Messages (Alt+M)"
+msgstr "Kayıtlı Mesajlar'a kaydet (Alt+M)"
+
+msgid "Saved in Saved Messages"
+msgstr "Kayıtlı Mesajlar'a kaydedildi"
+
+msgid "Search all chats"
+msgstr "Tüm sohbetlerde ara"
+
+msgid "Words to find in all your chats:"
+msgstr "Tüm sohbetlerinizde aranacak sözcükler:"
+
+msgid "{count} chats marked as read"
+msgstr "{count} sohbet okundu olarak işaretlendi"
+
+msgid "Search messages in all chats"
+msgstr "Tüm sohbetlerdeki mesajlarda ara"
+
+msgid "Save the message to Saved Messages"
+msgstr "Mesajı Kayıtlı Mesajlar'a kaydet"
+
+msgid "Copy the message's link"
+msgstr "Mesaj bağlantısını kopyala"
+
+msgid "&Download and install"
+msgstr "İn&dir ve kur"
+
+msgid "&Not now"
+msgstr "Şi&mdi değil"
+
+msgid "&What's new:"
+msgstr "&Yenilikler:"
+
+msgid "Already checking for updates. The answer comes in a moment"
+msgstr "Güncellemeler zaten denetleniyor. Sonuç birazdan bildirilecek"
+
+msgid "Checking for updates…"
+msgstr "Güncellemeler denetleniyor…"
+
+msgid "Could not check for updates. Check your internet connection and try again."
+msgstr "Güncellemeler denetlenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin."
+
+msgid "Downloading version {version}…"
+msgstr "{version} sürümü indiriliyor…"
+
+msgid "No description."
+msgstr "Açıklama yok."
+
+msgid "No version has been published on GitHub yet."
+msgstr "GitHub üzerinde henüz yayınlanmış bir sürüm yok."
+
+msgid "The new version could not be downloaded. Try again later."
+msgstr "Yeni sürüm indirilemedi. Daha sonra tekrar deneyin."
+
+msgid "Version {new} is available. You have version {current}."
+msgstr "{new} sürümü mevcut. Sizdeki sürüm: {current}."
+
+msgid "You have the newest version, {version}"
+msgstr "En güncel sürümü kullanıyorsunuz: {version}"
+
+msgid "Check for &updates once a day"
+msgstr "Günde bir kez &güncellemeleri denetle"
+
+msgid "Check for updates"
+msgstr "Güncellemeleri denetle"
+
+msgid "Check for updates &now"
+msgstr "Güncellemeleri şi&mdi denetle"
+
+msgid "Telegram Access update"
+msgstr "Telegram Access güncellemesi"
+
+msgid "How new messages are read &out:"
+msgstr "Yeni mesajların &okunma biçimi:"
+
+msgid "New message in Kantor from Budi: Halo"
+msgstr "İş Grubu içinde Ahmet kişisinden yeni mesaj: Merhaba"
+
+msgid "Only who sent it: New message in Kantor from Budi"
+msgstr "Yalnızca gönderen: İş Grubu içinde Ahmet kişisinden yeni mesaj"
+
+msgid "Only the sound, nothing is said"
+msgstr "Yalnızca ses çalar, hiçbir şey okunmaz"
+
+msgid "This copy runs from NVDA's scratchpad, not as an installed add-on, so it is not updated"
+msgstr "Bu kopya kurulu bir eklenti olarak değil, NVDA'nın scratchpad klasöründen çalıştığı için güncellenmez"
+
+msgid "{speed}x"
+msgstr "{speed}x"
+
+msgid "Voice message &playback speed (Ctrl+S in a chat):"
+msgstr "Sesli mesaj &oynatma hızı (sohbette Ctrl+S):"
+
+msgid "Voice message speed: 1, 1.5, 2, 2.5 or 3 times"
+msgstr "Sesli mesaj hızı: 1, 1.5, 2, 2.5 veya 3 kat"
+
+msgid "Turning voice into text needs Telegram Premium, or the free tries for this week are used up."
+msgstr "Sesli mesajı metne dönüştürmek için Telegram Premium gerekir ya da bu haftaki ücretsiz deneme haklarınız dolmuştur."
+
+msgid "Telegram could not turn this message into text."
+msgstr "Telegram bu mesajı metne dönüştüremedi."
+
+msgid "This is not a voice message"
+msgstr "Bu bir sesli mesaj değil"
+
+msgid "Turning it into text…"
+msgstr "Metne dönüştürülüyor…"
+
+msgid "No words found in this message"
+msgstr "Bu mesajda konuşma bulunamadı"
+
+msgid "{count} free tries left this week"
+msgstr "Bu hafta {count} ücretsiz deneme hakkınız kaldı"
+
+msgid "What the voice message says"
+msgstr "Sesli mesaj dökümü"
+
+msgid "Turn a voice message into text"
+msgstr "Sesli mesajı metne dönüştür"
+
+msgid "Export chat"
+msgstr "Sohbeti dışa aktar"
+
+msgid "Export chat…"
+msgstr "Sohbeti dışa aktar…"
+
+msgid "Text files (*.txt)|*.txt"
+msgstr "Metin dosyaları (*.txt)|*.txt"
+
+msgid "Telegram chat: {chat}, exported {date}"
+msgstr "Telegram sohbeti: {chat}, dışa aktarma tarihi: {date}"
+
+msgid "Exporting the chat. Long chats take a while."
+msgstr "Sohbet dışa aktarılıyor. Uzun sohbetler biraz zaman alabilir."
+
+msgid "{count} messages so far"
+msgstr "Şu ana kadar {count} mesaj"
+
+msgid "Exported {count} messages to {file}"
+msgstr "{count} mesaj {file} dosyasına dışa aktarıldı"
+
+msgid "Select or unselect a message; Alt+F and Delete then act on all selected"
+msgstr "Mesajı seç veya seçimi kaldır; ardından Alt+F ve Delete tüm seçilenlere uygulanır"
+
+msgid "Selected, {message}"
+msgstr "Seçili, {message}"
+
+msgid "Selection cleared"
+msgstr "Seçim temizlendi"
+
+msgid "Not selected, {count} selected"
+msgstr "Seçim kaldırıldı, {count} mesaj seçili"
+
+msgid "Selected, {count} selected"
+msgstr "Seçildi, {count} mesaj seçili"
+
+msgid "Forward {count} messages to"
+msgstr "{count} mesajı şuraya ilet"
+
+msgid "&Chats (Space checks):"
+msgstr "&Sohbetler (Aralık çubuğu işaretler):"
+
+msgid "Forwarded {count} messages to {chats} chats"
+msgstr "{count} mesaj {chats} sohbete iletildi"
+
+msgid "Delete {count} selected messages?"
+msgstr "Seçili {count} mesaj silinsin mi?"
+
+msgid "Delete messages"
+msgstr "Mesajları sil"
+
+msgid "{count} messages deleted"
+msgstr "{count} mesaj silindi"
+
+msgid "{count} results"
+msgstr "{count} sonuç"
+
+msgid "Up and Down Arrow to choose, Enter to send"
+msgstr "Seçmek için Yukarı ve Aşağı Ok, göndermek için Enter"
+
+msgid "No messages saved from other chats yet"
+msgstr "Henüz başka sohbetlerden kaydedilmiş mesaj yok"
+
+msgid "Saved from"
+msgstr "Kaydedildiği sohbetler"
+
+msgid "&Chats messages were saved from:"
+msgstr "Mesajların &kaydedildiği sohbetler:"
+
+msgid "&Show messages"
+msgstr "&Mesajları göster"
+
+msgid "Saved from a chat…"
+msgstr "Bir sohbetten kaydedilenler…"
+
+msgid "Accounts: switch to another, or add one"
+msgstr "Hesaplar: başka hesaba geç veya hesap ekle"
+
+msgid "Accounts: switch or add one (Ctrl+Shift+A)"
+msgstr "Hesaplar: hesap değiştir veya ekle (Ctrl+Shift+A)"
+
+msgid "{account}, open now"
+msgstr "{account}, şu an açık"
+
+msgid "{account}, connecting"
+msgstr "{account}, bağlanıyor"
+
+msgid "Accounts"
+msgstr "Hesaplar"
+
+msgid "&Accounts (new messages and calls come on all of them):"
+msgstr "&Hesaplar (yeni mesajlar ve aramalar tüm hesaplara gelir):"
+
+msgid "&Switch to it"
+msgstr "&Bu hesaba geç"
+
+msgid "A&dd an account"
+msgstr "Hesap &ekle"
+
+msgid "Switched to {account}"
+msgstr "{account} hesabına geçildi"
+
+msgid "Open the message's text, to read it by character, word or line"
+msgstr "Mesaj metnini harf, sözcük veya satır satır okumak için pencerede aç"
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "{name} volume, {value} percent"
+msgstr "{name} ses düzeyi, yüzde {value}"
+
+msgid "Volume down, volume up"
+msgstr "Sesi kıs, sesi aç"
+
+msgid "Sound effects"
+msgstr "Ses efektleri"
+
+msgid "{value} percent"
+msgstr "yüzde {value}"
+
+msgid "Volume of the other person in a call, in percent:"
+msgstr "Aramadaki karşı tarafın ses düzeyi (yüzde):"
+
+msgid "In call"
+msgstr "Arama sesi"
+
+msgid "Choose a volume: sound effects, notifications, voice messages, in call"
+msgstr "Ses düzeyi seç: ses efektleri, bildirimler, sesli mesajlar, arama sesi"
+
+msgid "&Decline"
+msgstr "&Reddet"
+
+msgid "&Answer"
+msgstr "&Yanıtla"
+
+msgid "{answer} answers, {decline} declines"
+msgstr "{answer} yanıtlar, {decline} reddeder"
+
+msgid "Return to call"
+msgstr "Aramaya dön"
+
+msgid "&End call"
+msgstr "Aramayı &bitir"
+
+msgid "Mute microphone"
+msgstr "Mikrofonu kapat"
+
+msgid "Turn microphone on"
+msgstr "Mikrofonu aç"
+
+msgid "No WhatsApp or Telegram call"
+msgstr "Aktif WhatsApp veya Telegram araması yok"
+
+msgid "In the Telegram or WhatsApp Access window, moves to the other one"
+msgstr "Telegram veya WhatsApp Access penceresindeyken diğerine geçer"
+
+msgid "{addon} is installed but not running. Enable it in NVDA's Add-on Store"
+msgstr "{addon} kurulu ancak çalışmıyor. NVDA Eklenti Mağazası'ndan etkinleştirin"
+
+msgid "{addon} is not installed"
+msgstr "{addon} kurulu değil"
+
+msgid "To WhatsApp Access's window, and back"
+msgstr "WhatsApp Access penceresine geç ve geri dön"
+
+msgid "Telegram already sent a code and cannot send another one now. Type the code it sent before: look in the Telegram app on your other devices, or in your SMS. If you have none, try again in a few hours."
+msgstr "Telegram zaten bir kod gönderdi ve şu an yenisini gönderemiyor. Daha önce gönderilen kodu yazın: diğer cihazlarınızdaki Telegram uygulamasına veya SMS kutunuza bakın. Kod yoksa birkaç saat sonra tekrar deneyin."
+
+msgid "Sending {name}, {percent} percent"
+msgstr "{name} gönderiliyor, yüzde {percent}"
+
+msgid "Downloading {name}, {percent} percent"
+msgstr "{name} indiriliyor, yüzde {percent}"
+
+msgid "Sending {name}, {percent} percent of {size}"
+msgstr "{name} gönderiliyor, {size} boyutunun yüzde {percent} kadarı tamamlandı"
+
+msgid "Downloading {name}, {percent} percent of {size}"
+msgstr "{name} indiriliyor, {size} boyutunun yüzde {percent} kadarı tamamlandı"
+
+msgid "Sending {name}, {seconds} seconds so far"
+msgstr "{name} gönderiliyor, şu ana kadar {seconds} saniye geçti"
+
+msgid "Downloading {name}, {seconds} seconds so far"
+msgstr "{name} indiriliyor, şu ana kadar {seconds} saniye geçti"
+
+msgid "file"
+msgstr "dosya"
+
+msgid "No downloads or uploads in progress"
+msgstr "Devam eden indirme veya yükleme yok"
+
+msgid "How far downloads and uploads are"
+msgstr "İndirme ve yüklemelerin ilerleme durumu"

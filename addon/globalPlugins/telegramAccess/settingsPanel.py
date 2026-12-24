@@ -211,7 +211,7 @@ class TelegramSettingsPanel(SettingsPanel):
 			_("&Language (after restarting NVDA):"),
 			wx.Choice,
 			# Translators: A choice of the add-on's language: the same as NVDA's.
-			choices=[_("Same as NVDA"), "English", "Bahasa Indonesia"],
+			choices=[_("Same as NVDA"), "English", "Bahasa Indonesia", "Türkçe"],
 		)
 		self.languageChoice.SetSelection(self._languages.index(settings["interfaceLanguage"]))
 		self.announceChoice = helper.addLabeledControl(
